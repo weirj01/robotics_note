@@ -1,0 +1,17 @@
+<svg width="350" height="305" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 305" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="305" fill="white"/>
+<rect x="95" y="10" width="160" height="88" rx="5" fill="#d1fae5" 
+stroke="#15966b" /><text x="175" y="48" font-size="13" font-weight="bold" 
+text-anchor="middle" fill="#065f46">箱体动力学</text><text x="175" y="67" font-size="11" text-anchor="middle" fill="#065f46">质量 / 转动惯量</text><path d="M95 
+54 H53 V119 M255 54 H297 V119" stroke="#64748b" fill="none" /><rect x="5" 
+y="119" width="150" height="53" rx="5" fill="#dbeafe" /><rect x="195" y="119" 
+width="150" height="53" rx="5" fill="#ffedd5" /><text x="80" y="139" font-size="12" text-anchor="middle" fill="#1e40af">左臂动力学</text><text x="80" 
+y="159" font-size="12" text-anchor="middle" fill="#1e40af">τL，FL</text><text 
+x="270" y="139" font-size="12" text-anchor="middle" fill="#9a3412">右臂动力学
+</text><text x="270" y="159" font-size="12" text-anchor="middle" 
+fill="#9a3412">τR，FR</text><path d="M155 145 H195" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="4 3" /><text x="175" y="132" font-size="11" 
+text-anchor="middle" fill="#7c3aed">内力</text><path d="M80 172 V192 H175 M270 
+172 V192 H175 V211" stroke="#64748b" fill="none" /><rect x="15" y="211" 
+width="320" height="50" rx="5" fill="#e0e7ff" /><text x="175" y="230" font-size="12" font-weight="bold" text-anchor="middle" fill="#3730a3">联合运动时间参数化</text><text x="175" y="249" font-size="11" text-anchor="middle" 
+fill="#3730a3">速度 / 加速度 / 力矩 / 负载分配</text><path d="M175 261 V278" 
+stroke="#64748b" /><text x="175" y="294" font-size="12" text-anchor="middle" 
+fill="#334155">决定允许的物体运动速度</text></svg>

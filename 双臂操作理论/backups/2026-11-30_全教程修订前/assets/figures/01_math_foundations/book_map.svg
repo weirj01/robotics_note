@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810">
+<title>第一册：知识依赖与建议阅读顺序</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1100" height="810" rx="16" fill="white"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+<text x="550" y="38" font-size="25" font-weight="bold" fill="#20344e">第一册：知识依赖与建议阅读顺序</text>
+<text x="550" y="70" font-size="17" fill="#64748b">实线：知识依赖；虚线：顺读安排；数值工具不依赖完整动力学课程</text>
+<g id="geometry"><rect x="80" y="110" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="290.0" y="139" font-size="21" font-weight="bold" fill="#245ba1">第1章 位姿与固定抓取</text>
+<text x="290.0" y="168" font-size="18" fill="#34465b">坐标复合、物体目标、闭链残差</text>
+</g>
+<g id="tools"><rect x="600" y="110" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="810.0" y="139" font-size="21" font-weight="bold" fill="#6145a0">第5章 共用数值工具</text>
+<text x="810.0" y="168" font-size="18" fill="#34465b">伪逆、SVD、DLS、零空间、QP</text>
+<text x="810.0" y="194" font-size="18" fill="#34465b">前置：线性代数；速度任务作动机</text>
+</g>
+<g id="velocity"><rect x="80" y="275" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="290.0" y="304" font-size="21" font-weight="bold" fill="#245ba1">第2章 速度与闭链微分</text>
+<text x="290.0" y="333" font-size="18" fill="#34465b">几何速度、Adjoint、合法速度</text>
+</g>
+<g id="manifold"><rect x="600" y="275" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="810.0" y="304" font-size="21" font-weight="bold" fill="#23734e">第6章 构型与约束流形</text>
+<text x="810.0" y="333" font-size="18" fill="#34465b">切向方向、有限步误差、局部校正</text>
+</g>
+<g id="force"><rect x="80" y="440" width="420" height="105" rx="12" fill="#fff0db" stroke="#975d16"/>
+<text x="290.0" y="469" font-size="21" font-weight="bold" fill="#975d16">第3章 功率、合力与内力</text>
+<text x="290.0" y="498" font-size="18" fill="#34465b">力矩映射、抓取矩阵、零空间</text>
+</g>
+<g id="dynamics"><rect x="80" y="605" width="420" height="105" rx="12" fill="#fff0db" stroke="#975d16"/>
+<text x="290.0" y="634" font-size="21" font-weight="bold" fill="#975d16">第4章 动力学与虚拟柔顺</text>
+<text x="290.0" y="663" font-size="18" fill="#34465b">机器人响应、控制表达、离散导纳</text>
+</g>
+<g id="next"><rect x="600" y="605" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="810.0" y="634" font-size="21" font-weight="bold" fill="#23734e">后续学习</text>
+<text x="810.0" y="663" font-size="18" fill="#34465b">第二册协同建模；第三册路径规划</text>
+<text x="810.0" y="689" font-size="18" fill="#34465b">后续接触控制</text>
+</g>
+<path data-from="geometry" data-to="velocity" d="M290 215 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="velocity" data-to="force" d="M290 380 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="force" data-to="dynamics" d="M290 545 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="tools" data-to="velocity" d="M600 163 H550 V328 H500" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="250" font-size="16" fill="#475569">逆解 / 投影</text>
+<path data-from="tools" data-to="manifold" d="M810 215 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="velocity" data-to="manifold" d="M500 355 H600" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="402" font-size="16" fill="#475569">微分约束</text>
+<path data-from="tools" data-to="force" d="M1020 163 H1050 V415 H550 V493 H500" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="850" y="408" font-size="16" fill="#475569">内力求解</text>
+<path data-from="manifold" data-to="next" d="M810 380 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="870" y="525" font-size="16" fill="#475569">规划几何</text>
+<path data-from="dynamics" data-to="next" d="M500 658 H600" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="720" font-size="16" fill="#475569">接触控制</text>
+<path data-from="dynamics" data-to="tools" d="M80 658 H35 V95 H810 V110" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="250" y="90" font-size="16" fill="#475569">顺读时回顾工具</text>
+<text x="550" y="786" font-size="17" fill="#475569">首次遇到求逆：由§2.3转读§5.2–5.5，再返回；附录B保留任务编号。</text></g></svg>

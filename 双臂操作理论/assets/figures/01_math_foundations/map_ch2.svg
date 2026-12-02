@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810">
+<title>第2章：速度表达与两种闭链描述</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1100" height="810" rx="16" fill="white"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+<text x="550" y="38" font-size="25" font-weight="bold" fill="#20344e">第2章：速度表达与两种闭链描述</text>
+<text x="550" y="70" font-size="17" fill="#64748b">先统一参考点、表达轴及速度定义，再建立保持与纠偏关系</text>
+<g id="a"><rect x="340" y="110" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="550.0" y="139" font-size="21" font-weight="bold" fill="#245ba1">从 FK 构造几何 Jacobian</text>
+<text x="550.0" y="168" font-size="18" fill="#34465b">V = J q̇，V = [v; ω]</text>
+<text x="550.0" y="194" font-size="18" fill="#34465b">§2.3.1 关节轴 → 列 → 独立差分</text>
+</g>
+<g id="b"><rect x="80" y="275" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="290.0" y="304" font-size="21" font-weight="bold" fill="#245ba1">物体速度到抓取点</text>
+<text x="290.0" y="333" font-size="18" fill="#34465b">V_i = A_i V_O</text>
+<text x="290.0" y="359" font-size="18" fill="#34465b">B_i = A_i⁻¹ J_i</text>
+</g>
+<g id="c"><rect x="600" y="275" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="810.0" y="304" font-size="21" font-weight="bold" fill="#245ba1">位姿残差求导</text>
+<text x="810.0" y="333" font-size="18" fill="#34465b">φ(q) → J_φ = ∂φ/∂q</text>
+<text x="810.0" y="359" font-size="18" fill="#34465b">Lie Twist与Log导数须对应</text>
+</g>
+<g id="d"><rect x="80" y="440" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="290.0" y="469" font-size="21" font-weight="bold" fill="#23734e">共同刚体速度一致性</text>
+<text x="290.0" y="498" font-size="18" fill="#34465b">J_c = [B_L, −B_R]</text>
+<text x="290.0" y="524" font-size="18" fill="#34465b">J_c q̇ = 0</text>
+</g>
+<g id="f"><rect x="600" y="440" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="810.0" y="469" font-size="21" font-weight="bold" fill="#23734e">残差保持与纠偏</text>
+<text x="810.0" y="498" font-size="18" fill="#34465b">J_φ q̇ = 0 或 −K_c φ</text>
+<text x="810.0" y="524" font-size="18" fill="#34465b">J_c与J_φ不必逐元素相同</text>
+</g>
+<g id="g"><rect x="340" y="605" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="550.0" y="634" font-size="21" font-weight="bold" fill="#6145a0">求解与有限步验证</text>
+<text x="550.0" y="663" font-size="18" fill="#34465b">第5章伪逆 / 零空间 / QP</text>
+<text x="550.0" y="689" font-size="18" fill="#34465b">瞬时合法不保证积分后仍合法</text>
+</g>
+<path data-from="a" data-to="b" d="M450 215 V245 H290 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="a" data-to="c" d="M650 215 V245 H810 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="b" data-to="d" d="M290 380 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="c" data-to="f" d="M810 380 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="d" data-to="g" d="M290 545 V575 H450 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="f" data-to="g" d="M810 545 V575 H650 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="786" font-size="17" fill="#475569">两种描述对应同一合法速度集合；需要计算时按§2.3入口回读§5.2–5.5。</text></g></svg>

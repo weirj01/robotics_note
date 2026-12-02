@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "status": "prepared_no_independent_reader",
+  "reading_scope": "I.4.1, I.4.2, I.4.3 2R example/call and failure boundary; six-dimensional Log differential excluded",
+  "files": [
+    {
+      "path": "01_公共数学基础.md",
+      "sha256": "c92ee62a5a3da84b5b90c5c26d606d3c3f3da5e671e0c72fe892a59789c2fc69"
+    },
+    {
+      "path": "practice/试学_I4_1至4_3/README.md",
+      "sha256": "207acf3b3ee961c6ae41dbc1620ed3b1b80587c7b52a63ec9e3190a47416fccb"
+    },
+    {
+      "path": "practice/试学_I4_1至4_3/任务单.md",
+      "sha256": "39024a1e877ae2bd13e0c771708d1d5c712eb8b0c89f5993efbe7b48edc64649"
+    },
+    {
+      "path": "practice/试学_I4_1至4_3/参考判据.md",
+      "sha256": "0f299357d0149986157de602a32a3926802d6cf04cd1e227313e64528b044919"
+    },
+    {
+      "path": "practice/试学_I4_1至4_3/记录模板.md",
+      "sha256": "41b8edc3ba99acb33471936e6c5aa7101c0af03eca4908f3a8f06374c3652ee6"
+    }
+  ],
+  "warning": "Version preparation only; no reader outcomes."
+}

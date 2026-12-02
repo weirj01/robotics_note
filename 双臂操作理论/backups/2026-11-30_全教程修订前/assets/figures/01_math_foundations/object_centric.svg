@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460">
+<rect width="1100" height="460" rx="24" fill="#f8fafc"/><text x="550" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Object-centric 双臂规划数据流</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="20" text-anchor="middle">
+<rect x="60" y="150" width="210" height="120" rx="16" fill="#d1fae5" stroke="#059669" stroke-width="3"/><text x="165" y="195" fill="#065f46" font-weight="700">物体轨迹</text><text x="165" y="230" fill="#065f46">T_O(t)</text>
+<path d="M270 210H345" stroke="#64748b" stroke-width="4"/><path d="M335 200L350 210L335 220" fill="none" stroke="#64748b" stroke-width="4"/>
+<rect x="350" y="100" width="230" height="100" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="3"/><text x="465" y="140" fill="#1e40af" font-weight="700">左抓取变换</text><text x="465" y="174" fill="#1e40af">O T_L</text>
+<rect x="350" y="250" width="230" height="100" rx="14" fill="#ffedd5" stroke="#f59e0b" stroke-width="3"/><text x="465" y="290" fill="#9a3412" font-weight="700">右抓取变换</text><text x="465" y="324" fill="#9a3412">O T_R</text>
+<path d="M580 150H650V145H700" stroke="#64748b" stroke-width="4" fill="none"/><path d="M690 135L705 145L690 155" fill="none" stroke="#64748b" stroke-width="4"/>
+<path d="M580 300H650V305H700" stroke="#64748b" stroke-width="4" fill="none"/><path d="M690 295L705 305L690 315" fill="none" stroke="#64748b" stroke-width="4"/>
+<rect x="705" y="95" width="180" height="100" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="3"/><text x="795" y="135" fill="#1e40af" font-weight="700">左末端目标</text><text x="795" y="168" fill="#1e40af">B T_L^des</text>
+<rect x="705" y="255" width="180" height="100" rx="14" fill="#ffedd5" stroke="#f59e0b" stroke-width="3"/><text x="795" y="295" fill="#9a3412" font-weight="700">右末端目标</text><text x="795" y="328" fill="#9a3412">B T_R^des</text>
+<path d="M885 145H950V225" stroke="#64748b" stroke-width="4" fill="none"/><path d="M885 305H950V225" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="920" y="180" width="160" height="90" rx="14" fill="#ede9fe" stroke="#8b5cf6" stroke-width="3"/><text x="1000" y="215" fill="#5b21b6" font-weight="700">双臂 IK</text><text x="1000" y="245" fill="#5b21b6">同步执行</text>
+<text x="550" y="415" font-size="17" fill="#475569">随后还必须检查：IK 连续性 · 关节限位 · 碰撞 · 奇异性 · 闭链误差 · 时间同步</text>
+</g></svg>

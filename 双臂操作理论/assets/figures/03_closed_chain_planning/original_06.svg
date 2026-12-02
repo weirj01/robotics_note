@@ -1,0 +1,12 @@
+<svg width="350" height="210" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 210" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="210" fill="white"/>
+<path d="M15 165 C75 155 90 65 170 69 S280 92 335 25" stroke="#15966b" stroke-width="3" fill="none" /><circle cx="87" cy="110" r="5" fill="#2563eb" /><path 
+d="M87 110 L155 46" stroke="#2563eb" stroke-width="2.5" fill="none" /><circle 
+cx="155" cy="46" r="5" fill="#d97706" /><path d="M155 46 L170 69" 
+stroke="#d97706" stroke-width="2.5" stroke-dasharray="4 3" /><circle cx="170" 
+cy="69" r="5" fill="#15966b" /><text x="65" y="99" font-size="12" 
+fill="#2563eb">qk</text><text x="145" y="33" font-size="12" 
+fill="#d97706">qpred</text><text x="181" y="65" font-size="12" 
+fill="#15966b">qk+1</text><text x="102" y="65" font-size="11" fill="#2563eb">速度预测</text><text x="183" y="38" font-size="11" fill="#d97706">IK 校正</text>
+<text x="231" y="103" font-size="11" fill="#15966b">目标路径对应的构型曲线</text>
+<rect x="25" y="170" width="300" height="33" rx="5" fill="#e0e7ff" /><text 
+x="175" y="191" font-size="12" text-anchor="middle" fill="#3730a3">微分运动学预测 + 非线性位姿求解</text></svg>

@@ -1,0 +1,13 @@
+<svg width="350" height="205" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 205" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="205" fill="white"/>
+<path d="M30 47 V165 A63 24 0 0 0 156 165 V47" fill="#d1fae5" fill-opacity=".6" stroke="#15966b" /><ellipse cx="93" cy="47" rx="63" ry="24" 
+fill="#d1fae5" stroke="#15966b" /><path d="M30 165 A63 24 0 0 1 156 165" 
+stroke="#15966b" stroke-dasharray="4 3" fill="none" /><path d="M93 71 V189 M62 
+68 V184 M124 68 V184" stroke="#15966b" stroke-dasharray="3 3" opacity=".6" />
+<path d="M174 105 H208 l-7 -5 m7 5 l-7 5" stroke="#64748b" stroke-width="2" 
+fill="none" /><rect x="222" y="30" width="112" height="150" fill="#d1fae5" 
+fill-opacity=".45" stroke="#15966b" /><path d="M222 180 H342 M222 180 V20" 
+stroke="#64748b" /><text x="339" y="196" font-size="12" 
+fill="#334155">θ</text><text x="212" y="20" font-size="12" 
+fill="#334155">z</text><text x="93" y="15" font-size="12" text-anchor="middle" fill="#065f46">三维圆柱流形</text><text x="278" y="15" font-size="12" text-anchor="middle" fill="#065f46">展开坐标</text><text x="93" 
+y="116" font-size="12" text-anchor="middle" fill="#065f46">x²+y²=1</text>
+</svg>

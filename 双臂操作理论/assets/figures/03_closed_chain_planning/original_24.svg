@@ -1,0 +1,14 @@
+<svg width="350" height="235" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 235" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="235" fill="white"/>
+<circle cx="110" cy="105" r="70" fill="#d1fae5" fill-opacity=".3" 
+stroke="#15966b" stroke-width="2.5" /><path d="M110 35 H30 M110 35 H190" 
+stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3" /><circle cx="110" 
+cy="35" r="5.5" fill="#2563eb" /><text x="110" y="194" font-size="12" text-anchor="middle" fill="#065f46">非线性闭链约束</text><text x="110" y="211" font-size="11" text-anchor="middle" fill="#334155">φ(q) = 0</text><circle 
+cx="271" cy="105" r="47" fill="#cbd5e1" stroke="#64748b" /><circle cx="271" 
+cy="105" r="61" fill="none" stroke="#d97706" stroke-dasharray="4 3" /><path 
+d="M210 35 V175" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3" />
+<circle cx="210" cy="105" r="5" fill="#2563eb" /><text x="271" y="101" font-size="11" text-anchor="middle" fill="#475569">障碍区</text><text x="271" 
+y="194" font-size="12" text-anchor="middle" fill="#9a3412">非凸避障约束</text>
+<text x="271" y="211" font-size="11" text-anchor="middle" 
+fill="#334155">d(q) ≥ dmin</text><text x="175" y="229" font-size="11" 
+text-anchor="middle" fill="#334155">蓝色虚线：当前构型附近的局部线性近似
+</text></svg>

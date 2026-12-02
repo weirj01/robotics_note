@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" font-family="Noto Sans CJK SC, sans-serif">
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="600" y="35" font-size="25" text-anchor="middle" font-weight="bold" fill="#26384d">单次受约束扩展：constrained_step</text>
+  <text x="600" y="65" font-size="17" text-anchor="middle" fill="#475569">一次调用生成一段实际边；无内部重试；继续、缩步与终点桥接由外层处理</text>
+  <g fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M390 180V225"/>
+    <path d="M390 320V370"/>
+    <path d="M390 465V515"/>
+    <path d="M390 610V660"/>
+    <path d="M390 755V805"/>
+    <path d="M390 900V960"/>
+    <path d="M740 272L800 272L800 590L850 590"/>
+    <path d="M740 417L800 417L800 590L850 590"/>
+    <path d="M740 562L850 562"/>
+    <path d="M740 707L800 707L800 590L850 590"/>
+    <path d="M740 852L800 852L800 590L850 590"/>
+  </g>
+  <g font-size="16" fill="#7c4510">
+    <text x="410" y="350">通过</text><text x="410" y="495">通过</text>
+    <text x="410" y="640">通过</text><text x="410" y="785">通过</text><text x="410" y="935">有实际边</text>
+    <text x="755" y="257">失败</text><text x="755" y="402">失败</text><text x="755" y="547">失败</text>
+    <text x="755" y="692">失败</text><text x="755" y="837">失败</text>
+  </g>
+  <g text-anchor="middle">
+    <rect x="40" y="90" width="700" height="90" rx="9" fill="#e4effe" stroke="#2053a0"/>
+    <text x="390" y="120" font-size="21" fill="#2053a0" font-weight="bold">前置输入：合法 q、目标引导 target、回调与参数</text>
+    <text x="390" y="151" font-size="17" fill="#26384d">target可位于流形外；实际边由local_connector(q, new)提供</text>
+    <rect x="40" y="225" width="700" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+    <text x="390" y="255" font-size="21" fill="#965514" font-weight="bold">独立秩正确，且存在非零切向方向？</text>
+    <text x="390" y="286" font-size="17" fill="#26384d">计算 Z 与 d = ZZᵀ(target − q)，检查expected_rank与方向范数</text>
+    <rect x="40" y="370" width="700" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+    <text x="390" y="400" font-size="21" fill="#965514" font-weight="bold">有界预测后，非线性投影成功？</text>
+    <text x="390" y="431" font-size="17" fill="#26384d">trial = q + dq；project_fn(trial)返回new或None</text>
+    <rect x="40" y="515" width="700" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+    <text x="390" y="545" font-size="21" fill="#965514" font-weight="bold">修正距离与目标进度满足要求？</text>
+    <text x="390" y="576" font-size="17" fill="#26384d">先限制校正/预测步长比例，再检查朝引导点的距离下降</text>
+    <rect x="40" y="660" width="700" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+    <text x="390" y="690" font-size="21" fill="#965514" font-weight="bold">候选状态有效？</text>
+    <text x="390" y="721" font-size="17" fill="#26384d">state_valid(new)：约束、限位、分支要求及该状态碰撞</text>
+    <rect x="40" y="805" width="700" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+    <text x="390" y="835" font-size="21" fill="#965514" font-weight="bold">内层连接器提供了通过检查的实际边？</text>
+    <text x="390" y="866" font-size="17" fill="#26384d">local_connector(q, new)：edge或None；不能用普通弦替代</text>
+    <rect x="40" y="960" width="700" height="95" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+    <text x="390" y="991" font-size="21" fill="#6940a0" font-weight="bold">返回 edge, 'advanced'</text>
+    <text x="390" y="1022" font-size="17" fill="#26384d">表示局部运动成功；不等于已到达最终目标</text>
+    <rect x="850" y="490" width="330" height="210" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+    <text x="1015" y="520" font-size="20" fill="#6940a0" font-weight="bold">返回 None 与失败原因</text>
+    <g font-size="15" fill="#26384d">
+      <text x="1015" y="548">rank_deficiency / no_tangent_direction</text>
+      <text x="1015" y="576">projection_failure</text>
+      <text x="1015" y="604">excessive_correction / no_progress</text>
+      <text x="1015" y="632">invalid_state / invalid_edge</text>
+      <text x="1015" y="674">外层据原因决定下一步，不伪造成功</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "python": "3.12.5",
+  "numpy": "2.5.5",
+  "seed": 20261129,
+  "local_links_checked": 170,
+  "chapter_count": 5,
+  "tolerance": 1e-10,
+  "errors": {
+    "fixed_relative_pose": 3.0182194481103634e-16,
+    "object_velocity_consistency": 1.3877787807814457e-17,
+    "projection_constraint": 1.2636996531997527e-14,
+    "feedback_target": 1.2690096856599761e-14
+  },
+  "scope": "overview references, rigid-body and linear properties; no full course or learner acceptance"
+}

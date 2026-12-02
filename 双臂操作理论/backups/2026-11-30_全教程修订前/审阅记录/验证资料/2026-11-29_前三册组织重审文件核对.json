@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "python": "3.12.5",
+  "sources": {
+    "00_知识地图与公式速查.md": {
+      "sha256_bytes": "15ea5bf5866ed8c0c36548e09803df0c8403a9fbc8a7f9c88523f69607466bb9",
+      "sha256_utf8_lf": "4011e5d487d17c5415742ddccc26e8310417249ad32d3e36c37c1b355e13bbc8",
+      "lines": 1097,
+      "chapter_count": 0
+    },
+    "01_公共数学基础.md": {
+      "sha256_bytes": "09245f1570164e27b23776704393fdc26fe43ff655bf7fe934747b21e453deaa",
+      "sha256_utf8_lf": "c49b985b81665cdd17dda1c79ac8eb018b750ebbc03f06e96b5a5c3abc4e5cc2",
+      "lines": 2524,
+      "chapter_count": 6
+    },
+    "02_双臂协同运动学.md": {
+      "sha256_bytes": "b23fbea41097756bbd5418e9ca5255a9c503ea1ab11c4ed347bade48dc7ecb9b",
+      "sha256_utf8_lf": "4c4e04012ecc5833f1032546049e5d2f4789122150695f3eea46acbf693b5d10",
+      "lines": 1199,
+      "chapter_count": 5
+    },
+    "03_双臂闭链运动规划.md": {
+      "sha256_bytes": "c61a1fafed1f1e5a70c6fdffc826f867491ffc201f8285de0276c8e57b10acc6",
+      "sha256_utf8_lf": "4d15a0e4d37f4a4c9aad8005d0d2f12ef469698f922d5d116e22e15780d5168a",
+      "lines": 2302,
+      "chapter_count": 8
+    }
+  },
+  "chapters_in_review_scope": 19,
+  "review_local_links_checked": 51,
+  "scope": "source snapshots and record references only; no teaching-code or numerical validation",
+  "findings": {
+    "known_context": [
+      "K01",
+      "K02"
+    ],
+    "normative_open": [
+      "A01",
+      "A02",
+      "A03"
+    ],
+    "optional_organization_improvements": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05"
+    ]
+  }
+}

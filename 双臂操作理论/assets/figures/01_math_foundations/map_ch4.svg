@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810">
+<title>第4章：动力学计算与虚拟柔顺</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1100" height="810" rx="16" fill="white"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+<text x="550" y="38" font-size="25" font-weight="bold" fill="#20344e">第4章：动力学计算与虚拟柔顺</text>
+<text x="550" y="70" font-size="17" fill="#64748b">计算方向、任务表达与期望受力行为是可组合的不同层次</text>
+<g id="a"><rect x="80" y="110" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="290.0" y="139" font-size="21" font-weight="bold" fill="#245ba1">由质心能量装配动力学</text>
+<text x="290.0" y="168" font-size="18" fill="#34465b">M q̈ + h = τ + JᵀF_ext</text>
+<text x="290.0" y="194" font-size="18" fill="#34465b">§4.2.1 两杆模型；§4.9.1 物体惯性</text>
+</g>
+<g id="b"><rect x="600" y="110" width="420" height="105" rx="12" fill="#fff0db" stroke="#975d16"/>
+<text x="810.0" y="139" font-size="21" font-weight="bold" fill="#975d16">期望受力行为</text>
+<text x="810.0" y="168" font-size="18" fill="#34465b">虚拟 M_d、D_d、K_d</text>
+<text x="810.0" y="194" font-size="18" fill="#34465b">不等于机器人的真实惯性参数</text>
+</g>
+<g id="c"><rect x="80" y="275" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="290.0" y="304" font-size="21" font-weight="bold" fill="#245ba1">正 / 逆动力学</text>
+<text x="290.0" y="333" font-size="18" fill="#34465b">力矩→加速度；运动→所需力矩</text>
+<text x="290.0" y="359" font-size="18" fill="#34465b">按模型与外力计算</text>
+</g>
+<g id="d"><rect x="600" y="275" width="420" height="105" rx="12" fill="#fff0db" stroke="#975d16"/>
+<text x="810.0" y="304" font-size="21" font-weight="bold" fill="#975d16">连续虚拟柔顺关系</text>
+<text x="810.0" y="333" font-size="18" fill="#34465b">M_d ẍ + D_d ẋ + K_d x = F</text>
+<text x="810.0" y="359" font-size="18" fill="#34465b">阻抗与导纳区分接口因果方向</text>
+</g>
+<g id="f"><rect x="80" y="440" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="290.0" y="469" font-size="21" font-weight="bold" fill="#23734e">计算力矩 / 操作空间表达</text>
+<text x="290.0" y="498" font-size="18" fill="#34465b">前者服务跟踪，后者描述任务响应</text>
+<text x="290.0" y="524" font-size="18" fill="#34465b">闭链还需联立加速度约束</text>
+</g>
+<g id="g"><rect x="600" y="440" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="810.0" y="469" font-size="21" font-weight="bold" fill="#23734e">离散导纳模块</text>
+<text x="810.0" y="498" font-size="18" fill="#34465b">半隐式欧拉；按参数限制步长</text>
+<text x="810.0" y="524" font-size="18" fill="#34465b">独立正参数轴：K h² + 2D h &lt; 4M</text>
+</g>
+<g id="h"><rect x="340" y="605" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="550.0" y="634" font-size="21" font-weight="bold" fill="#6145a0">双臂协同与接触应用</text>
+<text x="550.0" y="663" font-size="18" fill="#34465b">协调物体级柔顺及内部载荷</text>
+<text x="550.0" y="689" font-size="18" fill="#34465b">机器人内环、时延与接触需另验</text>
+</g>
+<path data-from="a" data-to="c" d="M290 215 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="b" data-to="d" d="M810 215 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="c" data-to="f" d="M290 380 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="d" data-to="g" d="M810 380 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="f" data-to="h" d="M290 545 V575 H450 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="g" data-to="h" d="M810 545 V575 H650 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="786" font-size="17" fill="#475569">离散条件仅针对常系数独立轴模块，不能替代含机器人与环境的闭环稳定分析。</text></g></svg>

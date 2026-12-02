@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "cases": {
+    "fk": 20,
+    "dynamics": 20,
+    "projection": 4,
+    "targets": 20,
+    "timing": 20
+  },
+  "seed": 20261130,
+  "module": "robotics\\\u53cc\u81c2\u64cd\u4f5c\u7406\u8bba\\practice\\coursework_reference.py",
+  "independence_verified": false,
+  "empty_template": "rejected_NotImplementedError"
+}

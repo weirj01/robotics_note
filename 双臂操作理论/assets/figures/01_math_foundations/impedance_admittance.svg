@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570">
+<rect width="1100" height="570" rx="24" fill="#f8fafc"/><text x="550" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">阻抗与导纳：相同目标动力学，不同因果方向</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" text-anchor="middle">
+<text x="275" y="105" font-size="25" font-weight="700" fill="#1e40af">阻抗 Impedance</text>
+<rect x="45" y="145" width="180" height="90" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="3"/><text x="135" y="180" font-size="19" fill="#1e40af">运动误差</text><text x="135" y="210" font-size="18" fill="#1e40af">Δx, Δẋ</text>
+<path d="M225 190H285" stroke="#64748b" stroke-width="4"/><path d="M275 180L290 190L275 200" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="290" y="145" width="180" height="90" rx="14" fill="#ffedd5" stroke="#f59e0b" stroke-width="3"/><text x="380" y="180" font-size="19" fill="#9a3412">虚拟动力学</text><text x="380" y="210" font-size="18" fill="#9a3412">M,D,K</text>
+<path d="M470 190H530" stroke="#64748b" stroke-width="4"/><path d="M520 180L535 190L520 200" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="535" y="145" width="180" height="90" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="3"/><text x="625" y="180" font-size="19" fill="#065f46">力/力矩命令</text><text x="625" y="210" font-size="18" fill="#065f46">F_cmd / τ_cmd</text>
+<text x="825" y="180" font-size="18" fill="#475569">典型力矩控制接口</text>
+
+<text x="825" y="105" font-size="25" font-weight="700" fill="#5b21b6">导纳 Admittance</text>
+<rect x="45" y="355" width="180" height="90" rx="14" fill="#ffedd5" stroke="#f59e0b" stroke-width="3"/><text x="135" y="390" font-size="19" fill="#9a3412">同向力误差</text><text x="135" y="420" font-size="18" fill="#9a3412">F_ext − F_ref</text>
+<path d="M225 400H285" stroke="#64748b" stroke-width="4"/><path d="M275 390L290 400L275 410" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="290" y="355" width="180" height="90" rx="14" fill="#ede9fe" stroke="#8b5cf6" stroke-width="3"/><text x="380" y="390" font-size="19" fill="#5b21b6">虚拟动力学</text><text x="380" y="420" font-size="18" fill="#5b21b6">M,D,K</text>
+<path d="M470 400H530" stroke="#64748b" stroke-width="4"/><path d="M520 390L535 400L520 410" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="535" y="355" width="180" height="90" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="3"/><text x="625" y="390" font-size="19" fill="#065f46">运动修正</text><text x="625" y="420" font-size="18" fill="#065f46">Δx / Δẋ</text>
+<text x="825" y="390" font-size="18" fill="#475569">典型位置/速度内环接口</text>
+<text x="550" y="515" font-size="19" fill="#334155">同一关系：M_d Δẍ + D_d Δẋ + K_d Δx = F_ext − F_ref</text>
+</g></svg>

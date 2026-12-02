@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="570" viewBox="0 0 1050 570">
+<rect width="1050" height="570" rx="24" fill="#f8fafc"/><text x="525" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">双臂合 Wrench 与内力分解</text>
+<rect x="350" y="155" width="350" height="200" rx="20" fill="#d1fae5" stroke="#059669" stroke-width="4"/><text x="525" y="225" text-anchor="middle" font-size="28" font-weight="700" fill="#065f46">刚性物体 O</text><text x="525" y="270" text-anchor="middle" font-size="21" fill="#065f46">F_O = G F_g</text>
+<circle cx="350" cy="255" r="14" fill="#2563eb"/><circle cx="700" cy="255" r="14" fill="#d97706"/>
+<path d="M90 255H330" stroke="#2563eb" stroke-width="7"/><path d="M310 240L335 255L310 270" fill="none" stroke="#2563eb" stroke-width="7"/><path d="M960 255H720" stroke="#d97706" stroke-width="7"/><path d="M740 240L715 255L740 270" fill="none" stroke="#d97706" stroke-width="7"/>
+<text x="180" y="225" font-size="24" fill="#1d4ed8">F_L</text><text x="850" y="225" font-size="24" fill="#b45309">F_R</text>
+<rect x="80" y="395" width="390" height="100" rx="16" fill="#dbeafe" stroke="#3b82f6" stroke-width="3"/><text x="275" y="435" text-anchor="middle" font-size="23" font-weight="700" fill="#1e40af">物体合 Wrench</text><text x="275" y="472" text-anchor="middle" font-size="21" fill="#1e40af">负责整体运动/受力</text>
+<rect x="580" y="395" width="390" height="100" rx="16" fill="#ffedd5" stroke="#f59e0b" stroke-width="3"/><text x="775" y="435" text-anchor="middle" font-size="23" font-weight="700" fill="#9a3412">内部 Wrench</text><text x="775" y="472" text-anchor="middle" font-size="21" fill="#9a3412">G F_int = 0，不改变物体合力</text>
+<path d="M525 355V375H275V395M525 375H775V395" stroke="#64748b" stroke-width="3" fill="none"/>
+<text x="525" y="545" text-anchor="middle" font-size="18" fill="#475569">物体不动 ≠ 双臂无载荷；必须区分合力与内部作用力</text></svg>

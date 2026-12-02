@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="1100" height="620" rx="24" fill="#f8fafc"/><text x="550" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">双臂刚性抓取：统一坐标系与 SE(3) 变换</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif">
+<path d="M100 500L250 500L250 340" stroke="#64748b" stroke-width="5" fill="none"/><text x="80" y="535" font-size="22" fill="#475569">公共基座 B</text>
+<path d="M100 500L180 360L330 260L430 270" stroke="#3b82f6" stroke-width="26" stroke-linecap="round" fill="none"/><circle cx="430" cy="270" r="16" fill="#1d4ed8"/><text x="220" y="330" font-size="23" fill="#1d4ed8">左臂 L</text>
+<path d="M1000 500L920 360L770 260L670 270" stroke="#f59e0b" stroke-width="26" stroke-linecap="round" fill="none"/><circle cx="670" cy="270" r="16" fill="#b45309"/><text x="820" y="330" font-size="23" fill="#b45309">右臂 R</text>
+<rect x="430" y="205" width="240" height="130" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="4"/><text x="550" y="260" text-anchor="middle" font-size="25" font-weight="700" fill="#065f46">物体 O</text><text x="550" y="300" text-anchor="middle" font-size="18" fill="#065f46">刚性箱体</text>
+<path d="M430 270L430 160" stroke="#2563eb" stroke-width="3"/><path d="M430 270L520 270" stroke="#16a34a" stroke-width="3"/><text x="440" y="150" font-size="18" fill="#2563eb">抓取坐标系 L</text>
+<path d="M670 270L670 160" stroke="#b45309" stroke-width="3"/><text x="675" y="150" font-size="18" fill="#b45309">抓取坐标系 R</text>
+<path d="M550 205V105" stroke="#059669" stroke-width="3"/><text x="565" y="100" font-size="18" fill="#059669">物体坐标系 O</text>
+<rect x="180" y="560" width="740" height="42" rx="10" fill="#e0e7ff"/><text x="550" y="588" text-anchor="middle" font-size="20" fill="#3730a3">B T_L = B T_O · O T_L     |     B T_R = B T_O · O T_R</text>
+</g></svg>

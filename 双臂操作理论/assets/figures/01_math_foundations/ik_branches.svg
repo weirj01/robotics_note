@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" font-family="Noto Sans CJK SC, sans-serif"><title>2R位置IK：同一目标，两种肘分支</title>
+<defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#536981"/></marker></defs>
+<rect width="1100" height="540" fill="#f8fafc"/>
+<text x="30" y="43" font-size="26" fill="#18314b" font-weight="bold">2R位置IK：同一目标，两种肘分支</text>
+<path d="M140 390L340 190" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M140 390L340 390L340 190" fill="none" stroke="#3478c4" stroke-width="9" stroke-linejoin="round"/>
+<path d="M140 390L140 190L340 190" fill="none" stroke="#ce8528" stroke-width="9" stroke-linejoin="round"/>
+<circle cx="140" cy="390" r="7" fill="#253b52"/>
+<circle cx="340" cy="190" r="7" fill="#253b52"/>
+<circle cx="140" cy="190" r="7" fill="#253b52"/>
+<circle cx="340" cy="390" r="7" fill="#253b52"/>
+<text x="60" y="430" font-size="20" fill="#253b52" text-anchor="start">基座 (0,0)</text>
+<text x="352" y="185" font-size="18" fill="#253b52" text-anchor="start">目标 (0.5,0.5) m</text>
+<text x="170" y="372" font-size="18" fill="#2462a0" text-anchor="start">正支肘点 (0.5,0)</text>
+<text x="35" y="155" font-size="18" fill="#98611c" text-anchor="start">负支肘点 (0,0.5)</text>
+<text x="210" y="285" font-size="18" fill="#253b52" text-anchor="start">γ = 45°</text>
+<rect x="570" y="125" width="490" height="145" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="815.0" y="157" font-size="21" fill="#253b52" text-anchor="middle">几何关系：γ = q₁ + β</text>
+<text x="815.0" y="187" font-size="18" fill="#253b52" text-anchor="middle">β 是总端点向量相对第一杆的偏角</text>
+<text x="815.0" y="213" font-size="18" fill="#253b52" text-anchor="middle">β = atan2(l₂ sin q₂, l₁+l₂ cos q₂)</text>
+<rect x="570" y="315" width="490" height="140" rx="12" fill="#e5f4eb" stroke="#94a8c0"/>
+<text x="815.0" y="347" font-size="21" fill="#253b52" text-anchor="middle">本例 l₁=l₂=0.5 m</text>
+<text x="815.0" y="377" font-size="18" fill="#253b52" text-anchor="middle">正支：(q₁,q₂)=(0°,90°)</text>
+<text x="815.0" y="403" font-size="18" fill="#253b52" text-anchor="middle">负支：(q₁,q₂)=(90°,−90°)</text>
+<text x="40" y="500" font-size="20" fill="#253b52" text-anchor="start">分支区分构型几何；两支位置相同，但总朝向分别为90°和0°。</text>
+</svg>

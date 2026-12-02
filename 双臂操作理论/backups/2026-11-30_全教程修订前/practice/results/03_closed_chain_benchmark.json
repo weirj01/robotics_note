@@ -1,0 +1,632 @@
+{
+  "model": "planar_pin_grasp",
+  "max_iter": 800,
+  "groups": {
+    "ambient": {
+      "runs": [
+        {
+          "seed": 0,
+          "elapsed_s": 0.2089738859795034,
+          "iterations": 34,
+          "status": "SUCCESS",
+          "nodes": 221,
+          "length_rad": 3.8221766748214314,
+          "max_closure_m": 4.1047909515867786e-10,
+          "min_distance_m": 0.01601288128062979
+        },
+        {
+          "seed": 1,
+          "elapsed_s": 0.31399155291728675,
+          "iterations": 98,
+          "status": "SUCCESS",
+          "nodes": 164,
+          "length_rad": 2.68262400552468,
+          "max_closure_m": 8.248415839240408e-10,
+          "min_distance_m": 0.017009259218781908
+        },
+        {
+          "seed": 2,
+          "elapsed_s": 0.15003554290160537,
+          "iterations": 28,
+          "status": "SUCCESS",
+          "nodes": 197,
+          "length_rad": 2.941627777229754,
+          "max_closure_m": 3.9098668747072907e-10,
+          "min_distance_m": 0.01992199698885337
+        },
+        {
+          "seed": 3,
+          "elapsed_s": 0.1727957429829985,
+          "iterations": 28,
+          "status": "SUCCESS",
+          "nodes": 196,
+          "length_rad": 3.1135476738292125,
+          "max_closure_m": 9.57853130145736e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 4,
+          "elapsed_s": 0.12710595689713955,
+          "iterations": 18,
+          "status": "SUCCESS",
+          "nodes": 203,
+          "length_rad": 3.1238781758619774,
+          "max_closure_m": 7.040981131467561e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 5,
+          "elapsed_s": 0.26652352581731975,
+          "iterations": 62,
+          "status": "SUCCESS",
+          "nodes": 202,
+          "length_rad": 3.626186440902405,
+          "max_closure_m": 7.275091640224218e-10,
+          "min_distance_m": 0.02138325201581376
+        },
+        {
+          "seed": 6,
+          "elapsed_s": 0.14377586590126157,
+          "iterations": 22,
+          "status": "SUCCESS",
+          "nodes": 188,
+          "length_rad": 3.039929245323767,
+          "max_closure_m": 6.877532987559221e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 7,
+          "elapsed_s": 0.15033437893725932,
+          "iterations": 16,
+          "status": "SUCCESS",
+          "nodes": 208,
+          "length_rad": 3.089088341755496,
+          "max_closure_m": 8.009236607264825e-10,
+          "min_distance_m": 0.017569194972240534
+        },
+        {
+          "seed": 8,
+          "elapsed_s": 0.12805725098587573,
+          "iterations": 18,
+          "status": "SUCCESS",
+          "nodes": 189,
+          "length_rad": 3.131812860617191,
+          "max_closure_m": 4.416480514635168e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 9,
+          "elapsed_s": 0.19556645606644452,
+          "iterations": 48,
+          "status": "SUCCESS",
+          "nodes": 218,
+          "length_rad": 3.484718221217106,
+          "max_closure_m": 5.979500228292522e-10,
+          "min_distance_m": 0.015364799813162577
+        },
+        {
+          "seed": 10,
+          "elapsed_s": 0.4575056559406221,
+          "iterations": 142,
+          "status": "SUCCESS",
+          "nodes": 209,
+          "length_rad": 3.5345402120337415,
+          "max_closure_m": 9.611753060134731e-10,
+          "min_distance_m": 0.015148064746811837
+        },
+        {
+          "seed": 11,
+          "elapsed_s": 0.10642716311849654,
+          "iterations": 8,
+          "status": "SUCCESS",
+          "nodes": 186,
+          "length_rad": 2.6902181674127252,
+          "max_closure_m": 2.446197688854568e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 12,
+          "elapsed_s": 0.18524713278748095,
+          "iterations": 48,
+          "status": "SUCCESS",
+          "nodes": 177,
+          "length_rad": 3.0878045182529674,
+          "max_closure_m": 9.422127522640267e-10,
+          "min_distance_m": 0.016284951710554024
+        },
+        {
+          "seed": 13,
+          "elapsed_s": 0.32274613506160676,
+          "iterations": 80,
+          "status": "SUCCESS",
+          "nodes": 234,
+          "length_rad": 3.3475962601779816,
+          "max_closure_m": 6.388966022896625e-10,
+          "min_distance_m": 0.018443069867466633
+        },
+        {
+          "seed": 14,
+          "elapsed_s": 0.12602365389466286,
+          "iterations": 16,
+          "status": "SUCCESS",
+          "nodes": 165,
+          "length_rad": 2.649676843288046,
+          "max_closure_m": 1.7019280429408923e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 15,
+          "elapsed_s": 0.20723451604135334,
+          "iterations": 44,
+          "status": "SUCCESS",
+          "nodes": 274,
+          "length_rad": 4.113175663178334,
+          "max_closure_m": 5.300530570018225e-10,
+          "min_distance_m": 0.020005532284446154
+        },
+        {
+          "seed": 16,
+          "elapsed_s": 0.31659336807206273,
+          "iterations": 62,
+          "status": "SUCCESS",
+          "nodes": 223,
+          "length_rad": 3.788460419940664,
+          "max_closure_m": 4.95178953396902e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 17,
+          "elapsed_s": 0.17763045383617282,
+          "iterations": 30,
+          "status": "SUCCESS",
+          "nodes": 212,
+          "length_rad": 3.291899684180979,
+          "max_closure_m": 7.725965422977765e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 18,
+          "elapsed_s": 0.18580087600275874,
+          "iterations": 38,
+          "status": "SUCCESS",
+          "nodes": 199,
+          "length_rad": 3.468442972972122,
+          "max_closure_m": 6.742347236077251e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 19,
+          "elapsed_s": 0.26224021799862385,
+          "iterations": 64,
+          "status": "SUCCESS",
+          "nodes": 216,
+          "length_rad": 3.576388409622692,
+          "max_closure_m": 5.10654574181757e-10,
+          "min_distance_m": 0.020341258795803202
+        },
+        {
+          "seed": 20,
+          "elapsed_s": 0.16747174598276615,
+          "iterations": 43,
+          "status": "SUCCESS",
+          "nodes": 206,
+          "length_rad": 3.285790732780816,
+          "max_closure_m": 8.112057137132922e-10,
+          "min_distance_m": 0.02195913157633729
+        },
+        {
+          "seed": 21,
+          "elapsed_s": 0.18129692901857197,
+          "iterations": 26,
+          "status": "SUCCESS",
+          "nodes": 235,
+          "length_rad": 3.734525124165869,
+          "max_closure_m": 2.1687301954287364e-10,
+          "min_distance_m": 0.018747079096437483
+        },
+        {
+          "seed": 22,
+          "elapsed_s": 0.2482172860763967,
+          "iterations": 70,
+          "status": "SUCCESS",
+          "nodes": 205,
+          "length_rad": 3.151282752035299,
+          "max_closure_m": 9.566043512876377e-10,
+          "min_distance_m": 0.01632400879121776
+        },
+        {
+          "seed": 23,
+          "elapsed_s": 0.20927981194108725,
+          "iterations": 51,
+          "status": "SUCCESS",
+          "nodes": 225,
+          "length_rad": 3.649368837976399,
+          "max_closure_m": 8.07106992350981e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 24,
+          "elapsed_s": 0.24018828594125807,
+          "iterations": 56,
+          "status": "SUCCESS",
+          "nodes": 239,
+          "length_rad": 3.5844877187968502,
+          "max_closure_m": 5.740235509144043e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 25,
+          "elapsed_s": 0.23219098104164004,
+          "iterations": 56,
+          "status": "SUCCESS",
+          "nodes": 235,
+          "length_rad": 3.8810972931632985,
+          "max_closure_m": 4.670970832343357e-10,
+          "min_distance_m": 0.019732956927445117
+        },
+        {
+          "seed": 26,
+          "elapsed_s": 0.23755977512337267,
+          "iterations": 67,
+          "status": "SUCCESS",
+          "nodes": 230,
+          "length_rad": 4.474744006256859,
+          "max_closure_m": 5.848907469463427e-10,
+          "min_distance_m": 0.016001645738134077
+        },
+        {
+          "seed": 27,
+          "elapsed_s": 0.14652200508862734,
+          "iterations": 20,
+          "status": "SUCCESS",
+          "nodes": 190,
+          "length_rad": 3.1810974853722134,
+          "max_closure_m": 8.069394041854139e-10,
+          "min_distance_m": 0.01572605859690944
+        },
+        {
+          "seed": 28,
+          "elapsed_s": 0.19091393798589706,
+          "iterations": 43,
+          "status": "SUCCESS",
+          "nodes": 223,
+          "length_rad": 3.4520531367718252,
+          "max_closure_m": 6.889354087213917e-10,
+          "min_distance_m": 0.021682936997466526
+        },
+        {
+          "seed": 29,
+          "elapsed_s": 0.17356878193095326,
+          "iterations": 34,
+          "status": "SUCCESS",
+          "nodes": 193,
+          "length_rad": 3.3343078833745987,
+          "max_closure_m": 7.454026840214567e-10,
+          "min_distance_m": 0.02178233140638665
+        }
+      ],
+      "successes": 30,
+      "attempts": 30,
+      "success_rate": 1.0,
+      "successful_time_p50_s": 0.1883574069943279,
+      "successful_time_p95_s": 0.3199773899163119,
+      "failures": []
+    },
+    "tangent": {
+      "runs": [
+        {
+          "seed": 0,
+          "elapsed_s": 0.11683388310484588,
+          "iterations": 3,
+          "status": "SUCCESS",
+          "nodes": 188,
+          "length_rad": 3.285231441663295,
+          "max_closure_m": 4.039855117099478e-10,
+          "min_distance_m": 0.01583248273860352
+        },
+        {
+          "seed": 1,
+          "elapsed_s": 0.1723392040003091,
+          "iterations": 32,
+          "status": "SUCCESS",
+          "nodes": 241,
+          "length_rad": 3.2617967343804044,
+          "max_closure_m": 7.019316794476538e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 2,
+          "elapsed_s": 0.10812748596072197,
+          "iterations": 8,
+          "status": "SUCCESS",
+          "nodes": 183,
+          "length_rad": 2.739577073022541,
+          "max_closure_m": 5.760949495225987e-10,
+          "min_distance_m": 0.018846143746717406
+        },
+        {
+          "seed": 3,
+          "elapsed_s": 0.1650589839555323,
+          "iterations": 4,
+          "status": "SUCCESS",
+          "nodes": 240,
+          "length_rad": 2.9342580842718116,
+          "max_closure_m": 9.812708423595495e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 4,
+          "elapsed_s": 0.1136746231932193,
+          "iterations": 10,
+          "status": "SUCCESS",
+          "nodes": 178,
+          "length_rad": 2.765114668549693,
+          "max_closure_m": 3.1996422178437456e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 5,
+          "elapsed_s": 0.10984105989336967,
+          "iterations": 6,
+          "status": "SUCCESS",
+          "nodes": 190,
+          "length_rad": 2.8471416977626998,
+          "max_closure_m": 1.7437618016202805e-10,
+          "min_distance_m": 0.020050146956723594
+        },
+        {
+          "seed": 6,
+          "elapsed_s": 0.09846242098137736,
+          "iterations": 4,
+          "status": "SUCCESS",
+          "nodes": 171,
+          "length_rad": 2.828333392940978,
+          "max_closure_m": 8.209888324728354e-11,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 7,
+          "elapsed_s": 0.10123424208723009,
+          "iterations": 2,
+          "status": "SUCCESS",
+          "nodes": 188,
+          "length_rad": 2.875681862727336,
+          "max_closure_m": 2.0482937568289117e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 8,
+          "elapsed_s": 0.10553043289110065,
+          "iterations": 4,
+          "status": "SUCCESS",
+          "nodes": 171,
+          "length_rad": 2.8085755292184773,
+          "max_closure_m": 8.194196987609814e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 9,
+          "elapsed_s": 0.15160793787799776,
+          "iterations": 10,
+          "status": "SUCCESS",
+          "nodes": 198,
+          "length_rad": 2.7427354419574317,
+          "max_closure_m": 8.851223087802396e-10,
+          "min_distance_m": 0.02231377835594371
+        },
+        {
+          "seed": 10,
+          "elapsed_s": 0.11926240101456642,
+          "iterations": 7,
+          "status": "SUCCESS",
+          "nodes": 195,
+          "length_rad": 3.1456602988553914,
+          "max_closure_m": 5.375317413403025e-10,
+          "min_distance_m": 0.020231373140123243
+        },
+        {
+          "seed": 11,
+          "elapsed_s": 0.09734323481097817,
+          "iterations": 2,
+          "status": "SUCCESS",
+          "nodes": 181,
+          "length_rad": 2.7372829474134983,
+          "max_closure_m": 3.98110100441329e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 12,
+          "elapsed_s": 0.1355173229239881,
+          "iterations": 3,
+          "status": "SUCCESS",
+          "nodes": 174,
+          "length_rad": 2.788730274463798,
+          "max_closure_m": 8.493473702131382e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 13,
+          "elapsed_s": 0.12515862798318267,
+          "iterations": 4,
+          "status": "SUCCESS",
+          "nodes": 209,
+          "length_rad": 3.123477909307743,
+          "max_closure_m": 2.0705609449223061e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 14,
+          "elapsed_s": 0.09344445494934916,
+          "iterations": 4,
+          "status": "SUCCESS",
+          "nodes": 166,
+          "length_rad": 2.6410810632011614,
+          "max_closure_m": 3.173986629079195e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 15,
+          "elapsed_s": 0.19902287796139717,
+          "iterations": 10,
+          "status": "SUCCESS",
+          "nodes": 251,
+          "length_rad": 4.186710406448762,
+          "max_closure_m": 7.771144838741861e-11,
+          "min_distance_m": 0.019776442965156044
+        },
+        {
+          "seed": 16,
+          "elapsed_s": 0.10360103310085833,
+          "iterations": 4,
+          "status": "SUCCESS",
+          "nodes": 174,
+          "length_rad": 2.8095371153827413,
+          "max_closure_m": 1.408070882114032e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 17,
+          "elapsed_s": 0.11061160895042121,
+          "iterations": 6,
+          "status": "SUCCESS",
+          "nodes": 190,
+          "length_rad": 2.821413689170128,
+          "max_closure_m": 6.283885634061903e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 18,
+          "elapsed_s": 0.13519715401344,
+          "iterations": 16,
+          "status": "SUCCESS",
+          "nodes": 228,
+          "length_rad": 3.4318943054497835,
+          "max_closure_m": 3.557540928511571e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 19,
+          "elapsed_s": 0.12886299286037683,
+          "iterations": 5,
+          "status": "SUCCESS",
+          "nodes": 205,
+          "length_rad": 3.1589448240422136,
+          "max_closure_m": 1.6472517794241526e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 20,
+          "elapsed_s": 0.15599972219206393,
+          "iterations": 28,
+          "status": "SUCCESS",
+          "nodes": 209,
+          "length_rad": 3.0411437038033684,
+          "max_closure_m": 7.239298049910303e-10,
+          "min_distance_m": 0.015952968508735788
+        },
+        {
+          "seed": 21,
+          "elapsed_s": 0.09890333097428083,
+          "iterations": 2,
+          "status": "SUCCESS",
+          "nodes": 182,
+          "length_rad": 2.722719822001306,
+          "max_closure_m": 1.2567852314404604e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 22,
+          "elapsed_s": 0.1684508470352739,
+          "iterations": 28,
+          "status": "SUCCESS",
+          "nodes": 215,
+          "length_rad": 3.2943803647755834,
+          "max_closure_m": 8.92504126159821e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 23,
+          "elapsed_s": 0.09640148608013988,
+          "iterations": 2,
+          "status": "SUCCESS",
+          "nodes": 178,
+          "length_rad": 2.7226938148842623,
+          "max_closure_m": 6.829478094161345e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 24,
+          "elapsed_s": 0.21678022295236588,
+          "iterations": 32,
+          "status": "SUCCESS",
+          "nodes": 266,
+          "length_rad": 3.8854637001788577,
+          "max_closure_m": 8.977325549608395e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 25,
+          "elapsed_s": 0.1424179901368916,
+          "iterations": 13,
+          "status": "SUCCESS",
+          "nodes": 207,
+          "length_rad": 3.1795335877832995,
+          "max_closure_m": 4.342543546975719e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 26,
+          "elapsed_s": 0.13032824196852744,
+          "iterations": 19,
+          "status": "SUCCESS",
+          "nodes": 197,
+          "length_rad": 3.2307013424273032,
+          "max_closure_m": 2.644919283589786e-10,
+          "min_distance_m": 0.0181563041531283
+        },
+        {
+          "seed": 27,
+          "elapsed_s": 0.1083741697948426,
+          "iterations": 3,
+          "status": "SUCCESS",
+          "nodes": 190,
+          "length_rad": 3.149325127039476,
+          "max_closure_m": 3.9143399632735054e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 28,
+          "elapsed_s": 0.1308774899225682,
+          "iterations": 6,
+          "status": "SUCCESS",
+          "nodes": 220,
+          "length_rad": 3.1446009158565973,
+          "max_closure_m": 2.9007563018268456e-10,
+          "min_distance_m": 0.022381723558914185
+        },
+        {
+          "seed": 29,
+          "elapsed_s": 0.13800406618975103,
+          "iterations": 10,
+          "status": "SUCCESS",
+          "nodes": 200,
+          "length_rad": 3.0604944848108335,
+          "max_closure_m": 4.867447001011271e-10,
+          "min_distance_m": 0.022381723558914185
+        }
+      ],
+      "successes": 30,
+      "attempts": 30,
+      "success_rate": 1.0,
+      "successful_time_p50_s": 0.12221051449887455,
+      "successful_time_p95_s": 0.18701522467890747,
+      "failures": []
+    }
+  },
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "1.21.5",
+    "scipy": "1.8.0"
+  },
+  "scope": "single scene, two prediction variants, sampled validation; no Atlas/TB or industrial performance claim"
+}

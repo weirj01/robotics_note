@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="590" viewBox="0 0 1400 590" role="img"><title>第8章：问题、数学与计算产物</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8" fill="#526580"/></marker></defs>
+<rect width="1400" height="590" fill="#f7f9fc"/>
+<text x="40" y="48" font-family="sans-serif" font-size="27" fill="#172c46">第8章：问题、数学与计算产物</text>
+<path d="M430 172.5 L505 172.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="385.5" y="141.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="467.5" y="159.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">建立优化问题</text>
+<path d="M895 172.5 L970 172.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="850.5" y="141.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="932.5" y="159.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">求局部更新</text>
+<path d="M1165.0 245 L1165.0 317 L235.0 317 L235.0 355" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="618.0" y="293" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="700.0" y="311" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">复验非线性量</text>
+<path d="M430 427.5 L505 427.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="385.5" y="396.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="467.5" y="414.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">仅接受合法改善</text>
+<path d="M895 427.5 L970 427.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="850.5" y="396.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="932.5" y="414.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">旧时长不继承</text>
+<rect x="40" y="100" width="390" height="145" rx="14" fill="#e5efff" stroke="#9baac0"/>
+<text x="60" y="138" font-family="sans-serif" font-size="20" fill="#172c46">已有合法路径与质量目标</text>
+<rect x="505" y="100" width="390" height="145" rx="14" fill="#e4f5ee" stroke="#9baac0"/>
+<text x="525" y="138" font-family="sans-serif" font-size="20" fill="#172c46">多节点变量、代价与约束</text>
+<rect x="970" y="100" width="390" height="145" rx="14" fill="#f9efd9" stroke="#9baac0"/>
+<text x="990" y="138" font-family="sans-serif" font-size="20" fill="#172c46">SQP /</text>
+<text x="990" y="167" font-family="sans-serif" font-size="20" fill="#172c46">稀疏QP｜接受、恢复和回退</text>
+<rect x="40" y="355" width="390" height="145" rx="14" fill="#eee8fc" stroke="#9baac0"/>
+<text x="60" y="393" font-family="sans-serif" font-size="20" fill="#172c46">候选新几何的真实有效性检查</text>
+<rect x="505" y="355" width="390" height="145" rx="14" fill="#e2f3f6" stroke="#9baac0"/>
+<text x="525" y="393" font-family="sans-serif" font-size="20" fill="#172c46">保存改善后的实际曲线</text>
+<rect x="970" y="355" width="390" height="145" rx="14" fill="#fbe9e6" stroke="#9baac0"/>
+<text x="990" y="393" font-family="sans-serif" font-size="20" fill="#172c46">返回第7章或第9章｜重新求导与定时</text>
+<text x="40" y="555" font-family="sans-serif" font-size="18" fill="#526580">箭头说明计算与依赖；备选分支不要求全部执行，颜色仅区分节点。</text></svg>

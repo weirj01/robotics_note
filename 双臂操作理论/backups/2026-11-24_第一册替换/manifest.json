@@ -1,0 +1,235 @@
+{
+  "date": "2026-11-24",
+  "old": [
+    {
+      "path": "01_公共数学基础.md",
+      "sha256": "89d6cc160564d52686a348ac7e63941be07c19ad340e8c5f41cf52975e5508cb"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3ad74048490f1aac46aac4c51c9f229acba2498692b22b9d2af188aa77b63501"
+    },
+    {
+      "path": "00_知识地图与公式速查.md",
+      "sha256": "ba31c4b1fe46861a47c7e6e461917c59f9a21b0fb89e6419312cc18913fdf104"
+    },
+    {
+      "path": "practice/README.md",
+      "sha256": "567f70bba7df499792b613d6f67c409501979b350b27c76726ea53ece1446dc1"
+    },
+    {
+      "path": "practice/math_foundations.py",
+      "sha256": "0ff043e4453a8458fe613b41e6f8da4e94fcc8156dd604d09aafae986406ed2c"
+    },
+    {
+      "path": "practice/demos/01_math_foundations.html",
+      "sha256": "9eab2b4c917e2d1af8ae24bc5499ff48e7ab821f0c626ade373c396fcd5c041d"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/control.svg",
+      "sha256": "73cf12f4eec7bcc3406993774e02801b3ec7e47c949feff69beba34a5fa37aee"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/cooperative.svg",
+      "sha256": "446551a916c0606e73d9f1bdce4f188f4bcda1226773df3d0589bfaab286b3da"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/duality.svg",
+      "sha256": "d224339d0f62f3e856d9edcc61f48d9456f033b62648804e768b46f82d1ffdd0"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/dynamics.svg",
+      "sha256": "df8fd4c948369d4f1dcb9f75f940e9c65b785dfca0d69d7588f52dad4a04fff8"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/geometry.svg",
+      "sha256": "85d4e60338aff62d053caa2458bb1acff2a6cbea32a317fcd969f3e3f365889a"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/internal.svg",
+      "sha256": "6999a89a62cbeedcf3bc6346525bcfbec562f448a9338e2d251f71ba2c91228b"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/map.svg",
+      "sha256": "2f6ff3bdc0f281d4e889df863f742a5d72fdf9849e10505b2c79571048a55f44"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/mdk.svg",
+      "sha256": "14dafd1b751a86b2228b8e6bdc813291984317dcfe2ef8217399be774edb601c"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/planning.svg",
+      "sha256": "c580c9f02753e0d88437e958422b2f5a40ee0b4f17cda9625df53bd0d88f7168"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/projection.svg",
+      "sha256": "b0a87946e060dd078529fda41efafbf86fcc06ebaf36e7e11cf85be0000b7028"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/qp.svg",
+      "sha256": "4466724f6e19e2b76abfbc0570fdc1b1168148eac04c53975494e018ace21173"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/response.svg",
+      "sha256": "0f6e25d09a304d68e0e3729c6bf212825161c213fbace05fd3bddcff0195d66e"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/solver.svg",
+      "sha256": "f7bdee7fb6206f65216f3e9a75b2a55f008d0b3082bccd849baf87a12ebe8ed3"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/svd.svg",
+      "sha256": "83f4ca7af2f8c0e94a3da6085c61a3c999c77dbe2fef98d909d60c5993f38eea"
+    },
+    {
+      "path": "assets/figures/01_math_foundations/velocity.svg",
+      "sha256": "ef2e68b1a372976cb474d543fedff822738bb3c8d751c0c85c33b11d2f2567a5"
+    }
+  ],
+  "source": [
+    {
+      "path": "README.md",
+      "sha256": "c17a550e5a412f51c6391a88767171f9a4adbbcd1d807ebd445059e226fb1bdf"
+    },
+    {
+      "path": "chapters/01.md",
+      "sha256": "c543ad23c62735aff73293466d467c3e83802ae68ae2270a94d5c53f763a5247"
+    },
+    {
+      "path": "chapters/02.md",
+      "sha256": "d7784fa8eba940e56671f973d076e7d70db0318291f5bea0c45e44101c487524"
+    },
+    {
+      "path": "chapters/03.md",
+      "sha256": "4786f387e66e5cf987341f60dbcd17aab66bf48c0ac613f9818db7905aa34351"
+    },
+    {
+      "path": "chapters/04.md",
+      "sha256": "5e1fb1e84db7cb2382227007294864dee6be59ae47fc8adf2e4f9e8c84db301b"
+    },
+    {
+      "path": "chapters/05.md",
+      "sha256": "a78d9464f255727e6ac2319403946d0561380b00aee3808bcc7b5eaa03579ee9"
+    },
+    {
+      "path": "coverage.md",
+      "sha256": "2376a5b163a6480d338c6ee4d461880a7353f515ba374e4c48910960865078fd"
+    },
+    {
+      "path": "demos/index.html",
+      "sha256": "26ff4fcffc99d7f6caada1eb349dba0e8121bf41ad0f2b5bba17b4c4ce9df404"
+    },
+    {
+      "path": "examples/core.py",
+      "sha256": "0ff043e4453a8458fe613b41e6f8da4e94fcc8156dd604d09aafae986406ed2c"
+    },
+    {
+      "path": "examples/extended.py",
+      "sha256": "b6cfe60efceae2675a6efdc0c29d34a77ec3e253800f6dc42e1c8de169f13321"
+    },
+    {
+      "path": "figures/contact_response.svg",
+      "sha256": "6321fb7c9cb24ca7e619bbcfd3b0d7d469c898ffd62766ff0698c8be9e16d494"
+    },
+    {
+      "path": "figures/control.svg",
+      "sha256": "73cf12f4eec7bcc3406993774e02801b3ec7e47c949feff69beba34a5fa37aee"
+    },
+    {
+      "path": "figures/cooperative.svg",
+      "sha256": "446551a916c0606e73d9f1bdce4f188f4bcda1226773df3d0589bfaab286b3da"
+    },
+    {
+      "path": "figures/dls_gain.svg",
+      "sha256": "9d948559fbd5a79c835e07d590ee8309fb3cb34271ed50d2dd96b9fef8dee8ad"
+    },
+    {
+      "path": "figures/duality.svg",
+      "sha256": "d224339d0f62f3e856d9edcc61f48d9456f033b62648804e768b46f82d1ffdd0"
+    },
+    {
+      "path": "figures/dynamics.svg",
+      "sha256": "df8fd4c948369d4f1dcb9f75f940e9c65b785dfca0d69d7588f52dad4a04fff8"
+    },
+    {
+      "path": "figures/force_cases.svg",
+      "sha256": "4a4f153e86e138ba7a33f3091f8e7cf91761a44ab5c57ff867efacafcd66b4bb"
+    },
+    {
+      "path": "figures/geometry.svg",
+      "sha256": "85d4e60338aff62d053caa2458bb1acff2a6cbea32a317fcd969f3e3f365889a"
+    },
+    {
+      "path": "figures/internal.svg",
+      "sha256": "6999a89a62cbeedcf3bc6346525bcfbec562f448a9338e2d251f71ba2c91228b"
+    },
+    {
+      "path": "figures/map.svg",
+      "sha256": "2f6ff3bdc0f281d4e889df863f742a5d72fdf9849e10505b2c79571048a55f44"
+    },
+    {
+      "path": "figures/mdk.svg",
+      "sha256": "14dafd1b751a86b2228b8e6bdc813291984317dcfe2ef8217399be774edb601c"
+    },
+    {
+      "path": "figures/planning.svg",
+      "sha256": "c580c9f02753e0d88437e958422b2f5a40ee0b4f17cda9625df53bd0d88f7168"
+    },
+    {
+      "path": "figures/projection.svg",
+      "sha256": "b0a87946e060dd078529fda41efafbf86fcc06ebaf36e7e11cf85be0000b7028"
+    },
+    {
+      "path": "figures/qp.svg",
+      "sha256": "4466724f6e19e2b76abfbc0570fdc1b1168148eac04c53975494e018ace21173"
+    },
+    {
+      "path": "figures/qp_cooperation.svg",
+      "sha256": "8223f5537d5609475709c9ff2d83174caf5aec7fa883dc3b80d067d19d4c804f"
+    },
+    {
+      "path": "figures/response.svg",
+      "sha256": "0f6e25d09a304d68e0e3729c6bf212825161c213fbace05fd3bddcff0195d66e"
+    },
+    {
+      "path": "figures/rotation_velocity.svg",
+      "sha256": "de45139282dc6322090f451208bc11b9cec6dd7edb31bc82140388c4677517dd"
+    },
+    {
+      "path": "figures/solver.svg",
+      "sha256": "f7bdee7fb6206f65216f3e9a75b2a55f008d0b3082bccd849baf87a12ebe8ed3"
+    },
+    {
+      "path": "figures/svd.svg",
+      "sha256": "83f4ca7af2f8c0e94a3da6085c61a3c999c77dbe2fef98d909d60c5993f38eea"
+    },
+    {
+      "path": "figures/tangent_drift.svg",
+      "sha256": "4db407b1922795d09b46a6988011f7d300d759529d89adf6fff3c5794c8601de"
+    },
+    {
+      "path": "figures/transform_example.svg",
+      "sha256": "5b7f933c3feb41ef2257b2ef72287a06d273b08c8f2aa446b4b31de22467aea6"
+    },
+    {
+      "path": "figures/velocity.svg",
+      "sha256": "ef2e68b1a372976cb474d543fedff822738bb3c8d751c0c85c33b11d2f2567a5"
+    },
+    {
+      "path": "references.md",
+      "sha256": "a0a0f417f7be13e386670d440ef1f422627d3777793c4bd674cd515dfcc54840"
+    },
+    {
+      "path": "review.md",
+      "sha256": "9609958ce6de0f0787c32db6c270d4567cce9705eded5f332226520527fd1719"
+    },
+    {
+      "path": "tests/results.txt",
+      "sha256": "7a4879d56d52b8f6d5511122e44e39a6ca23d92de8c90bd60dbaf0ef3a46605d"
+    },
+    {
+      "path": "tests/test_math.py",
+      "sha256": "5c3a973a144dbbe73d155ac999719fa9a6abda9878d761fe713e0c79b50b16de"
+    }
+  ]
+}

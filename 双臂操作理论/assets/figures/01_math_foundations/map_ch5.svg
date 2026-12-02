@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810">
+<title>第5章：解析工具到联合约束求解</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1100" height="810" rx="16" fill="white"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+<text x="550" y="38" font-size="25" font-weight="bold" fill="#20344e">第5章：解析工具到联合约束求解</text>
+<text x="550" y="70" font-size="17" fill="#64748b">SVD解释方向增益；正则化、冗余与限制处理各有作用</text>
+<g id="a"><rect x="340" y="110" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="550.0" y="139" font-size="21" font-weight="bold" fill="#245ba1">线性任务与关节速度</text>
+<text x="550.0" y="168" font-size="18" fill="#34465b">J q̇ = V；可达性与最小范数</text>
+<text x="550.0" y="194" font-size="18" fill="#34465b">前置：线性代数；第2章任务动机</text>
+</g>
+<g id="b"><rect x="340" y="275" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="550.0" y="304" font-size="21" font-weight="bold" fill="#6145a0">伪逆与SVD</text>
+<text x="550.0" y="333" font-size="18" fill="#34465b">J = U Σ Wᵀ，非零增益取倒数</text>
+<text x="550.0" y="359" font-size="18" fill="#34465b">弱方向解释求逆放大</text>
+</g>
+<g id="c"><rect x="80" y="440" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="290.0" y="469" font-size="21" font-weight="bold" fill="#6145a0">阻尼最小二乘</text>
+<text x="290.0" y="498" font-size="18" fill="#34465b">增益 σ / (σ² + λ²)</text>
+<text x="290.0" y="524" font-size="18" fill="#34465b">用跟踪误差换取有限速度</text>
+</g>
+<g id="d"><rect x="600" y="440" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="810.0" y="469" font-size="21" font-weight="bold" fill="#6145a0">精确零空间与次任务</text>
+<text x="810.0" y="498" font-size="18" fill="#34465b">N = I − J†J，JN = 0</text>
+<text x="810.0" y="524" font-size="18" fill="#34465b">阻尼版本不保证严格零空间</text>
+</g>
+<g id="f"><rect x="340" y="605" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="550.0" y="634" font-size="21" font-weight="bold" fill="#23734e">联立目标与硬限制的QP</text>
+<text x="550.0" y="663" font-size="18" fill="#34465b">另加入闭链、边界及距离约束</text>
+<text x="550.0" y="689" font-size="18" fill="#34465b">不可行需处理；不代替全局规划</text>
+</g>
+<path data-from="a" data-to="b" d="M550 215 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="b" data-to="c" d="M450 380 V410 H290 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="b" data-to="d" d="M650 380 V410 H810 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="c" data-to="f" d="M290 545 V575 H450 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="d" data-to="f" d="M810 545 V575 H650 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="786" font-size="17" fill="#475569">分支是工具的不同作用，可按问题组合；HQP在本册仅作扩展概念。</text></g></svg>

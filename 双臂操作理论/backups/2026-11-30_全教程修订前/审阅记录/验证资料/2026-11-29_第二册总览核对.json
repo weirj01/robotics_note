@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "python": "3.12.5",
+  "numpy": "2.5.5",
+  "seed": 20261129,
+  "random_trials": 25,
+  "tolerance": 1e-10,
+  "local_links_checked": 171,
+  "chapter_count": 5,
+  "algebra_max_errors": {
+    "velocity_constraint": 8.19860229554919e-15,
+    "correction_vs_kkt": 1.733245729518369e-15,
+    "power": 1.9984014443252818e-15,
+    "torque": 4.710277376051325e-15,
+    "reachable_direction": 0.0
+  },
+  "scope": "overview static checks and independent small-matrix properties; no full implementation or human trial",
+  "command": "C:/Python312/python.exe -B -X utf8 <this script>"
+}

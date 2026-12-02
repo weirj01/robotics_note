@@ -1,0 +1,20 @@
+<svg width="350" height="355" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 355" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="355" fill="white"/>
+<rect x="35" y="5" width="280" height="43" rx="6" fill="#dbeafe" /><text 
+x="175" y="22" font-size="12" font-weight="bold" text-anchor="middle" 
+fill="#1e40af">主臂关节空间规划</text><text x="175" y="40" font-size="13" text-anchor="middle" fill="#1e40af">qL(s)</text><path d="M175 48 V65" 
+stroke="#64748b" /><rect x="35" y="65" width="280" height="40" rx="5" 
+fill="#dbeafe" /><text x="175" y="90" font-size="13" text-anchor="middle" 
+fill="#1e40af">TL(s) = FK_L(qL(s))</text><path d="M175 105 V122" 
+stroke="#64748b" /><rect x="35" y="122" width="280" height="43" rx="5" 
+fill="#e0e7ff" /><text x="175" y="139" font-size="11" text-anchor="middle" 
+fill="#3730a3">利用固定抓取变换</text><text x="175" y="156" font-size="13" text-anchor="middle" fill="#3730a3">TR(s) = TL(s) Trel*</text><path d="M175 165 
+V182" stroke="#64748b" /><rect x="35" y="182" width="280" height="42" rx="5" 
+fill="#ffedd5" /><text x="175" y="199" font-size="11" text-anchor="middle" 
+fill="#9a3412">从臂连续逆运动学</text><text x="175" y="216" font-size="13" text-anchor="middle" fill="#9a3412">qR(s) = IK_R(TR(s))</text><path d="M175 224 
+V242" stroke="#64748b" /><rect x="20" y="242" width="310" height="47" rx="5" 
+fill="#e0e7ff" /><text x="175" y="260" font-size="12" text-anchor="middle" 
+fill="#3730a3">双臂联合状态与路径检查</text><text x="175" y="278" font-size="11" 
+text-anchor="middle" fill="#3730a3">从臂可达性 / 互碰 / 物体碰撞 / 连续性</text>
+<path d="M175 289 V308" stroke="#64748b" /><rect x="35" y="308" width="280" 
+height="37" rx="5" fill="#d1fae5" /><text x="175" y="331" font-size="13" text-anchor="middle" fill="#065f46">双臂同步路径 q(s)</text><path d="M330 265 H343 
+V26 H315" stroke="#d97706" stroke-dasharray="4 3" fill="none" /></svg>

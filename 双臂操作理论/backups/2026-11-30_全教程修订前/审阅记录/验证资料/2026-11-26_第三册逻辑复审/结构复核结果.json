@@ -1,0 +1,2052 @@
+{
+  "environment": {
+    "python": "3.10.12",
+    "pygobject": "3.42.1",
+    "cairo": "1.20.1"
+  },
+  "snapshot_sha256": {
+    "03_双臂闭链运动规划.md": "a42d748fba969fdd2967ca30de543d4a6788523de3b9e44ea094cdeeb1cf1436",
+    "技术教程文档写作规范.md": "4a5345b1542950932cbb64086e1c8c35a2538d4befeb915abd9837df67f31b1c",
+    "practice/closed_chain_manifold.py": "193d7d44b1b79dca2abc7ebca3a180713596ebaa0098411405b901c0cc41332f",
+    "practice/closed_chain_object_centric.py": "1bed5f2a89748e954bab20332cac80dff099a5ca9c1315c273716493c14caefb",
+    "practice/closed_chain_optimization.py": "5554af083e85a54a144bccc90ce4ac6c7338ac3d8221cf4d5af07ed181f10aac",
+    "practice/closed_chain_planning.py": "9f0b1d3dc7d95f6089009fe43755ffb4b4a0f4c78f0c9a2ee919d58b4cb87a09",
+    "practice/closed_chain_spatial_advanced.py": "2ec31621860c9cbe8608e6920fff7f4374c87cc635d0bac90d36b3517ce8c24c",
+    "practice/closed_chain_spatial_core.py": "60aa1791544a83f670bd5840a39d63a4c7d69a79a88af279c5845e77e4bba444",
+    "practice/closed_chain_spatial_model.py": "a713fa25fa3e1fb10b69b599c26fa3b5c674b7aa1d6fc454015d4af9da3d8d94",
+    "practice/closed_chain_spatial_path.py": "45acc5420da4123f8b7de2a0be175def64c53b5cf7791b138a278cceec640d72",
+    "practice/closed_chain_spatial_pinocchio.py": "9bebc6771b3cbfb7b0d87254130ede91d50ea94cd2cc3db5081d63632218cdb0",
+    "practice/closed_chain_timing.py": "042ca0ab70e2707682e624211aba2ace5b0b20a825f98a1672f56aad2e40ebfc"
+  },
+  "prior_evidence_comparison": {
+    "03_双臂闭链运动规划.md": {
+      "previous": "a42d748fba969fdd2967ca30de543d4a6788523de3b9e44ea094cdeeb1cf1436",
+      "current": "a42d748fba969fdd2967ca30de543d4a6788523de3b9e44ea094cdeeb1cf1436",
+      "unchanged": true
+    },
+    "技术教程文档写作规范.md": {
+      "previous": "a32262d16c075c3807c96179c3c290ceebd55b40d6a4c19e72122e39e71584dd",
+      "current": "4a5345b1542950932cbb64086e1c8c35a2538d4befeb915abd9837df67f31b1c",
+      "unchanged": false
+    },
+    "practice/closed_chain_manifold.py": {
+      "previous": "193d7d44b1b79dca2abc7ebca3a180713596ebaa0098411405b901c0cc41332f",
+      "current": "193d7d44b1b79dca2abc7ebca3a180713596ebaa0098411405b901c0cc41332f",
+      "unchanged": true
+    },
+    "practice/closed_chain_object_centric.py": {
+      "previous": "1bed5f2a89748e954bab20332cac80dff099a5ca9c1315c273716493c14caefb",
+      "current": "1bed5f2a89748e954bab20332cac80dff099a5ca9c1315c273716493c14caefb",
+      "unchanged": true
+    },
+    "practice/closed_chain_optimization.py": {
+      "previous": "5554af083e85a54a144bccc90ce4ac6c7338ac3d8221cf4d5af07ed181f10aac",
+      "current": "5554af083e85a54a144bccc90ce4ac6c7338ac3d8221cf4d5af07ed181f10aac",
+      "unchanged": true
+    },
+    "practice/closed_chain_planning.py": {
+      "previous": "9f0b1d3dc7d95f6089009fe43755ffb4b4a0f4c78f0c9a2ee919d58b4cb87a09",
+      "current": "9f0b1d3dc7d95f6089009fe43755ffb4b4a0f4c78f0c9a2ee919d58b4cb87a09",
+      "unchanged": true
+    },
+    "practice/closed_chain_spatial_advanced.py": {
+      "previous": "2ec31621860c9cbe8608e6920fff7f4374c87cc635d0bac90d36b3517ce8c24c",
+      "current": "2ec31621860c9cbe8608e6920fff7f4374c87cc635d0bac90d36b3517ce8c24c",
+      "unchanged": true
+    },
+    "practice/closed_chain_spatial_core.py": {
+      "previous": "60aa1791544a83f670bd5840a39d63a4c7d69a79a88af279c5845e77e4bba444",
+      "current": "60aa1791544a83f670bd5840a39d63a4c7d69a79a88af279c5845e77e4bba444",
+      "unchanged": true
+    },
+    "practice/closed_chain_spatial_model.py": {
+      "previous": "a713fa25fa3e1fb10b69b599c26fa3b5c674b7aa1d6fc454015d4af9da3d8d94",
+      "current": "a713fa25fa3e1fb10b69b599c26fa3b5c674b7aa1d6fc454015d4af9da3d8d94",
+      "unchanged": true
+    },
+    "practice/closed_chain_spatial_path.py": {
+      "previous": "45acc5420da4123f8b7de2a0be175def64c53b5cf7791b138a278cceec640d72",
+      "current": "45acc5420da4123f8b7de2a0be175def64c53b5cf7791b138a278cceec640d72",
+      "unchanged": true
+    },
+    "practice/closed_chain_spatial_pinocchio.py": {
+      "previous": "9bebc6771b3cbfb7b0d87254130ede91d50ea94cd2cc3db5081d63632218cdb0",
+      "current": "9bebc6771b3cbfb7b0d87254130ede91d50ea94cd2cc3db5081d63632218cdb0",
+      "unchanged": true
+    },
+    "practice/closed_chain_timing.py": {
+      "previous": "042ca0ab70e2707682e624211aba2ace5b0b20a825f98a1672f56aad2e40ebfc",
+      "current": "042ca0ab70e2707682e624211aba2ace5b0b20a825f98a1672f56aad2e40ebfc",
+      "unchanged": true
+    }
+  },
+  "maps": {
+    "map_book.svg": {
+      "sha256": "ca77afd708386ce7b76b99b5798cbdfed24e1efb726b6c1abef4692b6ed73ac7",
+      "width": "1100",
+      "height": "784",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "全册：从约束模型到同步轨迹"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "前置：SE(3) 与约束 IK"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "φ(q)=0；Jφ；J_eff"
+        },
+        {
+          "x": "282.5",
+          "y": "215",
+          "text": "1 物体中心规划"
+        },
+        {
+          "x": "282.5",
+          "y": "239",
+          "text": "T_i=T_O C_i；连续 IK"
+        },
+        {
+          "x": "817.5",
+          "y": "215",
+          "text": "2 任务区域"
+        },
+        {
+          "x": "817.5",
+          "y": "239",
+          "text": "TSR：位姿区间与目标采样"
+        },
+        {
+          "x": "550.0",
+          "y": "339",
+          "text": "3 合法状态空间"
+        },
+        {
+          "x": "550.0",
+          "y": "363",
+          "text": "投影；切向；局部连接；Atlas / TB"
+        },
+        {
+          "x": "282.5",
+          "y": "463",
+          "text": "4 全局搜索"
+        },
+        {
+          "x": "282.5",
+          "y": "487",
+          "text": "RRTConnect；CBiRRT"
+        },
+        {
+          "x": "817.5",
+          "y": "463",
+          "text": "5 可行性验证"
+        },
+        {
+          "x": "817.5",
+          "y": "487",
+          "text": "state_valid / edge_valid"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "6 优化"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "SQP、协同操作度"
+        },
+        {
+          "x": "282.5",
+          "y": "711",
+          "text": "7 统一时标"
+        },
+        {
+          "x": "282.5",
+          "y": "735",
+          "text": "q(s(t))；TOPP-RA"
+        },
+        {
+          "x": "817.5",
+          "y": "711",
+          "text": "8 工程闭环"
+        },
+        {
+          "x": "817.5",
+          "y": "735",
+          "text": "接口；诊断；分层验证"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L282.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 167 L817.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 276 L282.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 276 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 400 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 415 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 415 L282.5 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 415 L817.5 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 524 L282.5 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 524 L817.5 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 539 L817.5 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 648 L550.0 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 663 L817.5 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 663 L282.5 682",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 663 L817.5 682",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch1.svg": {
+      "sha256": "efa21147a40bd43c8c416f8d6ee626e5dd66813e8bade3f8c56cf5c190cb53ea",
+      "width": "1100",
+      "height": "660",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "从物体路径得到双臂联合路径"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "任务输入"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "T_O 起终点；C_L,C_R；环境"
+        },
+        {
+          "x": "282.5",
+          "y": "215",
+          "text": "物体插值"
+        },
+        {
+          "x": "282.5",
+          "y": "239",
+          "text": "p(s)；R_0 exp(s log(R_0^TR_1))"
+        },
+        {
+          "x": "817.5",
+          "y": "215",
+          "text": "主从关系"
+        },
+        {
+          "x": "817.5",
+          "y": "239",
+          "text": "T_R=T_L T_rel*"
+        },
+        {
+          "x": "550.0",
+          "y": "339",
+          "text": "生成双臂目标"
+        },
+        {
+          "x": "550.0",
+          "y": "363",
+          "text": "T_L=T_O C_L；T_R=T_O C_R"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "连续 IK 与验证"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "warm start；限位；碰撞；闭链；分支"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "可提升 → 联合路径"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "失败 → 改物体路径或约束全局搜索"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L282.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 167 L817.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 276 L282.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 276 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 400 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch2.svg": {
+      "sha256": "cb44678c50f653f52ea08003f2b2cf02a7db3c38070e3e8d023a46e683badd83",
+      "width": "1100",
+      "height": "536",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "任务约束：等式与区域不是同一对象"
+        },
+        {
+          "x": "282.5",
+          "y": "91",
+          "text": "抓取关系"
+        },
+        {
+          "x": "282.5",
+          "y": "115",
+          "text": "φ(q)=0"
+        },
+        {
+          "x": "817.5",
+          "y": "91",
+          "text": "任务需求"
+        },
+        {
+          "x": "817.5",
+          "y": "115",
+          "text": "姿态区间；终点位置范围"
+        },
+        {
+          "x": "282.5",
+          "y": "215",
+          "text": "正则流形"
+        },
+        {
+          "x": "282.5",
+          "y": "239",
+          "text": "Jφ；切空间；投影"
+        },
+        {
+          "x": "817.5",
+          "y": "215",
+          "text": "TSR / TSR Chain"
+        },
+        {
+          "x": "817.5",
+          "y": "239",
+          "text": "参考系；自由度边界；采样"
+        },
+        {
+          "x": "282.5",
+          "y": "339",
+          "text": "路径可行集合"
+        },
+        {
+          "x": "282.5",
+          "y": "363",
+          "text": "闭链 + 区间 + 限位 + 无碰撞"
+        },
+        {
+          "x": "817.5",
+          "y": "339",
+          "text": "目标集合 G"
+        },
+        {
+          "x": "817.5",
+          "y": "363",
+          "text": "区域采样 → IK → 验证"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "约束局部连接与全局搜索"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "合法状态和边；目标集合"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M282.5 152 L282.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 152 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L282.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 167 L817.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 276 L282.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 276 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L282.5 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 291 L817.5 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 400 L282.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 400 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 415 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch3.svg": {
+      "sha256": "853861ff126db1aa8b242e25ef696fe4ab03286e8c53a6f1b19698bb8887a744",
+      "width": "1100",
+      "height": "784",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "从法向校正、切向运动到约束状态空间"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "数学输入"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "M={q|φ(q)=0}；Jφ"
+        },
+        {
+          "x": "282.5",
+          "y": "215",
+          "text": "法向校正"
+        },
+        {
+          "x": "282.5",
+          "y": "239",
+          "text": "Δq=−Jφ†φ"
+        },
+        {
+          "x": "817.5",
+          "y": "215",
+          "text": "切空间基"
+        },
+        {
+          "x": "817.5",
+          "y": "239",
+          "text": "Jφ Z=0；P=ZZ^T"
+        },
+        {
+          "x": "282.5",
+          "y": "339",
+          "text": "投影采样"
+        },
+        {
+          "x": "282.5",
+          "y": "363",
+          "text": "raw → project → valid"
+        },
+        {
+          "x": "817.5",
+          "y": "339",
+          "text": "切向采样与目标引导"
+        },
+        {
+          "x": "817.5",
+          "y": "363",
+          "text": "q+Zu；dT=ZZ^Td"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "局部连接器"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "预测→校正→进度→实际边检查→重复"
+        },
+        {
+          "x": "193.33333333333334",
+          "y": "587",
+          "text": "Projection"
+        },
+        {
+          "x": "193.33333333333334",
+          "y": "611",
+          "text": "逐步投影"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "Atlas"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "局部逆映射；chart"
+        },
+        {
+          "x": "906.6666666666667",
+          "y": "587",
+          "text": "Tangent Bundle"
+        },
+        {
+          "x": "906.6666666666667",
+          "y": "611",
+          "text": "切向近似；按需校正"
+        },
+        {
+          "x": "550.0",
+          "y": "711",
+          "text": "统一接口"
+        },
+        {
+          "x": "550.0",
+          "y": "735",
+          "text": "sample / constrained_step / local_connect / valid"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L282.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 167 L817.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 276 L282.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 276 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L282.5 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 291 L817.5 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 400 L282.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 400 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 415 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 539 L906.6666666666667 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 539 L193.33333333333334 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M906.6666666666667 539 L906.6666666666667 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M193.33333333333334 648 L193.33333333333334 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 648 L550.0 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M906.6666666666667 648 L906.6666666666667 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 663 L906.6666666666667 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 663 L550.0 682",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch4.svg": {
+      "sha256": "5fe80c73ec8acb25e2b1ce9bdb87db781d2047c31742d8f11af8751d19bdaad4",
+      "width": "1100",
+      "height": "784",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "约束局部能力如何组成全局规划"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "输入"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "起点、目标集合、约束状态空间"
+        },
+        {
+          "x": "550.0",
+          "y": "215",
+          "text": "Sample → Nearest"
+        },
+        {
+          "x": "550.0",
+          "y": "239",
+          "text": "随机目标不一定合法"
+        },
+        {
+          "x": "550.0",
+          "y": "339",
+          "text": "EXTEND"
+        },
+        {
+          "x": "550.0",
+          "y": "363",
+          "text": "预测 / 投影 / 检查实际边"
+        },
+        {
+          "x": "193.33333333333334",
+          "y": "463",
+          "text": "TRAPPED"
+        },
+        {
+          "x": "193.33333333333334",
+          "y": "487",
+          "text": "拒绝此次扩展"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "ADVANCED"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "新增节点和父指针"
+        },
+        {
+          "x": "906.6666666666667",
+          "y": "463",
+          "text": "REACHED"
+        },
+        {
+          "x": "906.6666666666667",
+          "y": "487",
+          "text": "验证目标连接"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "双向 CONNECT 与回溯"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "树相遇后恢复路径；验证桥接"
+        },
+        {
+          "x": "550.0",
+          "y": "711",
+          "text": "可行路径"
+        },
+        {
+          "x": "550.0",
+          "y": "735",
+          "text": "Shortcut；复验；统计失败原因"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 276 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 400 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 415 L906.6666666666667 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 415 L193.33333333333334 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M906.6666666666667 415 L906.6666666666667 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M193.33333333333334 524 L193.33333333333334 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M906.6666666666667 524 L906.6666666666667 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 539 L906.6666666666667 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 648 L550.0 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 663 L550.0 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 663 L550.0 682",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch5.svg": {
+      "sha256": "7017892bb6109f01061ecff0e7206017093f0063f4a4224f09c45557a03025a3",
+      "width": "1100",
+      "height": "784",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "从几何模型到状态与连续边检查"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "机器人与环境"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "连杆、夹爪、附着物、障碍"
+        },
+        {
+          "x": "550.0",
+          "y": "215",
+          "text": "碰撞对与 ACM"
+        },
+        {
+          "x": "550.0",
+          "y": "239",
+          "text": "过滤允许接触；保留必要碰撞对"
+        },
+        {
+          "x": "550.0",
+          "y": "339",
+          "text": "Broad Phase"
+        },
+        {
+          "x": "550.0",
+          "y": "363",
+          "text": "AABB / BVH 排除远离对象"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "Narrow Phase"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "GJK / EPA / 距离；接触查询"
+        },
+        {
+          "x": "282.5",
+          "y": "587",
+          "text": "状态合法"
+        },
+        {
+          "x": "282.5",
+          "y": "611",
+          "text": "闭链、限位、距离"
+        },
+        {
+          "x": "817.5",
+          "y": "587",
+          "text": "边合法"
+        },
+        {
+          "x": "817.5",
+          "y": "611",
+          "text": "实际插值；CCD 或细分"
+        },
+        {
+          "x": "550.0",
+          "y": "711",
+          "text": "搜索与优化共享验证器"
+        },
+        {
+          "x": "550.0",
+          "y": "735",
+          "text": "记录最小距离及验证边界"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 276 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 400 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 539 L817.5 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 539 L282.5 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 539 L817.5 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 648 L282.5 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 648 L817.5 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 663 L817.5 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 663 L550.0 682",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch6.svg": {
+      "sha256": "8750197fa292f9d0d1950b9e4fea084df74fe345080819e45c2f7a68596464dc",
+      "width": "1100",
+      "height": "660",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "从合法路径到高质量路径"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "初始合法路径"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "Q=[q_0,…,q_N]；端点固定"
+        },
+        {
+          "x": "282.5",
+          "y": "215",
+          "text": "目标函数"
+        },
+        {
+          "x": "282.5",
+          "y": "239",
+          "text": "D_1长度；D_2平滑；距离/操作度"
+        },
+        {
+          "x": "817.5",
+          "y": "215",
+          "text": "约束"
+        },
+        {
+          "x": "817.5",
+          "y": "239",
+          "text": "φ=0；d≥d_safe；关节界"
+        },
+        {
+          "x": "550.0",
+          "y": "339",
+          "text": "SQP 子问题"
+        },
+        {
+          "x": "550.0",
+          "y": "363",
+          "text": "g,H；Jφ Δq；∇d Δq；信赖域"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "候选路径"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "投影/恢复；重连；非线性复验"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "接受或缩步"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "代价下降且可行；否则保留旧路径"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L282.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 167 L817.5 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 276 L282.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 276 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 400 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch7.svg": {
+      "sha256": "0f138a25568079d27ce313b54ddf0e81df1f41ab7545582a00e6c4e7d1ec6ff8",
+      "width": "1100",
+      "height": "784",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "固定合法路径 → 共同时间轴"
+        },
+        {
+          "x": "550.0",
+          "y": "91",
+          "text": "几何路径"
+        },
+        {
+          "x": "550.0",
+          "y": "115",
+          "text": "q(s)；连续且闭链"
+        },
+        {
+          "x": "550.0",
+          "y": "215",
+          "text": "链式法则"
+        },
+        {
+          "x": "550.0",
+          "y": "239",
+          "text": "dq/dt=q′ ds/dt；d2q/dt2=q″ ds/dt²+q′ d2s/dt2"
+        },
+        {
+          "x": "282.5",
+          "y": "339",
+          "text": "限制"
+        },
+        {
+          "x": "282.5",
+          "y": "363",
+          "text": "速度；加速度；可选动力学"
+        },
+        {
+          "x": "817.5",
+          "y": "339",
+          "text": "变量变换"
+        },
+        {
+          "x": "817.5",
+          "y": "363",
+          "text": "x=ds/dt²，u=d2s/dt2；x_next=x+2delta s u"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "反向可控集合"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "从终点求 K_i"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "正向传播"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "最大可行速度；同一 s(t)"
+        },
+        {
+          "x": "550.0",
+          "y": "711",
+          "text": "执行验证"
+        },
+        {
+          "x": "550.0",
+          "y": "735",
+          "text": "实际插值；同步；几何/运动学/动力学"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M550.0 152 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 276 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L817.5 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 291 L282.5 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M817.5 291 L817.5 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M282.5 400 L282.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 400 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 415 L817.5 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 648 L550.0 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 663 L550.0 663",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 663 L550.0 682",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    },
+    "map_ch8.svg": {
+      "sha256": "735ecfdf0d6d1e125973a614975c206a65caa42b101b5ed7f700581b1b8319f1",
+      "width": "1100",
+      "height": "660",
+      "text": [
+        {
+          "x": "550.0",
+          "y": "32",
+          "text": "最小工程闭环与验证层级"
+        },
+        {
+          "x": "282.5",
+          "y": "91",
+          "text": "模型"
+        },
+        {
+          "x": "282.5",
+          "y": "115",
+          "text": "FK/Jacobian；抓取；约束"
+        },
+        {
+          "x": "817.5",
+          "y": "91",
+          "text": "环境"
+        },
+        {
+          "x": "817.5",
+          "y": "115",
+          "text": "几何；碰撞对；ACM"
+        },
+        {
+          "x": "550.0",
+          "y": "215",
+          "text": "规划模块"
+        },
+        {
+          "x": "550.0",
+          "y": "239",
+          "text": "采样、投影、局部连接、搜索"
+        },
+        {
+          "x": "550.0",
+          "y": "339",
+          "text": "路径处理"
+        },
+        {
+          "x": "550.0",
+          "y": "363",
+          "text": "Shortcut/SQP；共同时间轴"
+        },
+        {
+          "x": "193.33333333333334",
+          "y": "463",
+          "text": "Level 1"
+        },
+        {
+          "x": "193.33333333333334",
+          "y": "487",
+          "text": "平面刚性杆：完整教学搜索"
+        },
+        {
+          "x": "550.0",
+          "y": "463",
+          "text": "Level 2"
+        },
+        {
+          "x": "550.0",
+          "y": "487",
+          "text": "合成双6R：三维局部 IK"
+        },
+        {
+          "x": "906.6666666666667",
+          "y": "463",
+          "text": "Level 3"
+        },
+        {
+          "x": "906.6666666666667",
+          "y": "487",
+          "text": "真实 URDF / 仿真 / 真机：待接入"
+        },
+        {
+          "x": "550.0",
+          "y": "587",
+          "text": "验收"
+        },
+        {
+          "x": "550.0",
+          "y": "611",
+          "text": "残差；距离；耗时；速度；真实反馈"
+        }
+      ],
+      "paths": [
+        {
+          "d": "M282.5 152 L282.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M817.5 152 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M282.5 167 L817.5 167",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 167 L550.0 186",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 276 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 291",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 291 L550.0 310",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 400 L550.0 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 415 L906.6666666666667 415",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 415 L193.33333333333334 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M550.0 415 L550.0 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M906.6666666666667 415 L906.6666666666667 434",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        },
+        {
+          "d": "M193.33333333333334 524 L193.33333333333334 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 524 L550.0 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M906.6666666666667 524 L906.6666666666667 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M193.33333333333334 539 L906.6666666666667 539",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2"
+        },
+        {
+          "d": "M550.0 539 L550.0 558",
+          "fill": "none",
+          "stroke": "#64748b",
+          "stroke-width": "2.2",
+          "marker-end": "url(#a)"
+        }
+      ]
+    }
+  },
+  "rendered_chapter_maps": 8,
+  "scope": {
+    "new_numerical_runs": false,
+    "new_full_source_audit": false,
+    "real_browser_validation": false,
+    "hardware_validation": false,
+    "semantic_judgment": "人工逐章追踪，见审阅正文；本脚本不判断教学质量"
+  },
+  "local_link_checks": {
+    "审阅记录/2026-11-26_第三册章节逻辑与地图语义复审.md": [
+      {
+        "target": "../技术教程文档写作规范.md",
+        "exists": true
+      },
+      {
+        "target": "../AGENTS.md",
+        "exists": true
+      },
+      {
+        "target": "../03_双臂闭链运动规划.md",
+        "exists": true
+      },
+      {
+        "target": "验证资料/2026-11-26_第三册逻辑复审/README.md",
+        "exists": true
+      },
+      {
+        "target": "2026-11-26_第三册按新规范重新审阅.md",
+        "exists": true
+      },
+      {
+        "target": "../assets/figures/03_closed_chain_planning/map_ch3.svg",
+        "exists": true
+      },
+      {
+        "target": "../assets/figures/03_closed_chain_planning/map_ch4.svg",
+        "exists": true
+      },
+      {
+        "target": "../assets/figures/03_closed_chain_planning/map_ch8.svg",
+        "exists": true
+      },
+      {
+        "target": "../assets/figures/03_closed_chain_planning/map_ch7.svg",
+        "exists": true
+      },
+      {
+        "target": "2026-11-26_第三册按新规范重新审阅.md",
+        "exists": true
+      }
+    ],
+    "README.md": [
+      {
+        "target": "00_知识地图与公式速查.md",
+        "exists": true
+      },
+      {
+        "target": "01_公共数学基础.md",
+        "exists": true
+      },
+      {
+        "target": "02_双臂协同运动学.md",
+        "exists": true
+      },
+      {
+        "target": "practice/demos/02_cooperative_kinematics.html",
+        "exists": true
+      },
+      {
+        "target": "03_双臂闭链运动规划.md",
+        "exists": true
+      },
+      {
+        "target": "practice/demos/03_closed_chain_planning.html",
+        "exists": true
+      },
+      {
+        "target": "practice/README.md",
+        "exists": true
+      },
+      {
+        "target": "审阅记录/README.md",
+        "exists": true
+      },
+      {
+        "target": "审阅记录/2026-11-26_第三册章节逻辑与地图语义复审.md",
+        "exists": true
+      },
+      {
+        "target": "技术教程文档写作规范.md",
+        "exists": true
+      },
+      {
+        "target": "AGENTS.md",
+        "exists": true
+      },
+      {
+        "target": "../../RL/rl_theory_course/README.md",
+        "exists": true
+      },
+      {
+        "target": "assets/学习双臂规划力控_GPTd对话历史.pdf",
+        "exists": true
+      },
+      {
+        "target": "assets/00_参考资料说明.md",
+        "exists": true
+      },
+      {
+        "target": "../Robotics_Tutorial/05_运动控制/20_机械臂/F02_数学基础.md",
+        "exists": true
+      },
+      {
+        "target": "../Robotics_Tutorial/05_运动控制/20_机械臂/D01_导论_双臂任务分类.md",
+        "exists": true
+      },
+      {
+        "target": "../Robotics_Tutorial/05_运动控制/20_机械臂/D02_双臂协调规划.md",
+        "exists": true
+      },
+      {
+        "target": "../Robotics_Tutorial/05_运动控制/20_机械臂/D03_双臂协调力控.md",
+        "exists": true
+      },
+      {
+        "target": "../Robotics_Tutorial/05_运动控制/20_机械臂/F04_笛卡尔阻抗控制.md",
+        "exists": true
+      },
+      {
+        "target": "../Robotics_Tutorial/05_运动控制/20_机械臂/F05_导纳控制与ROS2工程.md",
+        "exists": true
+      }
+    ],
+    "审阅记录/README.md": [
+      {
+        "target": "../README.md",
+        "exists": true
+      },
+      {
+        "target": "2026-11-26_第三册章节逻辑与地图语义复审.md",
+        "exists": true
+      },
+      {
+        "target": "2026-11-26_第三册按新规范重新审阅.md",
+        "exists": true
+      },
+      {
+        "target": "2026-11-26_第一至三册教学质量审阅.md",
+        "exists": true
+      }
+    ],
+    "审阅记录/验证资料/2026-11-26_第三册逻辑复审/README.md": [
+      {
+        "target": "../../2026-11-26_第三册章节逻辑与地图语义复审.md",
+        "exists": true
+      },
+      {
+        "target": "结构复核.py",
+        "exists": true
+      },
+      {
+        "target": "结构复核结果.json",
+        "exists": true
+      },
+      {
+        "target": "八章地图渲染核对.png",
+        "exists": true
+      },
+      {
+        "target": "../2026-11-26_第三册/README.md",
+        "exists": true
+      }
+    ]
+  }
+}

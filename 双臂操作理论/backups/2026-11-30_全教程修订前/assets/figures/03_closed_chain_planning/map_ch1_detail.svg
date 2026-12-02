@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1450" viewBox="0 0 1500 1450" font-family="Noto Sans CJK SC, sans-serif">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="750.0" y="34" text-anchor="middle" font-size="25" font-weight="bold" fill="#26384d">物体中心式路径生成：从关键位姿到已验证的实际边</text>
+<text x="750.0" y="64" text-anchor="middle" font-size="17" fill="#475569">按区间顺序求解；验证嵌入循环；可选物体粗查不替代完整验证</text>
+<path d="M750.0,210 L750.0,232.5 L750.0,232.5 L750.0,255" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M750.0,350 L750.0,377.5 L750.0,377.5 L750.0,405" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="775" y="385" text-anchor="middle" font-size="16" fill="#7c4510">是</text>
+<path d="M450,300 L380,300" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="415" y="285" text-anchor="middle" font-size="16" fill="#7c4510">否</text>
+<path d="M450,450 L380,450" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="415" y="435" text-anchor="middle" font-size="16" fill="#7c4510">否</text>
+<path d="M750.0,500 L750.0,525.0 L750.0,525.0 L750.0,550" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="775" y="530" text-anchor="middle" font-size="16" fill="#7c4510">是</text>
+<path d="M750.0,660 L750.0,685.0 L750.0,685.0 L750.0,710" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M750.0,805 L750.0,830.0 L750.0,830.0 L750.0,855" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="790" y="840" text-anchor="middle" font-size="16" fill="#7c4510">有候选</text>
+<path d="M1050,755 L1130,755" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1090" y="740" text-anchor="middle" font-size="16" fill="#7c4510">失败</text>
+<path d="M750.0,965 L750.0,990.0 L750.0,990.0 L750.0,1015" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="780" y="995" text-anchor="middle" font-size="16" fill="#7c4510">通过</text>
+<path d="M1050,910 L1090,910 L1090,800 L1130,800" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1090" y="890" text-anchor="middle" font-size="16" fill="#7c4510">未通过</text>
+<path d="M750.0,1125 L750.0,1150.0 L750.0,1150.0 L750.0,1175" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="780" y="1155" text-anchor="middle" font-size="16" fill="#7c4510">通过</text>
+<path d="M1050,1070 L1110,1070 L1110,820 L1130,820" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1090" y="1110" text-anchor="middle" font-size="16" fill="#7c4510">未通过</text>
+<path d="M1300.0,835 L1300.0,925.0 L1300.0,925.0 L1300.0,1015" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1310" y="945" text-anchor="middle" font-size="16" fill="#7c4510">允许细分</text>
+<path d="M1470,775 L1485,775 L1485,1350 L1470,1350" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1380" y="1285" text-anchor="middle" font-size="16" fill="#7c4510">不可重试 / 上限</text>
+<path d="M450,1225 L410,1225 L410,475 L450,475" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="410" y="1195" text-anchor="middle" font-size="16" fill="#7c4510">继续</text>
+<path d="M1300,1125 L1300,1290 L390,1290 L390,515 L1070,515 L1070,450 L1050,450" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1210" y="1275" text-anchor="middle" font-size="16" fill="#7c4510">按顺序重试</text>
+<rect x="450" y="100" width="600" height="110" rx="9" fill="#e4effe" stroke="#2053a0"/>
+<text x="750.0" y="128" text-anchor="middle" font-size="20" font-weight="bold" fill="#2053a0">输入与路径准备（§1.3）</text>
+<text x="750.0" y="154" text-anchor="middle" font-size="16" fill="#26384d">关键位姿、抓取变换、起始构型、模型与环境</text>
+<text x="750.0" y="177" text-anchor="middle" font-size="16" fill="#26384d">规定连续物体曲线和取样位置；设置有限细分预算</text>
+<rect x="450" y="255" width="600" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="750.0" y="283" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">起始构型有效且达到首目标？</text>
+<text x="750.0" y="309" text-anchor="middle" font-size="16" fill="#26384d">§1.4 初始化已验证前缀及待处理目标区间</text>
+<rect x="30" y="255" width="350" height="95" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+<text x="205.0" y="283" text-anchor="middle" font-size="20" font-weight="bold" fill="#6940a0">起点检查失败</text>
+<text x="205.0" y="309" text-anchor="middle" font-size="16" fill="#26384d">返回失败原因，不生成执行路径</text>
+<rect x="450" y="405" width="600" height="95" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="750.0" y="433" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">还有待处理的目标区间？</text>
+<text x="750.0" y="459" text-anchor="middle" font-size="16" fill="#26384d">仅在上一区间已通过后推进</text>
+<rect x="30" y="405" width="350" height="95" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+<text x="205.0" y="433" text-anchor="middle" font-size="20" font-weight="bold" fill="#6940a0">全部区间完成：返回成功</text>
+<text x="205.0" y="459" text-anchor="middle" font-size="16" fill="#26384d">输出实际边、曲线及验证等级</text>
+<rect x="450" y="550" width="600" height="110" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="750.0" y="578" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">取下一目标，生成左右夹爪目标（§1.2）</text>
+<text x="750.0" y="604" text-anchor="middle" font-size="16" fill="#26384d">沿§1.3规定的物体曲线求位姿；结合固定抓取变换</text>
+<text x="750.0" y="627" text-anchor="middle" font-size="16" fill="#26384d">使用前缀末构型作为连续IK种子</text>
+<rect x="450" y="710" width="600" height="95" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="750.0" y="738" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">连续求解双臂IK（§1.4）</text>
+<text x="750.0" y="764" text-anchor="middle" font-size="16" fill="#26384d">候选关节构型，或IK失败</text>
+<rect x="450" y="855" width="600" height="110" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="750.0" y="883" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">检查目标、状态和关节跳变（§1.4–§1.5）</text>
+<text x="750.0" y="909" text-anchor="middle" font-size="16" fill="#26384d">先检查IK输出格式与目标达成；再检查闭链、限位、碰撞</text>
+<text x="750.0" y="932" text-anchor="middle" font-size="16" fill="#26384d">目标或输出错误直接失败；合法状态还须满足跳变阈值</text>
+<rect x="450" y="1015" width="600" height="110" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="750.0" y="1043" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">构造并验证实际局部边（§1.4–§1.5）</text>
+<text x="750.0" y="1069" text-anchor="middle" font-size="16" fill="#26384d">保留规定的物体曲线与IK分支；检查中间状态及验证等级</text>
+<text x="750.0" y="1092" text-anchor="middle" font-size="16" fill="#26384d">仅接受已声明通过的实际连接，未知不算通过</text>
+<rect x="450" y="1175" width="600" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="750.0" y="1203" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">保存实际边，更新已验证前缀</text>
+<text x="750.0" y="1229" text-anchor="middle" font-size="16" fill="#26384d">保留曲线求值器；完成当前区间后继续下一待处理区间</text>
+<rect x="1130" y="710" width="340" height="125" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="1300.0" y="738" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">失败分类与重试判定</text>
+<text x="1300.0" y="764" text-anchor="middle" font-size="16" fill="#26384d">接口错误或细分上限：退出</text>
+<text x="1300.0" y="787" text-anchor="middle" font-size="16" fill="#26384d">可重试且未达上限：细分</text>
+<rect x="1130" y="1015" width="340" height="110" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="1300.0" y="1043" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">按原目标曲线二分区间</text>
+<text x="1300.0" y="1069" text-anchor="middle" font-size="16" fill="#26384d">更新深度，保留已验证前缀</text>
+<text x="1300.0" y="1092" text-anchor="middle" font-size="16" fill="#26384d">先处理前半，再处理后半</text>
+<rect x="1130" y="1305" width="340" height="110" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+<text x="1300.0" y="1333" text-anchor="middle" font-size="20" font-weight="bold" fill="#6940a0">失败退出并报告原因</text>
+<text x="1300.0" y="1359" text-anchor="middle" font-size="16" fill="#26384d">契约异常按接口约定抛出</text>
+<text x="1300.0" y="1382" text-anchor="middle" font-size="16" fill="#26384d">已验证前缀不算任务成功</text>
+</svg>

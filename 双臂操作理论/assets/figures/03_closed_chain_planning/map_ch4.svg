@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1130" viewBox="0 0 1200 1130" font-family="Noto Sans CJK SC, sans-serif">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="34" text-anchor="middle" font-size="25" font-weight="bold" fill="#26384d">双向约束搜索：成功、继续与预算退出</text>
+<text x="600.0" y="64" text-anchor="middle" font-size="17" fill="#475569">EXTEND 到达随机引导目标，不等于两棵树已连接</text>
+<path d="M600.0,190 L600.0,210.0 L600.0,210.0 L600.0,230" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M770,280 L830,280" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="808.0" y="273.0" text-anchor="start" font-size="16" fill="#7c4510">否</text>
+<path d="M600.0,330 L600.0,355.0 L600.0,355.0 L600.0,380" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="608.0" y="348.0" text-anchor="start" font-size="16" fill="#7c4510">是</text>
+<path d="M600.0,480 L600.0,500.0 L600.0,500.0 L600.0,520" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600.0,620 L600.0,655.0 L600.0,655.0 L600.0,690" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="608.0" y="648.0" text-anchor="start" font-size="16" fill="#7c4510">是</text>
+<path d="M430,570 L210,570 L210,690" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="218" y="563" text-anchor="start" font-size="16" fill="#7c4510">否</text>
+<path d="M600.0,790 L600.0,815.0 L600.0,815.0 L600.0,840" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600.0,940 L600.0,970.0 L600.0,970.0 L600.0,1000" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="608.0" y="963.0" text-anchor="start" font-size="16" fill="#7c4510">是</text>
+<path d="M430,890 L390,890 L390,740 L380,740" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="398" y="733" text-anchor="start" font-size="16" fill="#7c4510">否</text>
+<path d="M40,740 L15,740 L15,280 L430,280" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="23" y="273" text-anchor="start" font-size="16" fill="#7c4510">下一轮</text>
+<rect x="430" y="90" width="340" height="100" rx="9" fill="#e4effe" stroke="#2053a0"/>
+<text x="600.0" y="118" text-anchor="middle" font-size="20" font-weight="bold" fill="#2053a0">初始化合法起点树与目标树</text>
+<text x="600.0" y="144" text-anchor="middle" font-size="16" fill="#26384d">保存根身份、父指针及真实局部边</text>
+<rect x="430" y="230" width="340" height="100" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="600.0" y="258" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">是否还有搜索预算？</text>
+<text x="600.0" y="284" text-anchor="middle" font-size="16" fill="#26384d">是：继续；否：TIMEOUT</text>
+<rect x="830" y="230" width="340" height="100" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+<text x="1000.0" y="258" text-anchor="middle" font-size="20" font-weight="bold" fill="#6940a0">失败退出</text>
+<text x="1000.0" y="284" text-anchor="middle" font-size="16" fill="#26384d">保留诊断，不返回伪成功</text>
+<rect x="430" y="380" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="600.0" y="408" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">Sample → Nearest → EXTEND(A)</text>
+<text x="600.0" y="434" text-anchor="middle" font-size="16" fill="#26384d">生成并验证一段约束局部边</text>
+<rect x="430" y="520" width="340" height="100" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="600.0" y="548" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">A 是否有合法进展？</text>
+<text x="600.0" y="574" text-anchor="middle" font-size="16" fill="#26384d">TRAPPED：否；ADVANCED/REACHED：是</text>
+<rect x="40" y="690" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="210.0" y="718" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">交换搜索角色，继续</text>
+<text x="210.0" y="744" text-anchor="middle" font-size="16" fill="#26384d">保留已有合法节点与边</text>
+<rect x="430" y="690" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="600.0" y="718" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">CONNECT(B, A的新节点)</text>
+<text x="600.0" y="744" text-anchor="middle" font-size="16" fill="#26384d">多次 EXTEND；直到停滞、到达或预算</text>
+<rect x="430" y="840" width="340" height="100" rx="9" fill="#fff0dc" stroke="#965514"/>
+<text x="600.0" y="868" text-anchor="middle" font-size="20" font-weight="bold" fill="#965514">B 是否真正 REACHED？</text>
+<text x="600.0" y="894" text-anchor="middle" font-size="16" fill="#26384d">并已验证实际桥接</text>
+<rect x="430" y="1000" width="340" height="100" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+<text x="600.0" y="1028" text-anchor="middle" font-size="20" font-weight="bold" fill="#6940a0">按起点/目标根恢复真实边</text>
+<text x="600.0" y="1054" text-anchor="middle" font-size="16" fill="#26384d">几何问题允许反转时拼接；输出可行路径</text>
+</svg>

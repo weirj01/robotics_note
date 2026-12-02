@@ -1,0 +1,47 @@
+{
+  "scalar_success_and_retained_curve": "SUCCESS",
+  "IK_FAILED": "rejected",
+  "TARGET_MISMATCH": "rejected",
+  "STATE_INVALID": "rejected",
+  "JOINT_JUMP": "rejected",
+  "EDGE_INVALID": "rejected",
+  "refinement_recovery": {
+    "attempts": 15,
+    "refinements": 7
+  },
+  "circle_edge_contrast": {
+    "linear_midpoint_residual": -0.002506281446690184,
+    "straight": "rejected",
+    "arc": "accepted"
+  },
+  "forbidden_interval": "rejected",
+  "unknown_edge_not_accepted": "rejected",
+  "leader_follower_preserves_master": [
+    0.2,
+    1.2
+  ],
+  "density_counts": {
+    "angle_limited": 45,
+    "textbook": 29
+  },
+  "retry_sampler_matches_text": "passed",
+  "zero_dimensional_tangent": "unchanged candidate; no division by zero",
+  "implicit_path_derivatives_fd": [
+    [
+      3.330056785877389e-10,
+      1.1293661641097706e-07
+    ],
+    [
+      8.564726150517288e-10,
+      1.712040415546845e-07
+    ],
+    [
+      8.607759172107876e-09,
+      1.359988813787183e-07
+    ]
+  ],
+  "time_derivative_fd_and_stop_boundary": "passed",
+  "cooperative_sigma_independent_pose_fd_error": 6.383832351630758e-11,
+  "sparse_source_module_shapes": "passed; OSQP adapter not run",
+  "zero_search_budget": "failure without traceback"
+}

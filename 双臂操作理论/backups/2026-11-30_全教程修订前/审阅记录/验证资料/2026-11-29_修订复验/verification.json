@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "seed": 20261129,
+  "algebra_atol": 1e-10,
+  "python": "3.12.5",
+  "numpy": "2.5.5",
+  "platform": "Windows",
+  "scope": "Revised general relations only; no teaching examples or code audit.",
+  "math": {
+    "load_closure": 1.887573522924986e-14,
+    "load_orthogonality": 1.068236789653619e-14,
+    "load_norm_identity": 1.9539925233402755e-14,
+    "weighted_qp_kkt_difference": 9.455341669993898e-14,
+    "weighted_qp_stationarity": 1.173241806180367e-13,
+    "unweighted_minimum_increment": 6.604512884206731e-13,
+    "ordinary_formula_weighted_stationarity_min": 0.07228172388309737,
+    "infeasible_closure_residual": 0.7071067811865476,
+    "stable_spectral_radius_max": 0.9766404248151621,
+    "unstable_spectral_radius_min": 1.6261952627687588,
+    "boundary_spectral_radius_error": 3.1086244689504383e-15
+  },
+  "resources": {
+    "local_reference_count": 387,
+    "missing_targets": 0,
+    "anchor_candidate_mismatches": 0,
+    "parseable_svg_count": 107,
+    "inline_code_blocks_unchanged": true,
+    "practice_files_unchanged": 22,
+    "flow_paths_checked": [
+      "initially_converged",
+      "multiple_updates",
+      "no_descent",
+      "budget_exhausted",
+      "invalid_final_state",
+      "invalid_seed",
+      "nonfinite_residual"
+    ],
+    "post_revision_hashes": {
+      "00_知识地图与公式速查.md": "be34b77e7ecb36b2e33fc2cf63da04eac4f2c13b4a7adc13b63164e8de6e0851",
+      "01_公共数学基础.md": "602bc46f581f2835ce1dc7b02fc4ebbf6c8aef41ac1f870429efe18290d47f75",
+      "02_双臂协同运动学.md": "405069adb0c7b3a25cd2656795b70f12036bd30b80f6216fe8bf3e124addac4c",
+      "03_双臂闭链运动规划.md": "91f136755c133a97f7e03c84c2fd2ce3db3079c0499386cf4c46f2251d9dabb5"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<svg width="120" height="100" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="120" height="100" fill="white"/>
+<path d="M10 85 Q50 10 110 60" stroke="#15966b" stroke-width="2.5" fill="none" 
+/><circle cx="62" cy="12" r="5" fill="#d97706" /><path d="M62 12 L57 43" 
+stroke="#d97706" stroke-width="2" stroke-dasharray="4 3" /><circle cx="57" 
+cy="43" r="5" fill="#15966b" /></svg>

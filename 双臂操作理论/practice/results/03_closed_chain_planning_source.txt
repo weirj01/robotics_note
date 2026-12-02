@@ -1,0 +1,22 @@
+===object_centric===
+object-centric planar nodes 31 max residual 3.3306690738754696e-16
+===manifold===
+lazy False traversal corrections 20 reconstruction 0 charts 5
+lazy True traversal corrections 7 reconstruction 13 charts 7
+project {'success': True, 'iterations': 5, 'correction': np.float64(0.45602197785610354)}
+===core===
+endpoints True True
+plan: 50 223 closure 2.37048713991328e-10
+shortcut: 137
+optimization: 1 0.49168889262864873 0.38689801867428936
+scalar TOPP: 1.8829137049497227
+===optimization_demo===
+circle SQP [0.70710546 0.7071081 ] accepted 15 cost 0.08578643762095324
+===time_parameterization===
+LP time 1.9698492759477197 raw utilization 1.0001489086449968 1.000048134132845 scaled 0.9999900000999989 0.9997303743115649
+relative J max error 1.5093201861937633e-10 projection residual 1.990833944279898e-11 iterations 3
+normalized cooperative singular values [1.00423056 0.80087051 0.44838901 0.30406827 0.12580416 0.05891971]
+spatial lift 31 nodes; max target residual 4.214313713404166e-13 max closure residual 3.53904404322725e-13
+lazy False traversal corrections 20 reconstruction 0 charts 5
+lazy True traversal corrections 7 reconstruction 13 charts 7
+constrained step and antipodal stall verified; project {'success': True, 'iterations': 5, 'correction': np.float64(0.45602197785610354)}

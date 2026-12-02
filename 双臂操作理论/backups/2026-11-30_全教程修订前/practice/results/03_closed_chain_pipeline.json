@@ -1,0 +1,29 @@
+{
+  "model": "planar_2R_pin_grasp",
+  "seed": 42,
+  "search_iterations": 50,
+  "raw_nodes": 223,
+  "geometric_segments": 8,
+  "trajectory_samples": 8001,
+  "duration_s": 7.811277964950933,
+  "max_closure_m": 5.551115123125783e-16,
+  "min_distance_m": 0.018006152738622813,
+  "max_velocity_utilization": 0.5512287526190602,
+  "max_acceleration_utilization": 0.8631543378870261,
+  "optimization_cost": [
+    1.2875886036522792,
+    0.7095376792229903
+  ],
+  "time_rule": "stop_at_each_join_quintic",
+  "geometry": "object_linear_translation_and_shortest_angle_then_fixed_branch_IK",
+  "validation": "sampled_pass",
+  "samples_per_timed_segment": 1001,
+  "continuous_collision_certified": false,
+  "torque_utilization": null,
+  "execution_feedback": null,
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "1.21.5",
+    "scipy": "1.8.0"
+  }
+}

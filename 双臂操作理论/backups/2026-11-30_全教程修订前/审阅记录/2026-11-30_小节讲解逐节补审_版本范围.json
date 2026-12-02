@@ -1,0 +1,607 @@
+{
+  "date": "2026-11-30",
+  "scope": "小节讲解逐节补审；非重新盲审",
+  "report": "robotics/双臂操作理论/审阅记录/2026-11-30_小节讲解逐节补审.md",
+  "report_sha256": "17433012128956ce109615c2d9ec7bc27eb1665f5d9762cf0c991883ae2b3e61",
+  "source_files": {
+    "robotics/双臂操作理论/AGENTS.md": {
+      "sha256": "90e2a4362abeb3f47eb2343d0ea2164aa0a900aae13b6bef07bf980accbcea1f",
+      "bytes": 3343
+    },
+    "robotics/双臂操作理论/技术教程文档写作规范.md": {
+      "sha256": "77eaba77d9c05dc2b45f75f398a3fcb76596c29f8e1464dca659ed3defe9598f",
+      "bytes": 29596
+    },
+    "robotics/双臂操作理论/README.md": {
+      "sha256": "009110152208b6b106161cc408586688c283d5cc9e6649b170df7ea1d95d2656",
+      "bytes": 6004
+    },
+    "robotics/双臂操作理论/00_知识地图与公式速查.md": {
+      "sha256": "00c8854ee15b8d9f017ea48bdeaf15c662fe9e6cb742a12ed2e8a837bc3c1de3",
+      "bytes": 41982
+    },
+    "robotics/双臂操作理论/01_公共数学基础.md": {
+      "sha256": "d9109f4b8372e0e68c437c5d04f704d8472e6907c6b4b062b839c5626031d5b6",
+      "bytes": 65636
+    },
+    "robotics/双臂操作理论/02_双臂协同建模与运动求解.md": {
+      "sha256": "7fe2b7dfd5724ab9b24ddb4a6e425fbbf28b522a2c03847bff134e9208bf27a5",
+      "bytes": 107765
+    },
+    "robotics/双臂操作理论/03_双臂闭链运动规划.md": {
+      "sha256": "14d83446dc15651d1e736d6a482f1772169ce96b30789ce002e2aa37f6e19696",
+      "bytes": 209686
+    },
+    "robotics/双臂操作理论/practice/分册学习任务与参考解答.md": {
+      "sha256": "3b872125b764c9202883aec1e34af6c229dc20a528be9b3b175a8865b85886f3",
+      "bytes": 24955
+    },
+    "robotics/双臂操作理论/assets/figures/00_knowledge_map/dependency.svg": {
+      "sha256": "ee86a16913f2f053485c96358f31fed0dd6b34c340a7dc0660b643cb2a68d677",
+      "bytes": 3968
+    },
+    "robotics/双臂操作理论/assets/figures/00_knowledge_map/interfaces.svg": {
+      "sha256": "fcca0c875c03c873c55319d396eccde97ef8b8363e667a4fe64e0c31ba8d67ce",
+      "bytes": 5052
+    },
+    "robotics/双臂操作理论/assets/figures/00_knowledge_map/task.svg": {
+      "sha256": "8c7d7e002bc0e921da55362db2b5ff7345bde93297b3c9e575a8948e09a1a02e",
+      "bytes": 3847
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/book_map.svg": {
+      "sha256": "89f131d9ad39650a95a614fc7c85da5b5d94cf2cfd21bbdc41177dd0f43817a1",
+      "bytes": 5104
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/config_manifold.svg": {
+      "sha256": "fd06cf22b357a769ec0343a45eafe53bbcce4d9db4b99c29ef6129f2e1251345",
+      "bytes": 1537
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/dual_arm_compliance.svg": {
+      "sha256": "4d08623f77ec198b7a2132525b66f1b4a42defd67ac35003fb43707381539e9c",
+      "bytes": 2310
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/foundation_2r.svg": {
+      "sha256": "63e4313f269c2bc2e8892186840193425980055b603f1610e3f57de4aaf413bd",
+      "bytes": 2575
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/grasp_internal_force.svg": {
+      "sha256": "47497f5d22009138d6ef80c1018ac2da23a64d6a322d9cbb043bbbbb9dddec05",
+      "bytes": 1997
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/impedance_admittance.svg": {
+      "sha256": "5bdd8171b8933e72d3af9a49f5e1a3e7c2adc06e67898d92e3d4e20ee035bbec",
+      "bytes": 2954
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/map_ch1.svg": {
+      "sha256": "5a28eb067d0cbc235b62013cc856ca854f25918946f2db4ae90bf2764a720b3b",
+      "bytes": 3949
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/map_ch2.svg": {
+      "sha256": "d0e5b001423026fe8e61c865861dbcd76ac9d1cb84965093339b809ab7ddbd02",
+      "bytes": 3911
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/map_ch3.svg": {
+      "sha256": "2f806cc8e57f5f3e7bf3570bf25b35f89419a9a83780a3d0ff5af1f74cede1a9",
+      "bytes": 3816
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/map_ch4.svg": {
+      "sha256": "2e8a598f8ba43549aedd7924a81264e3e59ce0ed7281e40cb1d7e0bbe0d459ce",
+      "bytes": 4418
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/map_ch5.svg": {
+      "sha256": "d0d9e2e3dc7e2bda4a5b053d4dc91effb5ad9db6a3f0ae1e0b85e33bfefec018",
+      "bytes": 3472
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/map_ch6.svg": {
+      "sha256": "44917d18507062596289b2e23704c18d5da4c13f615b6b6c834c4ebf90dfecff",
+      "bytes": 3497
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/mass_spring_damper.svg": {
+      "sha256": "f36258c8ce1d434202bfc99daaa23f1e37a55be026114effdb05d06eb834d93c",
+      "bytes": 1822
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/object_centric.svg": {
+      "sha256": "87b63e1c5692faa9273b71ab525516926dac9b6140d7e7a67f88bd2a3ce03aa0",
+      "bytes": 2557
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_book.svg": {
+      "sha256": "130447026c37990cf756de216bab3622b653310dfaff7212ce744a3fc5b6c7f7",
+      "bytes": 3954
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch1.svg": {
+      "sha256": "3d782c01c5971825a352aae5be1688437fe0c5467fada2ed661e8260834dfd66",
+      "bytes": 3432
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch2.svg": {
+      "sha256": "a384a1faee13cf5066ce598dfe796724363dc3249a47b7c5f828cf6a9cf0ba59",
+      "bytes": 3594
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch3.svg": {
+      "sha256": "5701f2827272a17e2cb12a6e94b968b1bd296ea6825c34ddcb2b204dc0a4301d",
+      "bytes": 3874
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch4.svg": {
+      "sha256": "fc9d05347ba543787442bd1da80c7f71fd32b7c636a04f8161e61f5db3dddd01",
+      "bytes": 3888
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch5.svg": {
+      "sha256": "55e69d729ad496beb2f5f8d0bd9b18e17e7616dbcf21593eb58811bcaf7e79f7",
+      "bytes": 3505
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch6.svg": {
+      "sha256": "e70bc381846805224699dea7eac5fcbcb147016f1c978722bcf1583008b69541",
+      "bytes": 3449
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_ch7.svg": {
+      "sha256": "77eacb232deae05bb17aa703cba30fdac3be6bfd9b1d7dc75a569ad55baedc5d",
+      "bytes": 3466
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/reorg_constraint_geometry.svg": {
+      "sha256": "5fa39e1b6991a5a7bc9d09c03ba614817f910c927b9768f6cc001cc8f13e186b",
+      "bytes": 1001
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/rigid_velocity.svg": {
+      "sha256": "aeffe231284b5d1da04d4e251d5b7a8d5b0cb0daeb3e929e3199671b018d9f96",
+      "bytes": 1662
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/se3_frames.svg": {
+      "sha256": "e617b704cceeeface295033d58e11e6eae54053ca24aeabad3810d753ad67874",
+      "bytes": 1963
+    },
+    "robotics/双臂操作理论/assets/figures/01_math_foundations/twist_wrench_duality.svg": {
+      "sha256": "b8c2b742666e07fab74791219d815d704d3a69c424db3a80eaaff920fce269cd",
+      "bytes": 1862
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/02_tasks.svg": {
+      "sha256": "be955ee6ae759bda7ecc90301524e5b4fbba9dcf13a1644a6c59339fc32875fe",
+      "bytes": 2266
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/03_chain.svg": {
+      "sha256": "a8bc955294056a5149350b5f00b50338ce7f6f8cf2b5ed360d41cb6032e84a51",
+      "bytes": 1843
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/04_manifold.svg": {
+      "sha256": "942f0d5ca5cd9f0ca6f21cda5cc5807da616e1543b30699f256941b863aa659b",
+      "bytes": 907
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/05_projection.svg": {
+      "sha256": "0dfc8d77909f325d6ad10c0bf2e9594ed54f2d485bd98ed20c5efc1a6e8abe20",
+      "bytes": 1183
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/06_routes.svg": {
+      "sha256": "d53516eec188cfadc66ae29523493a94e0f5d89bedf36369f29fe8a4649dc920",
+      "bytes": 2303
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/07_contact.svg": {
+      "sha256": "70e891af28e34d009b34003aa58091c2fe659c533c5c443dc446afc5b4da5683",
+      "bytes": 1980
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/08_rotation.svg": {
+      "sha256": "dc5d5b917e6770285cec146393fb9da872e3bf9e76a30be1729796f9ed961118",
+      "bytes": 1353
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/09_relative.svg": {
+      "sha256": "04964f7b12ef4c2ae7b39609723de1c337e3f487c6de19b7c906bb778e18bcc9",
+      "bytes": 1714
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/10_jacobians.svg": {
+      "sha256": "aca549cf3961cf260ae5a7dab1b7e49ae2f67fe8865a88252049e2dc4544fc34",
+      "bytes": 2249
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/11_cts.svg": {
+      "sha256": "524e53de6faf3aaf1a7050990878ef4d532a6ba918e1564152a9ab26cd565113",
+      "bytes": 1650
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/12_cts_matrix.svg": {
+      "sha256": "4e52cc4a8f1846a4e0f96ecfdfc1cc4f63f21be6a6debfd5d91b1d739416f460",
+      "bytes": 1701
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/13_power.svg": {
+      "sha256": "7d8416674e745c7da30f9fafc8173ddc33f7a9d84fb6c90fcdac8608109e7ff4",
+      "bytes": 1662
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/14_internal.svg": {
+      "sha256": "d70a76d0ea88392afbfb1958230f94b564f69f5e4e5f40a0130fd01d24c68df5",
+      "bytes": 1969
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/15_support.svg": {
+      "sha256": "fa47dc4046bb6adf2d670f2629a6b6186bee7dab4b9d01c146db3eeaab793ae1",
+      "bytes": 1490
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/16_control.svg": {
+      "sha256": "4098da5159b9cd759e3e222f6146c4908180959dde968a1344dd4b19853cc237",
+      "bytes": 2683
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/17_ik.svg": {
+      "sha256": "a522cab0e2375521661ad2f00ab8588b0bee1c0745107078244a0ef227f20dcf",
+      "bytes": 1596
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/18_feasible.svg": {
+      "sha256": "a6b82ebcdc957499bc7e467a9527ba62ba56f9f386fa72a7be98db60965ba340",
+      "bytes": 986
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/19_planar.svg": {
+      "sha256": "19f5c5a46590febab81f3ad35572529cd143650a6d20a696587757ed14eb5690",
+      "bytes": 1687
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/20_solver.svg": {
+      "sha256": "57594c8f3d01c36b7dcd94295aaf54296f06f184927a8ad5f3d9aa2ec6476638",
+      "bytes": 6162
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/21_planning.svg": {
+      "sha256": "a84c1fe6dfa80aea2f8dfa001672f39493deb3f8332d5edd6d65c0b6258937ef",
+      "bytes": 2129
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/map_book.svg": {
+      "sha256": "5748d3fdaf62cc09e0d070edf112839100c76d7e5921fdabc54d2e8269461fff",
+      "bytes": 5355
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/map_ch1.svg": {
+      "sha256": "7e67c1f1eb05e0bd2f8246d9f2854417f0115fa86e7dafa0222d18446986eb3e",
+      "bytes": 5595
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/map_ch2.svg": {
+      "sha256": "53aabd9aa83e05af74afc6c6930a6128b3f57d6d788739409631fadc5352c9d7",
+      "bytes": 5166
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/map_ch3.svg": {
+      "sha256": "d689811d4fcdb5b318a8f912f47429e8d268074b60070c8aeb1f1014e6eb2b7c",
+      "bytes": 4982
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/map_ch4.svg": {
+      "sha256": "386394f29c47348bfe6a25038b85a6a18171a95d3057207a13fdf5d35701fdd4",
+      "bytes": 5006
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/map_ch5.svg": {
+      "sha256": "8953315cc198bfb51c1c11376ca49f4bae6190e95f437469c4ab14d4d39726be",
+      "bytes": 4893
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_book.svg": {
+      "sha256": "07f134fec0f0d7c283e5fb910e772b7eaeee68b8fb24f4dacda85522146e3e5f",
+      "bytes": 4248
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch1.svg": {
+      "sha256": "6090928dcddf0d133f0dc162ca0327ab7cb705c813603d8091c6de8acfb05b60",
+      "bytes": 3430
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch2.svg": {
+      "sha256": "34c72956c80e60da4f28685b1fc3fbcfa80d6c58898ac87967a5fd5995fa8643",
+      "bytes": 3780
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch3.svg": {
+      "sha256": "312ad1c43c0d132d44bd567cf0fa2a6c66375b6c8c440ca90a461f491b564003",
+      "bytes": 3829
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch4.svg": {
+      "sha256": "c16cdd4bcded1f9cbd0738e34457a232f8cde13abe927a4551a42b79ca071d6e",
+      "bytes": 3962
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch5.svg": {
+      "sha256": "b1818b7a2a1906580baf8c757a637d166246cee2f60e714e8ac2496e770a597f",
+      "bytes": 3435
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch6.svg": {
+      "sha256": "5517418fc92403def19b5bf9308fcae38a845d59fd82d6ec45aca1a7318056f4",
+      "bytes": 3852
+    },
+    "robotics/双臂操作理论/assets/figures/02_cooperative_kinematics/reorg_ch7.svg": {
+      "sha256": "eb8fa1b1225f0f6075a1ffe9d8dfded10defac569b6e036e30bcc1b339c75011",
+      "bytes": 3852
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/atlas_growth.svg": {
+      "sha256": "2a7696eda6b9375a594bfaaeba8a065f1805b6bdc3beb5a76eb888b789c5e146",
+      "bytes": 2703
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/broad_narrow.svg": {
+      "sha256": "72ae3d9026453eed0bb1a5f91d2b55b76d89c868a67283593a96df1dfd9e34a9",
+      "bytes": 2643
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/collision_pairs.svg": {
+      "sha256": "71e20565c5eb4e47abaa9042ef967effe1adf1a0c093f08ae8f8f96d5be17e7a",
+      "bytes": 1649
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/goal_sampling.svg": {
+      "sha256": "9000dad1b390a9f4ff540d3d477113446c9bd7b18077f3aa0158c5c773721fc3",
+      "bytes": 2652
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/lazy_traverse.svg": {
+      "sha256": "afff6f7368818a08b6087d2ffd8fd3440438825a814b20369e66accb719341d2",
+      "bytes": 1887
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/local_connector.svg": {
+      "sha256": "041b08d26c06e2a120f52cc80f56b84158c6c1b0ab8976deb070c5d6960228bb",
+      "bytes": 4605
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_book.svg": {
+      "sha256": "fe8dd2958cf3e30f6d75b11f04c033f68692a554ddc9f3b4a6f98f2d26ad14b2",
+      "bytes": 6305
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch1.svg": {
+      "sha256": "a8b09014776fbfdee01ca9594bf11a4d39fdad7ecf634306b76339e714bdb864",
+      "bytes": 5798
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch1_detail.svg": {
+      "sha256": "2c9d78b099419940ce55eb352b95025d9d10e5af6c877c67f329980d6b824559",
+      "bytes": 9547
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch2.svg": {
+      "sha256": "29a215ca151df604ab509f94f6ac4888870c3e430c49d2dfcd09723ab581bef0",
+      "bytes": 4074
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch3.svg": {
+      "sha256": "e5d8dfb1ebdf47c15ea3397de57b4260a76b0926c8e961c2a171e3c1ed45ee0e",
+      "bytes": 5194
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch4.svg": {
+      "sha256": "251bcbb95126eb05936f7e3513f1807369f976b3ea49f6082e901fcec5b17055",
+      "bytes": 5505
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch5.svg": {
+      "sha256": "017c39ee6b8b7aa07348df32f8b5050401bf92f536a4294a5ec6b970a169a1ec",
+      "bytes": 4350
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch6.svg": {
+      "sha256": "02fa6f7ce145f063b7bb7b1453e7296a97f88e51f83b05de290f853113c0ceeb",
+      "bytes": 5855
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch7.svg": {
+      "sha256": "6985d47947814d534c52084f2ad0540b21f9264c5c8c5197b761c1a40bbe9e99",
+      "bytes": 3769
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/map_ch8.svg": {
+      "sha256": "742f1de7650f3397b509eb90fef7f5237564176f09d727e66ba07490d387b26e",
+      "bytes": 3929
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_01.svg": {
+      "sha256": "a00812154dc4bf4998f625b45214c93a5d9031f37132f194cb2395018c42d5d0",
+      "bytes": 1503
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_02.svg": {
+      "sha256": "ba43921990a2f281625beb06fd5dc7293c2b6ed0c8914519b5e03be60522492d",
+      "bytes": 820
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_03.svg": {
+      "sha256": "db3840ea381eb5f7ccca57e0583211b44e48ab1e97f60190accdb4931c264220",
+      "bytes": 853
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_04.svg": {
+      "sha256": "da8aea5fb66aaad898672f52de988fe8a01c22edf148efccf0c3309422276169",
+      "bytes": 742
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_05.svg": {
+      "sha256": "522cb9fe354e4a47f716c37573c8c4430ed1ac0cae5a47fafd21869efcb27d91",
+      "bytes": 752
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_06.svg": {
+      "sha256": "611d0d8ac56dfa48d3f637ac8bc25e2f0e4241db784d6bb4fdf5ae89006c0859",
+      "bytes": 1227
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_07.svg": {
+      "sha256": "121455944e717b3252a6f3ebae3d00e46d56ad7f9f1309af3377a35b98fb76e7",
+      "bytes": 1616
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_08.svg": {
+      "sha256": "5d12cb9499a71c335b3fe1031c9b9460d6d14c84a7bb5d0a339f7c4f1dd2c5fc",
+      "bytes": 1987
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_09.svg": {
+      "sha256": "ffba0b3073c4de94109b1fe030f51d0f5be264ceec0b9cb030e36e5c5db699c0",
+      "bytes": 1933
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_10.svg": {
+      "sha256": "f146ade8ede756ac677338ae6b26c5088503680ade960c1997c679116faa1b93",
+      "bytes": 1957
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_11.svg": {
+      "sha256": "7284027ede1e80dd7a83e1e2cdacf87efea88dfe1277fd67b86ef50ad82df2eb",
+      "bytes": 1377
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_12.svg": {
+      "sha256": "4b8a6c62c8c4f9bc473bd41bfe671ce6cee394a96f9516ffdde87c97225ddb6d",
+      "bytes": 2240
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_13.svg": {
+      "sha256": "5f4b3b9d17df1dc1de936235ac860548fdd50f85fd831d1c7fc3095a2ab6ea51",
+      "bytes": 1611
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_14.svg": {
+      "sha256": "130bce2943824da998a79f04a9c2ef386890ebadcf26ec38866499f8a186332c",
+      "bytes": 1017
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_15.svg": {
+      "sha256": "c65f15dd9cab57007be6be745b63930063410256f17696c79d77c31d2eb2257a",
+      "bytes": 665
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_16.svg": {
+      "sha256": "bdc25be71437b9549c764e95e4e98d15871d6505ecf77cce33ca1c865ff616a4",
+      "bytes": 686
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_17.svg": {
+      "sha256": "78b1f14575bd6bcbc6adfad5146ce81130d5de6bee1e815b8226f7eef96556f0",
+      "bytes": 1221
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_18.svg": {
+      "sha256": "281680415605e98d70954fbb402f04c996eea00e7bf650d18be965589352794f",
+      "bytes": 1262
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_19.svg": {
+      "sha256": "6148b0666922f4b0a6288b5eaecf2252de41df8c68dcf1734ca4720bd2a130d8",
+      "bytes": 1261
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_20.svg": {
+      "sha256": "7783357c50b83ec7b5f41dd484474aaf0ce3ddb407eb842f37492f1d31e228c7",
+      "bytes": 2877
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_21.svg": {
+      "sha256": "35ffb85f737f532619baa3b7d68275be08b343e328d47e249caaa7fece1f0b06",
+      "bytes": 462
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_22.svg": {
+      "sha256": "12246066a7ab72c1667eb370a5492ab655846e80b1e01226ace586bf8e56153a",
+      "bytes": 505
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_23.svg": {
+      "sha256": "e3221d97c030157050567af8c40c3fc910723d117d4198779baba4cccdc3f541",
+      "bytes": 1267
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_24.svg": {
+      "sha256": "402b7b938a561095ab9a8a1495929184cbb0965425e20f5951376942120f6458",
+      "bytes": 1350
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_25.svg": {
+      "sha256": "19bc22b2840bad316f7a7f75724d435553dd00dcda0c3b9203500f89226b641b",
+      "bytes": 1246
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_26.svg": {
+      "sha256": "4bdbffe8151496617ba4d69e56a05760c13c6caae258ff0b6bf016ce1a6a3d91",
+      "bytes": 1061
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_27.svg": {
+      "sha256": "1bcb71dd9c3d895f86dd1fd2cda5b0e67841730fa0d32b532ba48b55e3c695a6",
+      "bytes": 864
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_28.svg": {
+      "sha256": "b6ae2cfeba51d7471f2e09b6e9643d47fb630a21f322fd3c0b94783876094621",
+      "bytes": 818
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_29.svg": {
+      "sha256": "fc4ec8181da5eaa8bb5a74a23acd075be80a4ccf288f86bbb9b142f2fd81b9af",
+      "bytes": 1193
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_30.svg": {
+      "sha256": "e4a797404b4f9f21ba08db653c7e4a5e4adf94727762a7aa9ab4c45e84f22b21",
+      "bytes": 534
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_31.svg": {
+      "sha256": "4d268e69797d11fd89e54d3a87e055d4635df523695f81dca2036608e3411b48",
+      "bytes": 533
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_32.svg": {
+      "sha256": "d4592f42f616db497348ec1a8b1dcfa177e4368df51dd38fedb531096b4e391c",
+      "bytes": 863
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_33.svg": {
+      "sha256": "1f0ed12cc289e25a5114a77617c1cdf0dd18f100503111d2a4fb842e80b977c3",
+      "bytes": 1141
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_34.svg": {
+      "sha256": "e34374344b3e05d110c9853678bfdae55b02a9bda9f1d69e30fec97711ac977b",
+      "bytes": 1107
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/original_35.svg": {
+      "sha256": "5df003d78f627fa0a294ca9ec0d766d310ebf83fa3677579f445159ca5cfb1fc",
+      "bytes": 1818
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/pipeline_validation.svg": {
+      "sha256": "a18d7d1d7d4c8a877ae30b28044e16d36fb12f7e66c044866bde871850574656",
+      "bytes": 99636
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/plan_example.svg": {
+      "sha256": "4321ce011c3f7bc6a1b6ecaa8fa902a9629bab077a63bd35515284ea6911cdf5",
+      "bytes": 6783
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/projection_sampling.svg": {
+      "sha256": "4d5b58b9a5084adf942310f83b43bdcf04ebd645c90350a7e73642e59f3e0739",
+      "bytes": 2196
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/rejection.svg": {
+      "sha256": "a0b2eb1601f805f6d8e78b67dce0b516943aaf915b8d2b5ba38607833f58eb5d",
+      "bytes": 18041
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_book.svg": {
+      "sha256": "94270dbd38da4a00555beb73e1ceb18202a4c383338e1e744aafd358912f1bb1",
+      "bytes": 4494
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch1.svg": {
+      "sha256": "3f6f87d8c2cf3dc3a25b0f2c84c41a81324595b93ce911e3b0b3818f2a62ab2e",
+      "bytes": 3655
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch10.svg": {
+      "sha256": "eb17f105cbe31daba4f0bf247127d415d4b00965dc6ea9ffa7eb1643f5ae9ed3",
+      "bytes": 3480
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch2.svg": {
+      "sha256": "ed75ef1c62173fd3699717d1e35fac029df613d9e59c173d585f60c02d9f8e23",
+      "bytes": 4080
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch3.svg": {
+      "sha256": "09cde02793a383af23f9f16c87462cc068d6d21e6e92769876a2013ff2ceb516",
+      "bytes": 3957
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch4.svg": {
+      "sha256": "f11e55edec0942b749e855c28472b5339230d54d2b794f228339d397b4bd4bbe",
+      "bytes": 3564
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch5.svg": {
+      "sha256": "88fb0857b4fac15bee25ad3a61c30600448461546bab0a7d9b4130ee1f11e993",
+      "bytes": 4458
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch6.svg": {
+      "sha256": "2ef7a80b429dec934bd550541e34658b91c91a7ff55b038d2d14dc1bab5239f5",
+      "bytes": 3539
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch7.svg": {
+      "sha256": "93edd9b696b77045e1b51b8b0f73fbe808bce9edce0a6fe395c8c850138e22d5",
+      "bytes": 3934
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch8.svg": {
+      "sha256": "f5a73688f65daa2c5f69cf1db9acf418c66da1efe8eaea087c9828d90d402354",
+      "bytes": 3557
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/reorg_ch9.svg": {
+      "sha256": "a1eadac56574e573345ecc7a93f1259d91563bfcaf892d8748e91c663a844fce",
+      "bytes": 3446
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/rrt_tree.svg": {
+      "sha256": "21dc72481b7231057a620e149761443d48135a996adda1c0b25ae378a6ccdb69",
+      "bytes": 2221
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/sparse_hessian.svg": {
+      "sha256": "782efd775f567b14f47e842a70186dac26a83ceb1f8dded02e0e24c4da7d1091",
+      "bytes": 10900
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/sync.svg": {
+      "sha256": "8fb0ae0855960ec380e48b3ba09cb044aa36028430df382b70e6ea33fe44aa49",
+      "bytes": 1529
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/tangent_two_methods.svg": {
+      "sha256": "fc0051659b57a99151686e0048520f81a3aa3fb13ca8c8f0b4054adba5a4b770",
+      "bytes": 3546
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/time_profiles.svg": {
+      "sha256": "e4ebe1fb2fb1d984aff7daef351f713786a06632ee52c342fad77cf0fedd3cfb",
+      "bytes": 4816
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/topp_ra.svg": {
+      "sha256": "b28f586ccba8ab8cb6d384c0c0ae0f92331b87e61ed79099e4b8df974a32f293",
+      "bytes": 8056
+    },
+    "robotics/双臂操作理论/assets/figures/03_closed_chain_planning/tsr_geometry.svg": {
+      "sha256": "bb0597f49605a739b159b1e29d0cb8e5472c4daedb13c8e50f227830791d5fda",
+      "bytes": 1459
+    },
+    "robotics/双臂操作理论/审阅记录/2026-11-30_独立审阅_历史对照与合并结论.md": {
+      "sha256": "f1d2053555230a0a12795d5f78cb2bad20f46c2d160d1ea2e67f24355826bb10",
+      "bytes": 19302
+    },
+    "robotics/双臂操作理论/审阅记录/2026-11-30_独立首审_三册教学组织与地图.md": {
+      "sha256": "4986f920d414b27731aade29ad1b99304644d6d23f253ae9fc89017f2597f7d4",
+      "bytes": 27417
+    },
+    "robotics/双臂操作理论/审阅记录/2026-11-30_独立首审_三册教学组织与地图_版本范围.json": {
+      "sha256": "0355d6eb02b9a6ec3f1a9c8375795265dd8932cf8888a76e15af1d7996d976d9",
+      "bytes": 6081
+    }
+  },
+  "checks": {
+    "tracked_inputs_unchanged_since_snapshot": true,
+    "input_count": 147,
+    "third_level_rows": 160,
+    "fourth_level_rows": 45,
+    "new_issue_groups": 12,
+    "teaching_code_executed": false,
+    "teaching_documents_modified": false,
+    "prior_independent_report_unchanged": true
+  },
+  "limits": "哈希仅证明列出文件在快照后未变；不代表所列全部SVG在本次重新视觉审阅。正文版本与上轮一致。覆盖校验仅解析Markdown标题/表格，不执行教学代码。"
+}

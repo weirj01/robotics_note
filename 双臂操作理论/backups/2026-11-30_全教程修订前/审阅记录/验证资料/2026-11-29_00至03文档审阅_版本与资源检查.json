@@ -1,0 +1,57 @@
+{
+  "review_date": "2026-11-29",
+  "review": "2026-11-29_00至03文档审阅_跳过算例与代码.md",
+  "scope": "文字、一般公式、章节组织与地图语义；跳过算例、代码块、伪代码、实现及运行审核",
+  "documents": [
+    {
+      "path": "00_知识地图与公式速查.md",
+      "lines": 959,
+      "sha256": "257383eb64f94e0819e468810f1a5912c131b9e266f52e043aa0e932c37a67e9"
+    },
+    {
+      "path": "01_公共数学基础.md",
+      "lines": 2304,
+      "sha256": "7db8ed452e461069d7551364e4b82fee761d7b25f63375dcea44e9ba38b0678d"
+    },
+    {
+      "path": "02_双臂协同运动学.md",
+      "lines": 1149,
+      "sha256": "f4e16259ee16f597b31cf69b4c089d3a824bd0b1d453cdb1fd6f316d039c04cf"
+    },
+    {
+      "path": "03_双臂闭链运动规划.md",
+      "lines": 2213,
+      "sha256": "d6e915a8d26c7eef743809772a1b36886f1e9c8883c41f8d294e458178d071a8"
+    }
+  ],
+  "total_lines": 6625,
+  "static_resource_check": {
+    "local_markdown_references": 369,
+    "missing_targets": [],
+    "anchor_candidates_unmatched": [],
+    "anchor_rule": "显式HTML锚点及标题候选：小写，去除标点，保留Unicode字母、数字、组合符和连字符，空格转连字符；未验证各阅读器实际跳转",
+    "unique_svg_references": 101,
+    "svg_xml_parse_errors": 0,
+    "semantically_reviewed_maps": 20,
+    "selected_supplementary_diagrams": 7,
+    "semantic_scope_detail": "审阅记录第1、2节；不由XML解析推定全部图示内容或显示效果通过"
+  },
+  "general_mathematical_checks": [
+    "伪逆载荷特解与内力的正交范数分解",
+    "带权带阻尼等式约束QP在零空间中的驻点条件",
+    "常系数独立标量导纳半隐式欧拉的二阶Schur条件"
+  ],
+  "visual_render": {
+    "attempt": "headless Chrome render of 02_cooperative_kinematics/20_solver.svg",
+    "result": "failed",
+    "reason": "Chrome platform_channel / crashpad process communication access denied",
+    "visual_acceptance": false
+  },
+  "not_performed": [
+    "算例复算、数值反例及实验统计审核",
+    "教学代码、伪代码及HTML实现审核",
+    "教学模块运行及测试",
+    "原始PDF完整覆盖验收",
+    "软件集成、硬件验证及真人试学"
+  ]
+}

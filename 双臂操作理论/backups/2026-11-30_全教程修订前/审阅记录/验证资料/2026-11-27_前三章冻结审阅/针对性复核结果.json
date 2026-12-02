@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-27",
+  "python": "3.10.12",
+  "numpy": "1.21.5",
+  "frozen_book_sha256": "a8d4a7247acb3419d53bc191624c4ce672857504e18de41a2f5212ebb1353d0b",
+  "unchanged_frozen_files": 48,
+  "changed_files": [],
+  "independent_euler_test": {
+    "input_degrees": [
+      30,
+      20,
+      40
+    ],
+    "orientation_difference_degrees": 26.097335011202745,
+    "pure_yaw_cannot_distinguish": true
+  },
+  "tsr_translation_example": [
+    0.805,
+    0.015,
+    0.6
+  ],
+  "original_12_svg_geometry": {
+    "qnew": [
+      246,
+      99
+    ],
+    "nearest_curve_distance_in_viewbox_units": 16.363048720679146,
+    "marker_radius": 5
+  },
+  "lazy_reconstruction": {
+    "input_u": 0.08,
+    "fixed_chart_point": [
+      0.9967948635634029,
+      0.08
+    ],
+    "actual_reconstructed_point": [
+      0.9968152785490247,
+      0.07974522228392199
+    ],
+    "fixed_u": 0.08,
+    "actual_u": 0.07974522228392199,
+    "conclusion": "both satisfy circle; radial reconstruction changes the chart coordinate"
+  },
+  "positive_controls": {
+    "newton_first_step": [
+      0.9750000000000001,
+      0.32500000000000007
+    ],
+    "newton_residual": 0.05625000000000013,
+    "local_step": "advanced",
+    "antipodal_failure": "no_tangent_direction"
+  },
+  "local_links_checked": 65,
+  "link_errors": [],
+  "limits": "Targeted examples only; no full algorithm rerun, browser DOM test, full source-PDF audit or reader study."
+}

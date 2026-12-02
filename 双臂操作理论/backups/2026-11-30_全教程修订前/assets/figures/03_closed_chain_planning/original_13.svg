@@ -1,0 +1,16 @@
+<svg width="350" height="267" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 267" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="255" fill="white"/>
+<circle cx="175" cy="160" r="97" fill="#d1fae5" fill-opacity=".3" 
+stroke="#15966b" stroke-width="2" /><path d="M25 63 H330" stroke="#2563eb" 
+stroke-width="1.8" stroke-dasharray="5 3" /><circle cx="175" cy="63" r="5" 
+fill="#475569" /><circle cx="237" cy="63" r="5" fill="#d97706" /><path d="M175 
+63 H237" stroke="#2563eb" stroke-width="3" /><path d="M237 63 V85.4" 
+stroke="#2563eb" stroke-width="2.5" stroke-dasharray="4 3" /><circle cx="237" 
+cy="85.4" r="5" fill="#2563eb" /><path d="M237 63 L227.3 78.3" 
+stroke="#d97706" stroke-width="2.5" /><circle cx="227.3" cy="78.3" r="4" 
+fill="#d97706" /><text x="175" y="49" font-size="11" text-anchor="middle" 
+fill="#334155">q_i</text><text x="206" y="48" font-size="12" text-anchor="middle" fill="#2563eb">u</text><text x="247" y="56" font-size="11" 
+fill="#d97706">qtrial</text><path d="M227 78 L285 114" stroke="#d97706" 
+stroke-width="1" fill="none" /><text x="284" y="128" font-size="11" text-anchor="middle" fill="#d97706">最近点投影</text><path d="M237 85 L285 160" 
+stroke="#2563eb" stroke-width="1" fill="none" /><text x="283" y="175" font-size="11" text-anchor="middle" fill="#2563eb">Chart 映射</text><text x="175" 
+y="174" font-size="12" text-anchor="middle" fill="#065f46">约束流形</text><text 
+x="175" y="249" font-size="11" text-anchor="middle" fill="#334155">蓝色映射保持局部切向坐标，橙色投影不一定保持</text></svg>

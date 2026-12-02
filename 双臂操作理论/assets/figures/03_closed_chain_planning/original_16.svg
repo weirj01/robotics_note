@@ -1,0 +1,6 @@
+<svg width="160" height="165" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 160 165" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="160" height="165" fill="white"/>
+<path d="M8 115 Q58 15 152 98" stroke="#15966b" stroke-width="2.5" fill="none" 
+/><circle cx="44" cy="65" r="5" fill="#2563eb" /><circle cx="120" cy="77" 
+r="5" fill="#d97706" /><path d="M44 65 L120 77" stroke="#d97706" stroke-width="2.5" stroke-dasharray="4 3" /><text x="32" y="53" font-size="11" 
+fill="#2563eb">qa</text><text x="122" y="65" font-size="11" 
+fill="#d97706">qb</text><text x="80" y="140" font-size="11" text-anchor="middle" fill="#d97706">仅检查端点距离</text></svg>

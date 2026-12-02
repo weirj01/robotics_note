@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="590" viewBox="0 0 1400 590" role="img"><title>全册：能力依赖、分支与出口</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8" fill="#526580"/></marker></defs>
+<rect width="1400" height="590" fill="#f7f9fc"/>
+<text x="40" y="48" font-family="sans-serif" font-size="27" fill="#172c46">全册：能力依赖、分支与出口</text>
+<path d="M430 172.5 L505 172.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="385.5" y="141.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="467.5" y="159.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">基础建构</text>
+<path d="M895 172.5 L970 172.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="850.5" y="141.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="932.5" y="159.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">求解映射</text>
+<path d="M1165.0 245 L1165.0 317 L235.0 317 L235.0 355" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="618.0" y="293" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="700.0" y="311" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">非线性使用</text>
+<path d="M700.0 245 L700.0 355" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="628.0" y="282.0" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="710.0" y="300.0" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">物理支路</text>
+<path d="M430 427.5 L970 427.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="618.0" y="396.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="700.0" y="414.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">几何输入</text>
+<path d="M895 427.5 L970 427.5" fill="none" stroke="#526580" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="850.5" y="396.5" width="164" height="25" rx="4" fill="#f7f9fc"/>
+<text x="932.5" y="414.5" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334b69">受力输入</text>
+<rect x="40" y="100" width="390" height="145" rx="14" fill="#e5efff" stroke="#9baac0"/>
+<text x="60" y="138" font-family="sans-serif" font-size="20" fill="#172c46">规定前置：矩阵、导数与基本编程</text>
+<rect x="505" y="100" width="390" height="145" rx="14" fill="#e4f5ee" stroke="#9baac0"/>
+<text x="525" y="138" font-family="sans-serif" font-size="20" fill="#172c46">位姿 /</text>
+<text x="525" y="167" font-family="sans-serif" font-size="20" fill="#172c46">单臂FK与J｜建立模型输入</text>
+<rect x="970" y="100" width="390" height="145" rx="14" fill="#f9efd9" stroke="#9baac0"/>
+<text x="990" y="138" font-family="sans-serif" font-size="20" fill="#172c46">线性逆解与QP｜公共工具</text>
+<rect x="40" y="355" width="390" height="145" rx="14" fill="#eee8fc" stroke="#9baac0"/>
+<text x="60" y="393" font-family="sans-serif" font-size="20" fill="#172c46">数值IK /</text>
+<text x="60" y="422" font-family="sans-serif" font-size="20" fill="#172c46">一般约束修正｜交第二册</text>
+<rect x="505" y="355" width="390" height="145" rx="14" fill="#e2f3f6" stroke="#9baac0"/>
+<text x="525" y="393" font-family="sans-serif" font-size="20" fill="#172c46">受力、真实动力学与虚拟柔顺支路</text>
+<rect x="970" y="355" width="390" height="145" rx="14" fill="#fbe9e6" stroke="#9baac0"/>
+<text x="990" y="393" font-family="sans-serif" font-size="20" fill="#172c46">专题应用：双臂几何 / 载荷与控制</text>
+<text x="40" y="555" font-family="sans-serif" font-size="18" fill="#526580">课程范围、阶段出口与实际任务采用分别说明；地图不代表运行或硬件验收。</text></svg>

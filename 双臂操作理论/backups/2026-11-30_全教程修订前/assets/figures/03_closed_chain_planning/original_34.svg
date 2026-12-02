@@ -1,0 +1,13 @@
+<svg width="350" height="235" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 235" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="235" fill="white"/>
+<path d="M35 15 V195 H335" stroke="#64748b" fill="none" /><path d="M35 40 H145 
+L190 145 H235 L280 40 H335" stroke="#64748b" stroke-width="2" fill="none" 
+stroke-dasharray="5 3" /><path d="M35 195 Q65 45 110 40 H145 L173 100 L195 
+116" stroke="#d97706" stroke-width="2.7" fill="none" /><path d="M35 195 Q75 52 
+104 64 Q150 91 190 145 H235 Q273 74 290 87 Q320 135 335 195" stroke="#15966b" 
+stroke-width="3" fill="none" /><text x="75" y="30" font-size="11" 
+fill="#64748b">局部速度上限</text><text x="201" y="105" font-size="11" 
+fill="#d97706">减速过晚</text><text x="125" y="126" font-size="11" 
+fill="#15966b">提前减速</text><text x="20" y="20" font-size="11" 
+fill="#334155">ds/dt</text><text x="335" y="211" font-size="11" 
+fill="#334155">s</text><text x="175" y="230" font-size="11" text-anchor="middle" fill="#334155">满足当前约束，还必须确保未来能够安全减速</text>
+</svg>

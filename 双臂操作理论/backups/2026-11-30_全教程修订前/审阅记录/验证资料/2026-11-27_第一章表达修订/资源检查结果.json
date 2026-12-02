@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "python": "3.10.12",
+  "scope": "scoped prose, navigation and SVG checks; algorithms not rerun",
+  "checked_documents": 7,
+  "checked_local_links": 805,
+  "svg_xml_count": 62,
+  "rendered_maps": [
+    "/tmp/map_ch1_revised.png",
+    "/tmp/map_ch1_detail_revised.png",
+    "/tmp/map_book_revised.png"
+  ],
+  "unchanged_teaching_scripts": 14,
+  "errors": [],
+  "snapshot_sha256": {
+    "技术教程文档写作规范.md": "75d0618981ef03ebd031c5e1be21fb9d4a8c4870be843187aad877ed0c9abd6f",
+    "03_双臂闭链运动规划.md": "a8d4a7247acb3419d53bc191624c4ce672857504e18de41a2f5212ebb1353d0b",
+    "02_双臂协同运动学.md": "1d722fa5466b4390eb60a7b00f6a0eabdc929fb7dba628114ff2eddea2ca2179",
+    "00_知识地图与公式速查.md": "159c58b9ea2e1f796b8e86d9f10988b692d190426e30f8434c26f7e0e3e1dc1d",
+    "审阅记录/README.md": "54468769d029a0a6e8414da8a6a2e3e6e9998b9b1e104a2156969b3e54a5ed5d",
+    "assets/03_教学覆盖核对.md": "554311daaed8cd5417bf77b8cca4caf61dc719c836f87de4a85b1013ed2b1052",
+    "审阅记录/2026-11-27_第一章中文表达与教学主线修订.md": "ca0c09586e3d5f71d8274da84a98678e9759ceb87bc17e0c39a07872bfee0d6e",
+    "practice/tools/build_planning_maps.py": "a2fce6149c921e0d6261cb69b3d86441a8731d6faf1954d653f9400bc1c32d54",
+    "assets/figures/03_closed_chain_planning/map_ch1.svg": "a8b09014776fbfdee01ca9594bf11a4d39fdad7ecf634306b76339e714bdb864",
+    "assets/figures/03_closed_chain_planning/map_ch1_detail.svg": "2c9d78b099419940ce55eb352b95025d9d10e5af6c877c67f329980d6b824559",
+    "assets/figures/03_closed_chain_planning/map_book.svg": "fe8dd2958cf3e30f6d75b11f04c033f68692a554ddc9f3b4a6f98f2d26ad14b2"
+  }
+}

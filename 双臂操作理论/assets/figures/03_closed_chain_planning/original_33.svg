@@ -1,0 +1,9 @@
+<svg width="350" height="265" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 265" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="265" fill="white"/>
+<path d="M35 15 V225 H330" stroke="#64748b" stroke-width="1.4" fill="none" />
+<path d="M35 72 L215 28 L280 115 L210 202 L35 175 Z" fill="#d1fae5" fill-opacity=".8" stroke="#15966b" stroke-width="2" /><path d="M280 15 V225"
+stroke="#d97706" stroke-dasharray="5 4" /><path d="M35 72 L270 15 M35 175 L330
+220" stroke="#2563eb" stroke-dasharray="4 3" opacity=".7" /><path d="M35 225
+H330" stroke="#64748b" /><text x="22" y="20" font-size="12"
+fill="#334155">u</text><text x="330" y="244" font-size="12" text-anchor="end" fill="#334155">x = (ds/dt)^2</text><text x="155" y="119" font-size="13" text-anchor="middle" fill="#065f46">可行的 (x,u) 区域</text><text
+x="289" y="43" font-size="10" fill="#d97706">速度限制</text><text x="90" y="44"
+font-size="11" fill="#2563eb">加速度限制</text><text x="175" y="260" font-size="11" text-anchor="middle" fill="#334155">在固定路径位置 s 上，运动限制构成凸可行区域</text></svg>

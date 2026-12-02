@@ -1,0 +1,8 @@
+{
+  "experiments": 25,
+  "callbackChecks": 183,
+  "density_textbook": "位移界 288.79 mm；位移要求 29 段；转角要求 15 段；总段数 29；节点 30",
+  "density_angle_limit": "位移界 157.08 mm；位移要求 6 段；转角要求 45 段；总段数 45；节点 46",
+  "grasp_gap_m": 0.6,
+  "scope": "VM defaults and one-parameter bounds plus common textbook inputs; no browser DOM checks"
+}

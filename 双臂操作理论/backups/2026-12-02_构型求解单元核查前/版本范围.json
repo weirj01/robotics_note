@@ -1,0 +1,1394 @@
+[
+  {
+    "path": "00_知识地图与公式速查.md",
+    "sha256": "22b8fb910372dac4ea7784ad93c281a247d23255a44981886d2699b737e2a5fd"
+  },
+  {
+    "path": "01_公共数学基础.md",
+    "sha256": "c92ee62a5a3da84b5b90c5c26d606d3c3f3da5e671e0c72fe892a59789c2fc69"
+  },
+  {
+    "path": "02_双臂协同建模与运动求解.md",
+    "sha256": "fead39cb712fe6be60dfa3d62ef741661c75ebf3b21ba6ac12902568975d285e"
+  },
+  {
+    "path": "03_双臂闭链运动规划.md",
+    "sha256": "33ff16cf4b7ed2a46afe70f8e26652302d0763e160d022c7a7c813b86b61b7f1"
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "bdba3cee400fb5e2f78c7960549ffb67dc72a65dc859bacb40648d2229e11ad7"
+  },
+  {
+    "path": "README.md",
+    "sha256": "567695c697a0708370ca8b08a018185261cb973ada57fd2e508ec9d3af2444a3"
+  },
+  {
+    "path": "assets/00_参考资料说明.md",
+    "sha256": "a92d31aeffd0870a32e73e0b3459fb35228b34aadc3b56ae60fb76283175a91f"
+  },
+  {
+    "path": "assets/01_资料说明.md",
+    "sha256": "18c840483cfccf46744a3afa723983bcbb200eb8072d8b4e27d5e3fb2a869249"
+  },
+  {
+    "path": "assets/02_教学覆盖核对.md",
+    "sha256": "56d800a0572c0d2e20819d2bd196a2a90dba51203770623ea67eac1d2f61335b"
+  },
+  {
+    "path": "assets/02_来源质量审核.md",
+    "sha256": "b0d87ec26a6b82d4c3bc5413ac83ad66b2e3a75c6afeafa2b7c6218913336604"
+  },
+  {
+    "path": "assets/02_资料说明.md",
+    "sha256": "33b8329137f72da2a21beee68be5820ac75c99dffc2de8952a237764248f371d"
+  },
+  {
+    "path": "assets/03_教学覆盖核对.md",
+    "sha256": "08359fed41079a661ae1cd934a98e12ddbc2b63b452c3505e98873bfb17dae4c"
+  },
+  {
+    "path": "assets/03_来源质量审核.md",
+    "sha256": "aa60f34c598ac17a76810954eec87b91263107fe99f5f1f6299d7358f5a84c92"
+  },
+  {
+    "path": "assets/03_资料说明.md",
+    "sha256": "885eb5425cf5d439c4db140422ad6bc36ea2a86754d962f92e39020cd20f4bc7"
+  },
+  {
+    "path": "assets/2026-11-30_全教程修订材料去向.md",
+    "sha256": "f44bc333a106a71842e53e9d3a611e8b4f1f2a1e29f4efb4c8f5c3070ca38351"
+  },
+  {
+    "path": "assets/2026-11-30_重组材料映射.md",
+    "sha256": "7d90e4cb1f70a8e8e405fdd00e893c6821c908fc39a6cf75dd5ddb66702423f1"
+  },
+  {
+    "path": "assets/2026-11-30_重组资料说明.md",
+    "sha256": "79ee52e2797ac01b915f7249bb0ff7ed03c61b8180cc1663b820b68d69813434"
+  },
+  {
+    "path": "assets/figures/00_knowledge_map/dependency.svg",
+    "sha256": "ee86a16913f2f053485c96358f31fed0dd6b34c340a7dc0660b643cb2a68d677"
+  },
+  {
+    "path": "assets/figures/00_knowledge_map/interfaces.svg",
+    "sha256": "fcca0c875c03c873c55319d396eccde97ef8b8363e667a4fe64e0c31ba8d67ce"
+  },
+  {
+    "path": "assets/figures/00_knowledge_map/task.svg",
+    "sha256": "e353779045b9896af0f9e4c75fbcceaedc699a05553bde5b244caf758cf4816f"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/book_map.svg",
+    "sha256": "89f131d9ad39650a95a614fc7c85da5b5d94cf2cfd21bbdc41177dd0f43817a1"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/config_manifold.svg",
+    "sha256": "fd06cf22b357a769ec0343a45eafe53bbcce4d9db4b99c29ef6129f2e1251345"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/dual_arm_compliance.svg",
+    "sha256": "4d08623f77ec198b7a2132525b66f1b4a42defd67ac35003fb43707381539e9c"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/foundation_2r.svg",
+    "sha256": "63e4313f269c2bc2e8892186840193425980055b603f1610e3f57de4aaf413bd"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/grasp_internal_force.svg",
+    "sha256": "47497f5d22009138d6ef80c1018ac2da23a64d6a322d9cbb043bbbbb9dddec05"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/ik_branches.svg",
+    "sha256": "c56d02712e710194fa89d21bf6ad1f4f23134d1c8cf913d5ec6e2209da9e6004"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/impedance_admittance.svg",
+    "sha256": "f96452ce9eebcf7a0643307cb8269021e5c56f629040f9e0264585bc89f5e0e2"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/map_ch1.svg",
+    "sha256": "5a28eb067d0cbc235b62013cc856ca854f25918946f2db4ae90bf2764a720b3b"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/map_ch2.svg",
+    "sha256": "d0e5b001423026fe8e61c865861dbcd76ac9d1cb84965093339b809ab7ddbd02"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/map_ch3.svg",
+    "sha256": "2f806cc8e57f5f3e7bf3570bf25b35f89419a9a83780a3d0ff5af1f74cede1a9"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/map_ch4.svg",
+    "sha256": "2e8a598f8ba43549aedd7924a81264e3e59ce0ed7281e40cb1d7e0bbe0d459ce"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/map_ch5.svg",
+    "sha256": "d0d9e2e3dc7e2bda4a5b053d4dc91effb5ad9db6a3f0ae1e0b85e33bfefec018"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/map_ch6.svg",
+    "sha256": "44917d18507062596289b2e23704c18d5da4c13f615b6b6c834c4ebf90dfecff"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/mass_spring_damper.svg",
+    "sha256": "7684f9791102d1884d06f623ad4c3dd5e034af3a432666c28602da2f5cfe5301"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/object_centric.svg",
+    "sha256": "24e8d85a31004404e456c76ddcf2ea895f919af54312eeedec5d99978d94b3c2"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_book.svg",
+    "sha256": "130447026c37990cf756de216bab3622b653310dfaff7212ce744a3fc5b6c7f7"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch1.svg",
+    "sha256": "3d782c01c5971825a352aae5be1688437fe0c5467fada2ed661e8260834dfd66"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch2.svg",
+    "sha256": "a384a1faee13cf5066ce598dfe796724363dc3249a47b7c5f828cf6a9cf0ba59"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch3.svg",
+    "sha256": "5701f2827272a17e2cb12a6e94b968b1bd296ea6825c34ddcb2b204dc0a4301d"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch4.svg",
+    "sha256": "fc9d05347ba543787442bd1da80c7f71fd32b7c636a04f8161e61f5db3dddd01"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch5.svg",
+    "sha256": "55e69d729ad496beb2f5f8d0bd9b18e17e7616dbcf21593eb58811bcaf7e79f7"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch6.svg",
+    "sha256": "e70bc381846805224699dea7eac5fcbcb147016f1c978722bcf1583008b69541"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_ch7.svg",
+    "sha256": "77eacb232deae05bb17aa703cba30fdac3be6bfd9b1d7dc75a569ad55baedc5d"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/reorg_constraint_geometry.svg",
+    "sha256": "5fa39e1b6991a5a7bc9d09c03ba614817f910c927b9768f6cc001cc8f13e186b"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/rigid_velocity.svg",
+    "sha256": "aeffe231284b5d1da04d4e251d5b7a8d5b0cb0daeb3e929e3199671b018d9f96"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/se3_frames.svg",
+    "sha256": "a77585524ff18034b55027e9d2b97108558da99ee171051112efba732c51004c"
+  },
+  {
+    "path": "assets/figures/01_math_foundations/twist_wrench_duality.svg",
+    "sha256": "b8c2b742666e07fab74791219d815d704d3a69c424db3a80eaaff920fce269cd"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/02_tasks.svg",
+    "sha256": "cb9408973d46237dd8ca84449d20084a2f65a4fa6108e53e816d1f1aad8f68ef"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/03_chain.svg",
+    "sha256": "a8bc955294056a5149350b5f00b50338ce7f6f8cf2b5ed360d41cb6032e84a51"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/04_manifold.svg",
+    "sha256": "942f0d5ca5cd9f0ca6f21cda5cc5807da616e1543b30699f256941b863aa659b"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/05_projection.svg",
+    "sha256": "0dfc8d77909f325d6ad10c0bf2e9594ed54f2d485bd98ed20c5efc1a6e8abe20"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/06_routes.svg",
+    "sha256": "d53516eec188cfadc66ae29523493a94e0f5d89bedf36369f29fe8a4649dc920"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/07_contact.svg",
+    "sha256": "70e891af28e34d009b34003aa58091c2fe659c533c5c443dc446afc5b4da5683"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/08_rotation.svg",
+    "sha256": "dc5d5b917e6770285cec146393fb9da872e3bf9e76a30be1729796f9ed961118"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/09_relative.svg",
+    "sha256": "04964f7b12ef4c2ae7b39609723de1c337e3f487c6de19b7c906bb778e18bcc9"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/10_jacobians.svg",
+    "sha256": "aca549cf3961cf260ae5a7dab1b7e49ae2f67fe8865a88252049e2dc4544fc34"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/11_cts.svg",
+    "sha256": "524e53de6faf3aaf1a7050990878ef4d532a6ba918e1564152a9ab26cd565113"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/12_cts_matrix.svg",
+    "sha256": "4e52cc4a8f1846a4e0f96ecfdfc1cc4f63f21be6a6debfd5d91b1d739416f460"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/13_power.svg",
+    "sha256": "7d8416674e745c7da30f9fafc8173ddc33f7a9d84fb6c90fcdac8608109e7ff4"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/14_internal.svg",
+    "sha256": "d70a76d0ea88392afbfb1958230f94b564f69f5e4e5f40a0130fd01d24c68df5"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/15_support.svg",
+    "sha256": "fa47dc4046bb6adf2d670f2629a6b6186bee7dab4b9d01c146db3eeaab793ae1"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/16_control.svg",
+    "sha256": "4098da5159b9cd759e3e222f6146c4908180959dde968a1344dd4b19853cc237"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/17_ik.svg",
+    "sha256": "a522cab0e2375521661ad2f00ab8588b0bee1c0745107078244a0ef227f20dcf"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/18_feasible.svg",
+    "sha256": "a6b82ebcdc957499bc7e467a9527ba62ba56f9f386fa72a7be98db60965ba340"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/19_planar.svg",
+    "sha256": "633440f33c0bf378c18fdbfb89b0f0919ff491b7be0eb3594f908e3fe46d1498"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/20_solver.svg",
+    "sha256": "57594c8f3d01c36b7dcd94295aaf54296f06f184927a8ad5f3d9aa2ec6476638"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/21_planning.svg",
+    "sha256": "a84c1fe6dfa80aea2f8dfa001672f39493deb3f8332d5edd6d65c0b6258937ef"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/map_book.svg",
+    "sha256": "5748d3fdaf62cc09e0d070edf112839100c76d7e5921fdabc54d2e8269461fff"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/map_ch1.svg",
+    "sha256": "7e67c1f1eb05e0bd2f8246d9f2854417f0115fa86e7dafa0222d18446986eb3e"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/map_ch2.svg",
+    "sha256": "53aabd9aa83e05af74afc6c6930a6128b3f57d6d788739409631fadc5352c9d7"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/map_ch3.svg",
+    "sha256": "d689811d4fcdb5b318a8f912f47429e8d268074b60070c8aeb1f1014e6eb2b7c"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/map_ch4.svg",
+    "sha256": "386394f29c47348bfe6a25038b85a6a18171a95d3057207a13fdf5d35701fdd4"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/map_ch5.svg",
+    "sha256": "8953315cc198bfb51c1c11376ca49f4bae6190e95f437469c4ab14d4d39726be"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_book.svg",
+    "sha256": "07f134fec0f0d7c283e5fb910e772b7eaeee68b8fb24f4dacda85522146e3e5f"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch1.svg",
+    "sha256": "6090928dcddf0d133f0dc162ca0327ab7cb705c813603d8091c6de8acfb05b60"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch2.svg",
+    "sha256": "34c72956c80e60da4f28685b1fc3fbcfa80d6c58898ac87967a5fd5995fa8643"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch3.svg",
+    "sha256": "ec2ef09afdae3c5ffff9d94a9a351f14a74ed9e1e4b36f6e34878c12e949189f"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch4.svg",
+    "sha256": "54ad5ba00a799f56af76cb1f88d39fba2cbaec63a639cc954508a623abb5f101"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch5.svg",
+    "sha256": "b1818b7a2a1906580baf8c757a637d166246cee2f60e714e8ac2496e770a597f"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch6.svg",
+    "sha256": "5517418fc92403def19b5bf9308fcae38a845d59fd82d6ec45aca1a7318056f4"
+  },
+  {
+    "path": "assets/figures/02_cooperative_kinematics/reorg_ch7.svg",
+    "sha256": "eb8fa1b1225f0f6075a1ffe9d8dfded10defac569b6e036e30bcc1b339c75011"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/atlas_growth.svg",
+    "sha256": "2a7696eda6b9375a594bfaaeba8a065f1805b6bdc3beb5a76eb888b789c5e146"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/broad_narrow.svg",
+    "sha256": "72ae3d9026453eed0bb1a5f91d2b55b76d89c868a67283593a96df1dfd9e34a9"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/collision_pairs.svg",
+    "sha256": "71e20565c5eb4e47abaa9042ef967effe1adf1a0c093f08ae8f8f96d5be17e7a"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/goal_sampling.svg",
+    "sha256": "9000dad1b390a9f4ff540d3d477113446c9bd7b18077f3aa0158c5c773721fc3"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/lazy_traverse.svg",
+    "sha256": "afff6f7368818a08b6087d2ffd8fd3440438825a814b20369e66accb719341d2"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/local_connector.svg",
+    "sha256": "041b08d26c06e2a120f52cc80f56b84158c6c1b0ab8976deb070c5d6960228bb"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_book.svg",
+    "sha256": "fe8dd2958cf3e30f6d75b11f04c033f68692a554ddc9f3b4a6f98f2d26ad14b2"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch1.svg",
+    "sha256": "4465e9d7b36131bfdc4412a543bf27900fa74f862e24adb7c4b0ce05b77079ac"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch1_detail.svg",
+    "sha256": "f5718640db47aa4aaa071f9d0259ed12dd5dc8facdff7d8790e4dd3b3155ca57"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch2.svg",
+    "sha256": "29a215ca151df604ab509f94f6ac4888870c3e430c49d2dfcd09723ab581bef0"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch3.svg",
+    "sha256": "e5d8dfb1ebdf47c15ea3397de57b4260a76b0926c8e961c2a171e3c1ed45ee0e"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch4.svg",
+    "sha256": "251bcbb95126eb05936f7e3513f1807369f976b3ea49f6082e901fcec5b17055"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch5.svg",
+    "sha256": "017c39ee6b8b7aa07348df32f8b5050401bf92f536a4294a5ec6b970a169a1ec"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch6.svg",
+    "sha256": "02fa6f7ce145f063b7bb7b1453e7296a97f88e51f83b05de290f853113c0ceeb"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch7.svg",
+    "sha256": "6985d47947814d534c52084f2ad0540b21f9264c5c8c5197b761c1a40bbe9e99"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/map_ch8.svg",
+    "sha256": "742f1de7650f3397b509eb90fef7f5237564176f09d727e66ba07490d387b26e"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_01.svg",
+    "sha256": "a00812154dc4bf4998f625b45214c93a5d9031f37132f194cb2395018c42d5d0"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_02.svg",
+    "sha256": "ba43921990a2f281625beb06fd5dc7293c2b6ed0c8914519b5e03be60522492d"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_03.svg",
+    "sha256": "db3840ea381eb5f7ccca57e0583211b44e48ab1e97f60190accdb4931c264220"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_04.svg",
+    "sha256": "da8aea5fb66aaad898672f52de988fe8a01c22edf148efccf0c3309422276169"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_05.svg",
+    "sha256": "522cb9fe354e4a47f716c37573c8c4430ed1ac0cae5a47fafd21869efcb27d91"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_06.svg",
+    "sha256": "611d0d8ac56dfa48d3f637ac8bc25e2f0e4241db784d6bb4fdf5ae89006c0859"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_07.svg",
+    "sha256": "121455944e717b3252a6f3ebae3d00e46d56ad7f9f1309af3377a35b98fb76e7"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_08.svg",
+    "sha256": "5d12cb9499a71c335b3fe1031c9b9460d6d14c84a7bb5d0a339f7c4f1dd2c5fc"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_09.svg",
+    "sha256": "ffba0b3073c4de94109b1fe030f51d0f5be264ceec0b9cb030e36e5c5db699c0"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_10.svg",
+    "sha256": "f146ade8ede756ac677338ae6b26c5088503680ade960c1997c679116faa1b93"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_11.svg",
+    "sha256": "7284027ede1e80dd7a83e1e2cdacf87efea88dfe1277fd67b86ef50ad82df2eb"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_12.svg",
+    "sha256": "4b8a6c62c8c4f9bc473bd41bfe671ce6cee394a96f9516ffdde87c97225ddb6d"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_13.svg",
+    "sha256": "5f4b3b9d17df1dc1de936235ac860548fdd50f85fd831d1c7fc3095a2ab6ea51"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_14.svg",
+    "sha256": "130bce2943824da998a79f04a9c2ef386890ebadcf26ec38866499f8a186332c"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_15.svg",
+    "sha256": "c65f15dd9cab57007be6be745b63930063410256f17696c79d77c31d2eb2257a"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_16.svg",
+    "sha256": "bdc25be71437b9549c764e95e4e98d15871d6505ecf77cce33ca1c865ff616a4"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_17.svg",
+    "sha256": "78b1f14575bd6bcbc6adfad5146ce81130d5de6bee1e815b8226f7eef96556f0"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_18.svg",
+    "sha256": "281680415605e98d70954fbb402f04c996eea00e7bf650d18be965589352794f"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_19.svg",
+    "sha256": "6148b0666922f4b0a6288b5eaecf2252de41df8c68dcf1734ca4720bd2a130d8"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_20.svg",
+    "sha256": "7783357c50b83ec7b5f41dd484474aaf0ce3ddb407eb842f37492f1d31e228c7"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_21.svg",
+    "sha256": "35ffb85f737f532619baa3b7d68275be08b343e328d47e249caaa7fece1f0b06"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_22.svg",
+    "sha256": "12246066a7ab72c1667eb370a5492ab655846e80b1e01226ace586bf8e56153a"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_23.svg",
+    "sha256": "e3221d97c030157050567af8c40c3fc910723d117d4198779baba4cccdc3f541"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_24.svg",
+    "sha256": "402b7b938a561095ab9a8a1495929184cbb0965425e20f5951376942120f6458"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_25.svg",
+    "sha256": "19bc22b2840bad316f7a7f75724d435553dd00dcda0c3b9203500f89226b641b"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_26.svg",
+    "sha256": "4bdbffe8151496617ba4d69e56a05760c13c6caae258ff0b6bf016ce1a6a3d91"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_27.svg",
+    "sha256": "1bcb71dd9c3d895f86dd1fd2cda5b0e67841730fa0d32b532ba48b55e3c695a6"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_28.svg",
+    "sha256": "b6ae2cfeba51d7471f2e09b6e9643d47fb630a21f322fd3c0b94783876094621"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_29.svg",
+    "sha256": "fc4ec8181da5eaa8bb5a74a23acd075be80a4ccf288f86bbb9b142f2fd81b9af"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_30.svg",
+    "sha256": "e4a797404b4f9f21ba08db653c7e4a5e4adf94727762a7aa9ab4c45e84f22b21"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_31.svg",
+    "sha256": "4d268e69797d11fd89e54d3a87e055d4635df523695f81dca2036608e3411b48"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_32.svg",
+    "sha256": "d4592f42f616db497348ec1a8b1dcfa177e4368df51dd38fedb531096b4e391c"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_33.svg",
+    "sha256": "1f0ed12cc289e25a5114a77617c1cdf0dd18f100503111d2a4fb842e80b977c3"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_34.svg",
+    "sha256": "e34374344b3e05d110c9853678bfdae55b02a9bda9f1d69e30fec97711ac977b"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/original_35.svg",
+    "sha256": "5df003d78f627fa0a294ca9ec0d766d310ebf83fa3677579f445159ca5cfb1fc"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/pipeline_validation.svg",
+    "sha256": "a18d7d1d7d4c8a877ae30b28044e16d36fb12f7e66c044866bde871850574656"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/plan_example.svg",
+    "sha256": "4321ce011c3f7bc6a1b6ecaa8fa902a9629bab077a63bd35515284ea6911cdf5"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/projection_sampling.svg",
+    "sha256": "4d5b58b9a5084adf942310f83b43bdcf04ebd645c90350a7e73642e59f3e0739"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/rejection.svg",
+    "sha256": "a0b2eb1601f805f6d8e78b67dce0b516943aaf915b8d2b5ba38607833f58eb5d"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_book.svg",
+    "sha256": "94270dbd38da4a00555beb73e1ceb18202a4c383338e1e744aafd358912f1bb1"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch1.svg",
+    "sha256": "3f6f87d8c2cf3dc3a25b0f2c84c41a81324595b93ce911e3b0b3818f2a62ab2e"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch10.svg",
+    "sha256": "eb17f105cbe31daba4f0bf247127d415d4b00965dc6ea9ffa7eb1643f5ae9ed3"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch2.svg",
+    "sha256": "ed75ef1c62173fd3699717d1e35fac029df613d9e59c173d585f60c02d9f8e23"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch3.svg",
+    "sha256": "09cde02793a383af23f9f16c87462cc068d6d21e6e92769876a2013ff2ceb516"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch4.svg",
+    "sha256": "f11e55edec0942b749e855c28472b5339230d54d2b794f228339d397b4bd4bbe"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch5.svg",
+    "sha256": "88fb0857b4fac15bee25ad3a61c30600448461546bab0a7d9b4130ee1f11e993"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch6.svg",
+    "sha256": "2ef7a80b429dec934bd550541e34658b91c91a7ff55b038d2d14dc1bab5239f5"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch7.svg",
+    "sha256": "93edd9b696b77045e1b51b8b0f73fbe808bce9edce0a6fe395c8c850138e22d5"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch8.svg",
+    "sha256": "f5a73688f65daa2c5f69cf1db9acf418c66da1efe8eaea087c9828d90d402354"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/reorg_ch9.svg",
+    "sha256": "a1eadac56574e573345ecc7a93f1259d91563bfcaf892d8748e91c663a844fce"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/rrt_tree.svg",
+    "sha256": "21dc72481b7231057a620e149761443d48135a996adda1c0b25ae378a6ccdb69"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/sparse_hessian.svg",
+    "sha256": "782efd775f567b14f47e842a70186dac26a83ceb1f8dded02e0e24c4da7d1091"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/sync.svg",
+    "sha256": "8fb0ae0855960ec380e48b3ba09cb044aa36028430df382b70e6ea33fe44aa49"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/tangent_two_methods.svg",
+    "sha256": "fc0051659b57a99151686e0048520f81a3aa3fb13ca8c8f0b4054adba5a4b770"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/time_profiles.svg",
+    "sha256": "e4ebe1fb2fb1d984aff7daef351f713786a06632ee52c342fad77cf0fedd3cfb"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/topp_ra.svg",
+    "sha256": "b28f586ccba8ab8cb6d384c0c0ae0f92331b87e61ed79099e4b8df974a32f293"
+  },
+  {
+    "path": "assets/figures/03_closed_chain_planning/tsr_geometry.svg",
+    "sha256": "bb0597f49605a739b159b1e29d0cb8e5472c4daedb13c8e50f227830791d5fda"
+  },
+  {
+    "path": "assets/sources/03_closed_chain_planning/extracted_text.txt",
+    "sha256": "b5a6f22f60711e1421b130b6e7bf419c5694a7a1221616c963ae6ca23d375b14"
+  },
+  {
+    "path": "assets/sources/03_closed_chain_planning/figure_index.json",
+    "sha256": "7de74b839faf8bf602270db6ccd58f0996f920b5a3009ca0bfcddcf5042c9163"
+  },
+  {
+    "path": "assets/sources/03_closed_chain_planning/heading_index.json",
+    "sha256": "5927091bb6f12992680f7699ab360c71fedef7ddb3f7005c6b4bf02edbe58780"
+  },
+  {
+    "path": "assets/sources/03_closed_chain_planning/original_pages_313-516.pdf",
+    "sha256": "3026805da0f6b3a567d4f1f26367387fe92879586cf697441e27ca0490607993"
+  },
+  {
+    "path": "assets/学习双臂规划力控_GPTd对话历史.pdf",
+    "sha256": "3893854a41cab5b86929bb46f4dab5aa67332abe1c19a8793e279bc651528612"
+  },
+  {
+    "path": "practice/README.md",
+    "sha256": "7e4f726b5bd990d41e98f48a89ca19eec5b35c873313c6901b8c08a34fb5e74f"
+  },
+  {
+    "path": "practice/closed_chain_benchmark.py",
+    "sha256": "1d185e72ca4c34a5156b8853f69ed736537af622b7c175e70ef0921df8178422"
+  },
+  {
+    "path": "practice/closed_chain_chart_edges.py",
+    "sha256": "e0edbd244ed1280e3062d57c7de51eae56e67e398984263fad9527f0ef7112c8"
+  },
+  {
+    "path": "practice/closed_chain_checks.py",
+    "sha256": "5f7b9d7618a5f11bc50c0e75282b1c35dbe4e3a19c27f58f025b3bf1c1b336cb"
+  },
+  {
+    "path": "practice/closed_chain_manifold.py",
+    "sha256": "bfc4096af5d5f71fd6189a61a12d8a7446f0197d694fa1d1ab870810da326d34"
+  },
+  {
+    "path": "practice/closed_chain_object_centric.py",
+    "sha256": "f2999b127861deb7b01b15f2ba9e549622957a46d254735fc8b011d130166c55"
+  },
+  {
+    "path": "practice/closed_chain_optimization.py",
+    "sha256": "4f97172ccc8c206b100906989f2d77dcbe2194d4c50772a4696b54bf918840d7"
+  },
+  {
+    "path": "practice/closed_chain_pipeline.py",
+    "sha256": "3a916b1e39e4043f4b03c0c710dcfd8bc2cae8b5d62c9e14c2952748000fd345"
+  },
+  {
+    "path": "practice/closed_chain_planning.py",
+    "sha256": "09016cb3207d8a24f1b481e7eec111924435eedf12c51645a67c8ed4a6ba3985"
+  },
+  {
+    "path": "practice/closed_chain_singularity.py",
+    "sha256": "28a58fb082e8b81d9db875134952d992eb1ab7cded324c34351005a82b53c057"
+  },
+  {
+    "path": "practice/closed_chain_spatial_advanced.py",
+    "sha256": "2ec31621860c9cbe8608e6920fff7f4374c87cc635d0bac90d36b3517ce8c24c"
+  },
+  {
+    "path": "practice/closed_chain_spatial_core.py",
+    "sha256": "60aa1791544a83f670bd5840a39d63a4c7d69a79a88af279c5845e77e4bba444"
+  },
+  {
+    "path": "practice/closed_chain_spatial_model.py",
+    "sha256": "d82747aebc486d842666e2199bc67a4339e9432444afb7f517e3799214516ca1"
+  },
+  {
+    "path": "practice/closed_chain_spatial_path.py",
+    "sha256": "45acc5420da4123f8b7de2a0be175def64c53b5cf7791b138a278cceec640d72"
+  },
+  {
+    "path": "practice/closed_chain_spatial_pinocchio.py",
+    "sha256": "9bebc6771b3cbfb7b0d87254130ede91d50ea94cd2cc3db5081d63632218cdb0"
+  },
+  {
+    "path": "practice/closed_chain_spatial_pipeline.py",
+    "sha256": "a96fdec1f129c9f45e171014de53e26d1e4ca142ee8db30df54055dd44a48c20"
+  },
+  {
+    "path": "practice/closed_chain_timing.py",
+    "sha256": "ac011e075adcc16b90edbed29f3a223b3790a799754b73e2d38e926bfad76257"
+  },
+  {
+    "path": "practice/cooperative_kinematics.py",
+    "sha256": "f0d3e14b7ff79edd949111b3eaeb5df736e8ea29bae5196da5c226a06372ec8b"
+  },
+  {
+    "path": "practice/cooperative_kinematics_advanced.py",
+    "sha256": "25cb5dce72c36054773c8fd39ab2096ab44eb9f91b43b73295e9af2f01589b40"
+  },
+  {
+    "path": "practice/cooperative_kinematics_pinocchio.py",
+    "sha256": "62e4eded22409ff2072ae0a65bf224a9fece1ed6d3872c8ba5d4b356e5062fb6"
+  },
+  {
+    "path": "practice/cooperative_kinematics_spatial.py",
+    "sha256": "4b35349aadea11e4be58df5af420a906c7767e4050cc3e4cfb2db740153459d4"
+  },
+  {
+    "path": "practice/cooperative_velocity_qp.py",
+    "sha256": "69bd6d2ec13086dac6607e80610cce589edffc35fe760b3cc99e9f060791846d"
+  },
+  {
+    "path": "practice/course_nonlinear_solvers.py",
+    "sha256": "e195386f2e16ab1673716efb6ab152223c4548c91f8623d90471d118dae9efcf"
+  },
+  {
+    "path": "practice/course_progression_checks.py",
+    "sha256": "960c3ada191efc8df0b456dd30ae1471042a3980ce71335e2147c5c575102af3"
+  },
+  {
+    "path": "practice/coursework_reference.py",
+    "sha256": "d8e1e02ec8b00c657597db5809f4b1b15a0421e7a420c4b43322151e1a50f723"
+  },
+  {
+    "path": "practice/coursework_reorganization_template.py",
+    "sha256": "41cee0d8805fba397b4952647ec5476dd82b6b4f6afe5ab1a69a95759f2a3179"
+  },
+  {
+    "path": "practice/coursework_template.py",
+    "sha256": "695ac4be1172252271bb1540710b4ebe5ae2e79322008719c93474e06dbfec44"
+  },
+  {
+    "path": "practice/demos/02_cooperative_kinematics.html",
+    "sha256": "108f4308bc9501657a29d37b64c3f1f0b102f17517e54889983a7d7019ec14a0"
+  },
+  {
+    "path": "practice/demos/03_closed_chain_planning.html",
+    "sha256": "3a5ceaaf6bbe9b00aa63b3b23e88e2a824e3d73ce4afebfcf873ff02b2db4afa"
+  },
+  {
+    "path": "practice/math_foundations_models.py",
+    "sha256": "c5bd45543fb09c709ba10c7da35b6cc8906809dea358b4a88ef90b476b9d9172"
+  },
+  {
+    "path": "practice/requirements.txt",
+    "sha256": "1978c5330a34a48fac00c1107de3949b8c8da3bd11517f59ca9b4510363c6c8a"
+  },
+  {
+    "path": "practice/results/02_cooperative_kinematics.txt",
+    "sha256": "a4194b642ca08def8e60974f265e15aa1ccdd02d0abf2bf2e9e20d6d6f7fccec"
+  },
+  {
+    "path": "practice/results/02_cooperative_kinematics_source.txt",
+    "sha256": "f57bcfcb5c74218e7fa4b696aadf9397670f708ad3d4ffb819ab153376f439b5"
+  },
+  {
+    "path": "practice/results/03_browser_source.txt",
+    "sha256": "9d0d1417f725da019d4cb4229d43ab53c95789f302d743f5f6524776d1b908d9"
+  },
+  {
+    "path": "practice/results/03_closed_chain_benchmark.json",
+    "sha256": "b78a7dcb0b4a73edaa3be2b456f47be06526f1963086f0d21946374c01554628"
+  },
+  {
+    "path": "practice/results/03_closed_chain_benchmark_paths.npz",
+    "sha256": "374e733c22ff18b3c188666c4ce659f0253a0af54c60ec953aa631039bd3d1e9"
+  },
+  {
+    "path": "practice/results/03_closed_chain_checks.json",
+    "sha256": "acb28c089cef2f364bc94f45e11fed5992e5eff383949dbc2fa59c468c3bb893"
+  },
+  {
+    "path": "practice/results/03_closed_chain_pipeline.json",
+    "sha256": "2249708310f6178623a3f6ffad16036d278ae5aea73161eddccc792ba154813f"
+  },
+  {
+    "path": "practice/results/03_closed_chain_pipeline.npz",
+    "sha256": "21b2060bf2419182fcda980bedb49dca9205862fa6d81206c03c1b99d3be71e0"
+  },
+  {
+    "path": "practice/results/03_closed_chain_planning.npz",
+    "sha256": "457be8d3ebef27aa878e16e4c520b70c4734ca8c2cc6c528ccc8429b058386ae"
+  },
+  {
+    "path": "practice/results/03_closed_chain_planning.txt",
+    "sha256": "5d7a270855b1e36c05b29fdc011f98d3ef2371f0e05c71d8d7801865ad5955e4"
+  },
+  {
+    "path": "practice/results/03_closed_chain_planning_source.txt",
+    "sha256": "2860736e19b0595fe259409a8d14db0f45ffeb92bee2b46b8320b6363526eb0e"
+  },
+  {
+    "path": "practice/results/03_closed_chain_singularity.json",
+    "sha256": "15dcb1235d2b3676cdc1fe93b05523e0440f4f6f3d3219223062e8beaa5478a4"
+  },
+  {
+    "path": "practice/results/03_spatial_pipeline.json",
+    "sha256": "71078268f8f296d9f2e2d159f45d3a96dafdbb1ff4290983ff16e422b99b9bf3"
+  },
+  {
+    "path": "practice/results/03_spatial_pipeline.npz",
+    "sha256": "a0a8875f8a4306e8b2181f0fd21ea2ec043e5170dbe9eae5a81c506f3575742a"
+  },
+  {
+    "path": "practice/results/course_progression_checks.json",
+    "sha256": "0a04e79383b38c2df7cf07574393c08fddd6541ae05e63777c4386650faa222f"
+  },
+  {
+    "path": "practice/results/coursework_reference_grade.json",
+    "sha256": "0590f3ed33de056a72e15f7be9416f06c09f50ef08afec3b8f6f7e1508f76cd2"
+  },
+  {
+    "path": "practice/tools/build_planning_maps.py",
+    "sha256": "a657350082dc95a909cf1baa7e0202024f36dc39f8f9dd3352c9cc137281a742"
+  },
+  {
+    "path": "practice/tools/build_reorganized_maps.py",
+    "sha256": "9fefa835fe443891fd78bdde8cf71b6696805ccd6f6f806c68a3a2c0e40a25db"
+  },
+  {
+    "path": "practice/tools/build_review_figures.py",
+    "sha256": "c6e7922bafffe5f8e69709cf694971774a70a444c24a074c20bf34b71ba12668"
+  },
+  {
+    "path": "practice/tools/build_velocity_qp_map.py",
+    "sha256": "7405ca249d6e7090e52486bb7205623c9e0c342e4a6f9449f12aedd167fc9d0b"
+  },
+  {
+    "path": "practice/tools/plot_pipeline.py",
+    "sha256": "ae33137965434f8800dbdf821af00e38a1e7b05365d7a62a9d9268790f493195"
+  },
+  {
+    "path": "practice/分册学习任务与参考解答.md",
+    "sha256": "be2c39152c56f85753730abc5221558f9fab4191ed31b83610c5888ac6e2a960"
+  },
+  {
+    "path": "practice/试学_I4_1至4_3/README.md",
+    "sha256": "207acf3b3ee961c6ae41dbc1620ed3b1b80587c7b52a63ec9e3190a47416fccb"
+  },
+  {
+    "path": "practice/试学_I4_1至4_3/任务单.md",
+    "sha256": "39024a1e877ae2bd13e0c771708d1d5c712eb8b0c89f5993efbe7b48edc64649"
+  },
+  {
+    "path": "practice/试学_I4_1至4_3/参考判据.md",
+    "sha256": "0f299357d0149986157de602a32a3926802d6cf04cd1e227313e64528b044919"
+  },
+  {
+    "path": "practice/试学_I4_1至4_3/待试学版本.json",
+    "sha256": "f2c128909c3935e8ea4e1f1f4eb77930fec731f96fbc68a4f0cc0a2612649c50"
+  },
+  {
+    "path": "practice/试学_I4_1至4_3/记录模板.md",
+    "sha256": "41b8edc3ba99acb33471936e6c5aa7101c0af03eca4908f3a8f06374c3652ee6"
+  },
+  {
+    "path": "审阅记录/12.30版审阅/2026-12-01_前三册当前教程质量分析.md",
+    "sha256": "394654a466ebae57c8901e7b65fc93bec8a4b41f105fddb9b7af7b9452697490"
+  },
+  {
+    "path": "审阅记录/12.30版审阅/2026-12-01_第三册第3章专项审阅.md",
+    "sha256": "f694935f8506758172be5b23f54b8df589b88d5c4e46cddcc5cb06055d518bab"
+  },
+  {
+    "path": "审阅记录/12.30版审阅/2026-12-01_第二册2.1与第三册3.5教学引入与概念建构复审.md",
+    "sha256": "9386f407ece565ad19199e1d2253322e85d05524cb6227214dd7cb791dcb0134"
+  },
+  {
+    "path": "审阅记录/12.30版审阅/2026-12-01_第二册第2章专项审阅.md",
+    "sha256": "1965e3c550f61e0b68da4c0ad72d090fa9e4b8c1ff3b84f09829fb7cc7b53119"
+  },
+  {
+    "path": "审阅记录/12.30版审阅/2026-12-02_代表小节教学问题与规范遵循根因及改进建议.md",
+    "sha256": "e644458685383aee1d2ae0e41df555a35675f9752a960c94cb0975985a0c9d89"
+  },
+  {
+    "path": "审阅记录/2026-11-26_第一至三册教学质量审阅.md",
+    "sha256": "9f6cc743bea89166bca661a90df55b78fd11b4b17c7e508e90d79cb8cbedfee0"
+  },
+  {
+    "path": "审阅记录/2026-11-26_第三册按新规范重新审阅.md",
+    "sha256": "442cb0af90e271a4c1dab5e405eb768c9a8e0e9383d81c46db5fb79cbbd37da4"
+  },
+  {
+    "path": "审阅记录/2026-11-26_第三册章节逻辑与地图语义复审.md",
+    "sha256": "4454d34f8d51106b5a74fe8c6ee52d448beab4fcce98ad4c8cd2557ec6531b07"
+  },
+  {
+    "path": "审阅记录/2026-11-26_第三册第一章补充审阅与跨窗口结论对照.md",
+    "sha256": "5f60cd74e3eff7f8bd0d7f413b90d49a82386b6dc9493a9919e6d346dbd769a3"
+  },
+  {
+    "path": "审阅记录/2026-11-27_第一章中文表达与教学主线修订.md",
+    "sha256": "64723d31c507b1e132eb0aa9986b67949029a148fd18cd477cebd47f85ee3c03"
+  },
+  {
+    "path": "审阅记录/2026-11-27_第三册前三章冻结审阅.md",
+    "sha256": "493e2eea87f5ee3f69ea1923cdfc2b47fdbaa73567342b496bff456a0ca441f6"
+  },
+  {
+    "path": "审阅记录/2026-11-27_第三册教学修订与复验.md",
+    "sha256": "4e7139a1c3b834c249d3bbada53ba9785c6112442132b4406da3adcc7e43f176"
+  },
+  {
+    "path": "审阅记录/2026-11-29_00册方法补充与前三册内容组织复核.md",
+    "sha256": "ff2c3a63d4cf165b2b7f905e76bdf885b04332939c2a879c97d1cb5b28e15b9a"
+  },
+  {
+    "path": "审阅记录/2026-11-29_00至03审阅问题修订与复验.md",
+    "sha256": "e67b8866b05431eaf4c913fbbeecd6ed39d5cb5930744f77ec2c2768700a394e"
+  },
+  {
+    "path": "审阅记录/2026-11-29_00至03文档审阅_跳过算例与代码.md",
+    "sha256": "7bbce84051729a9163efc40c8e70f2859b24c92baf60cd756f24e2b414ea9bf0"
+  },
+  {
+    "path": "审阅记录/2026-11-29_01至03教程整体教学设计审阅.md",
+    "sha256": "25a27343dd72d024199c2f1c6d3a29eb2240236e516ea84a9daa891321dadb08"
+  },
+  {
+    "path": "审阅记录/2026-11-29_01至03跨册内容分工与教学递进专项审阅.md",
+    "sha256": "0e327e14101ab7984113142bc49a8e65ad8b3d7de6b4b7157a146c58ea5ce2f7"
+  },
+  {
+    "path": "审阅记录/2026-11-29_两轮审阅问题分批修订与复验.md",
+    "sha256": "855d871cdaea194445b243521008e81a00ea31ede20918252d5d6a9c392d1a76"
+  },
+  {
+    "path": "审阅记录/2026-11-29_写作与审阅规范补充.md",
+    "sha256": "1ad3ac522003b569c898404f4e5265ab60b79e4e3d25f051ae285f9b8daf3218"
+  },
+  {
+    "path": "审阅记录/2026-11-29_前三册内容组织重新审阅.md",
+    "sha256": "58807bbd2f8fc11f24a23a22c397a7cab1feb33e4d2374daffafe6586204c7f2"
+  },
+  {
+    "path": "审阅记录/2026-11-29_第二册总览知识说明更新.md",
+    "sha256": "824f735b25839d4a7dbe326d6d0bb96094545f23726177f230a54603e8d8eb7d"
+  },
+  {
+    "path": "审阅记录/2026-11-29_第二册总览第1至2章重新审阅与修订.md",
+    "sha256": "3f55aceecbc354a5009c115cacf1f6ef9e84dab32591ebf23c0378ae58ba0c0b"
+  },
+  {
+    "path": "审阅记录/2026-11-30_三册重组实施记录.md",
+    "sha256": "153ca67c147e9d3177bd5b64549f20eb882b096586a8f94a593f8e43157777ac"
+  },
+  {
+    "path": "审阅记录/2026-11-30_全教程修订_交付版本.json",
+    "sha256": "666420851a075cc526b3429c4e953550e9c938d669776bffe06259119836be1b"
+  },
+  {
+    "path": "审阅记录/2026-11-30_全教程修订_独立数学核算.json",
+    "sha256": "8cdf988b9146a06a914a56d10ae218177f7950e118bf502a677327b93dc52b3f"
+  },
+  {
+    "path": "审阅记录/2026-11-30_全教程修订_静态检查.json",
+    "sha256": "489fe174146fa7a4ed7f6947f034f77353308d8ca6bdfa07fac523d7889181e7"
+  },
+  {
+    "path": "审阅记录/2026-11-30_全教程修订与有限单元试验_交付记录.md",
+    "sha256": "7a66ddb03f991da5e1a70680337b77e16d92d2846f6ca548581b3d86278377b3"
+  },
+  {
+    "path": "审阅记录/2026-11-30_全教程再审_修订前结论.md",
+    "sha256": "d0e345e88739441b10e09d697d8cd23a13c2cc0231b35c49cd6264e11247eae5"
+  },
+  {
+    "path": "审阅记录/2026-11-30_全教程再审_修订前结论_冻结.json",
+    "sha256": "59bb69e47e16462293df86ca2e24b8c5c859fc906d87bf0713f1e4ca930a42ee"
+  },
+  {
+    "path": "审阅记录/2026-11-30_写作规范分类重编与条款映射.md",
+    "sha256": "2a5eb9e5b4f95b84f8edabeefd5be88fc3e08e9d171c24338a2ccc13beac0e28"
+  },
+  {
+    "path": "审阅记录/2026-11-30_前三册章节重组方案.md",
+    "sha256": "287c1f6f66b566ab7ac5c27e215e93100b288b13cc30a09d3f749a3b163b329b"
+  },
+  {
+    "path": "审阅记录/2026-11-30_小节审阅执行方法与独立首审顺序补充.md",
+    "sha256": "1f903c64c3ab69a93cb0881ed60d5b315e798510f303e7e174fa901417d945d3"
+  },
+  {
+    "path": "审阅记录/2026-11-30_小节教学组织规范补充.md",
+    "sha256": "f2fdc5af3de59bf246e92f05510018a73e87d6905a774f2afd14fc19105de74f"
+  },
+  {
+    "path": "审阅记录/2026-11-30_小节讲解逐节补审.md",
+    "sha256": "17433012128956ce109615c2d9ec7bc27eb1665f5d9762cf0c991883ae2b3e61"
+  },
+  {
+    "path": "审阅记录/2026-11-30_小节讲解逐节补审_版本范围.json",
+    "sha256": "f2fc24a7a7f992404328e5a3ca5bacf3838ca42fbd40f292a85bc2217cf9b109"
+  },
+  {
+    "path": "审阅记录/2026-11-30_小节重新审阅_解释链证据与反查.md",
+    "sha256": "3a843bb68911f5558b9647a9e40847438ac153b02fc4bf75d7bf1620d8060cd2"
+  },
+  {
+    "path": "审阅记录/2026-11-30_小节重新审阅_解释链证据与反查_版本范围.json",
+    "sha256": "6b717609509d2311e799b4ff53bece5269897c2196aa19704cbe1a8df34f40b2"
+  },
+  {
+    "path": "审阅记录/2026-11-30_教程写作与审阅多轮迭代问题汇总与经验.md",
+    "sha256": "ae34077c3e23df86d5cdc28c277ec80f9f00c1d01dd83c6c806c42e7a9ce67da"
+  },
+  {
+    "path": "审阅记录/2026-11-30_独立审阅_历史对照与合并结论.md",
+    "sha256": "f1d2053555230a0a12795d5f78cb2bad20f46c2d160d1ea2e67f24355826bb10"
+  },
+  {
+    "path": "审阅记录/2026-11-30_独立首审_三册教学组织与地图.md",
+    "sha256": "4986f920d414b27731aade29ad1b99304644d6d23f253ae9fc89017f2597f7d4"
+  },
+  {
+    "path": "审阅记录/2026-11-30_独立首审_三册教学组织与地图_版本范围.json",
+    "sha256": "0355d6eb02b9a6ec3f1a9c8375795265dd8932cf8888a76e15af1d7996d976d9"
+  },
+  {
+    "path": "审阅记录/2026-11-30_第三册前三章修订记录与最终通读.md",
+    "sha256": "9aab9668fec6cba3b04fa2a3d8803f273dcbc2c1d0af311d97bc015d002443c8"
+  },
+  {
+    "path": "审阅记录/2026-11-30_重组方案结构复审.md",
+    "sha256": "7afccc54edc5688c1db0556c1ef28f1221f17154e6993c20635fbe0469191eb4"
+  },
+  {
+    "path": "审阅记录/2026-12-01_收尾静态检查.json",
+    "sha256": "75db756f92ccaad8951ac59255243b710f8fccf508c1bd52a706d3478ae87769"
+  },
+  {
+    "path": "审阅记录/2026-12-01_核心单元交付版本.json",
+    "sha256": "7fc19bfee8740fe958054ab4d8c540fd2b52b3103ca7ea9bb2a8533f9966575b"
+  },
+  {
+    "path": "审阅记录/2026-12-01_核心单元核查与收尾_交付记录.md",
+    "sha256": "399ae7d7bfca839eb3522a67f7cb2d33c9fc719c99a9c2a300821c88eed6d136"
+  },
+  {
+    "path": "审阅记录/2026-12-01_独立分析_多轮迭代根因与收敛判据_DeepSeek.md",
+    "sha256": "e101b4d04a9e3150344732401bf6ef9171963a47fe2b7039ca931aa61c6011cf"
+  },
+  {
+    "path": "审阅记录/2026-12-01_第二册第3章与收尾事项_修订前核查.md",
+    "sha256": "7bc6382703ce52f35063d60904208363fdd2d6a19d0efd7ddb94f884088230ee"
+  },
+  {
+    "path": "审阅记录/2026-12-01_第二册第3章与收尾事项_修订前核查.冻结.json",
+    "sha256": "5c5cb19da835b515c4462d29c58b3de269ec4a587bc2af1a9c65bee1d18126c1"
+  },
+  {
+    "path": "审阅记录/2026-12-01_速度单元独立核算.json",
+    "sha256": "68546a32204c05e225c7410c5aeb6c523b542fdfb52ab8bcc0ca489715893076"
+  },
+  {
+    "path": "审阅记录/README.md",
+    "sha256": "06f30f5149b2b46fad7bfc37d3f6f692c5efed5f1a9814b3cc0c0b80c409b1e0"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/00_se3_frames.png",
+    "sha256": "a9d6510ad1cb2b2306a0e1b2459457cffe1ead30deb67359a1e98a5acec59cde"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/01_ik_branches.png",
+    "sha256": "71be7af9d4f140565dffc86225fa542056a81c88d2cdb2ad983b71478a2d10ef"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/02_impedance_admittance.png",
+    "sha256": "c6f0408b0200694c7d14d3e33a7b63fbf9ebc6a25e8771b0ab7f00c50a5f3811"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/03_mass_spring_damper.png",
+    "sha256": "e6418c11ad60a992068a754d9c7315ea7ebd8feb9c4fa4dd1c6b7d9a8ded3667"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/04_object_centric.png",
+    "sha256": "126d4cefdd3bf74a7e69c71c81e0b33ac04f5a73bbec1d1ee2bd7008a7784ce1"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/05_02_tasks.png",
+    "sha256": "6f8300e657b50a05cc736fede45931668d0161b7cb606eab33fb598cf72b676e"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/06_reorg_ch4.png",
+    "sha256": "99f9e33a7ce1a09b30b89d525eef78e787747f9becccf36338ed43f13a72da17"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/07_19_planar.png",
+    "sha256": "eceed1f134409cda4a54cf215ea6a95ad5754d01642114867e7a7117ee96a2bf"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/08_map_ch1_detail.png",
+    "sha256": "9e4c012c6c63fe4826587039c6a71b7735da29e155db6ad5a46afba0a858234b"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/09_task.png",
+    "sha256": "94670312dcd7a60421f734add77541f834f1e4a246d28a7225f5ebbfc330917d"
+  },
+  {
+    "path": "审阅记录/附件/2026-11-30_受影响图形核对/渲染清单.json",
+    "sha256": "f5e9d34899e141d806d9932cf21fb05ba4cb02b2a07df4a909c0fab34499cabf"
+  },
+  {
+    "path": "审阅记录/附件/2026-12-01_速度单元地图/reorg_ch3.png",
+    "sha256": "4069a489a826ca87554bf22b4aa954fd76adf85524652f51a4f50eef073a7dd5"
+  },
+  {
+    "path": "审阅记录/附件/2026-12-01_速度单元地图/地图显示.html",
+    "sha256": "c042eda0ccc4c7a8d998aa72f127b50470de8c7d3def8c4236640b425b244eb0"
+  },
+  {
+    "path": "审阅记录/附件/2026-12-01_速度单元地图/渲染记录.json",
+    "sha256": "5b14a2143e0bb0e349d1afb50ce315e64b27cb79fada6d3501a38f4e05273602"
+  },
+  {
+    "path": "审阅记录/验证工具/2026-11-30_文档静态核对.py",
+    "sha256": "99e546edf20a108d9759f4a0dcda0171f7da72551e957a9d88f851e900223ed2"
+  },
+  {
+    "path": "审阅记录/验证工具/2026-11-30_新增数学关系核算.py",
+    "sha256": "c5f781f9cf20e7735a9bb1f6fa8addae88c77f558fc3fb0f89700cf837fc2f53"
+  },
+  {
+    "path": "审阅记录/验证工具/2026-12-01_收尾静态核对.py",
+    "sha256": "e8ebc5448e0e9789342815c11ff909bba655640c7cbe42922568d9eae8e28e25"
+  },
+  {
+    "path": "审阅记录/验证工具/2026-12-01_速度单元独立核算.py",
+    "sha256": "b6c61d75936d43a23ed5c6dd498e11ac2a223d0f52a6dd44d351323222021622"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/README.md",
+    "sha256": "96bb8f5247f02cd4fac9d36d44fb92fa31e1908b5540fd95c9fb42c1ce7c586c"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/交互脚本复核.json",
+    "sha256": "7278eb94fb3c2848fdea3341decece5ba657b303f7231d014e337ee48c13068c"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/交互脚本复核.mjs",
+    "sha256": "0653b53f6f2b908b433c8ff337d74dec070fc6e1f2c2f8335d2d61a50ba8844f"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/原文覆盖抽查.md",
+    "sha256": "28707ba4f0ea75865e56f47f7f25dcdfe6bd2b33ce598700922f4fb9f87c503d"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/基础示例运行.txt",
+    "sha256": "ac794164fb567b92d3f4e6faeaba1dbe637727d5279a03d739e2b40e38403f00"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/复核结果.json",
+    "sha256": "fec6995f98d97e6e364e2a71b05fc253f2496a7b33f86ed2118fb086ea8a2ee7"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册/复核脚本.py",
+    "sha256": "a3c927616335eac708ac652b551df88f2d4113029a92f3f0ac37e3b704fe6fb0"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册第一章补充/README.md",
+    "sha256": "f277002fc79f7f001d9c3444fe8727f64906bf88b287fedd611eec60969f74ee"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册第一章补充/audit.py",
+    "sha256": "b33f1517b7dd176fc1f17cbd66f389da8ba7cca6e86bf94971d695a0c4022730"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册第一章补充/manifest.json",
+    "sha256": "6b0e9baa2b52f1837567dd8ba9cbb599f75a9920a5b2eec07bc60685abf5c82d"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册第一章补充/results.txt",
+    "sha256": "4a5ebd609cc40edfe80569862d729d5887f8a0a7cfe958ae6c68d7c5478ae3f6"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册逻辑复审/README.md",
+    "sha256": "9feb51e7567e4611dfba55bd4695bfc4a07982dcee326f0a8246b836c7c84f36"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册逻辑复审/八章地图渲染核对.png",
+    "sha256": "e1fd70309e7858a8aae3fbdd51bd12da0df8040a62c512a0878d6938588832f4"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册逻辑复审/结构复核.py",
+    "sha256": "1e62c5f46d98abfeea1bdfbb21148feb5adcdb8407a2cc8c42f9a56f76b5c85c"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-26_第三册逻辑复审/结构复核结果.json",
+    "sha256": "6fbc378d1882871f040ec473641aba7f830f6d3a1d5db735f40791305a09609e"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/冻结快照.json",
+    "sha256": "ac0795361da495276ab239a1747a94aac2301a4f08a16f4aecd85e8a40db686d"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/图示拼图1.png",
+    "sha256": "bf4d3caddb7eaa87ae7e580949af2a910c13763c065a9fd1892f57fae1fa960a"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/图示拼图2.png",
+    "sha256": "b721db823b7e6bbd93cb11dab4206c66589eaec3a98de1e7660cd6cd2de872ae"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/图示拼图3.png",
+    "sha256": "967a8ecb2a91f9691cff11b52b8a78a407f8359f93911b179265993005b2d3dc"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/图示拼图4.png",
+    "sha256": "d1a76b796de633ad8c2cafb2425007553d5c224f420ba812e7cae0ddcbab3963"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/针对性复核.py",
+    "sha256": "8875e284999fc7886732a3fcf0a0115dc7e3fa910e46f65411f0ea21260d4ae1"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_前三章冻结审阅/针对性复核结果.json",
+    "sha256": "84ebe74dbc5793c897b1a79dcc63f66c38806f01b49dcdd2544fe5fdac9e4eb6"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第一章表达修订/资源检查.py",
+    "sha256": "7cc23eccb1f600c1816c117bb70efebb1f87baeb2ecff4dc39a3f96c695b4d95"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第一章表达修订/资源检查结果.json",
+    "sha256": "e838baca15a4b282838fa75f46797d273c0b2358d38462c23fc5a132068de4d1"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/README.md",
+    "sha256": "7a6b1a7dd7aacfeef088cf516433b0f34f7e8be26940c47941d762f870d40363"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/九张地图.png",
+    "sha256": "2a748e3aadbd317be0c49025feb9b1d1b5d8370d9e32aed0ea410c4f259ecf7c"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/交互复验.json",
+    "sha256": "b42df5c0ea107d76752c3a0d758378e595d594ba903888a043d06c3621a9f0ca"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/交互复验.mjs",
+    "sha256": "a2a74da05d070a3df8aed86c5117ed19851710ae83b34b90bd1b8236fc73408c"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/复验.py",
+    "sha256": "354f44b65773939e9d86a2ed0747cf50e25eece1191e56c1e5f1933773f70838"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/复验结果.json",
+    "sha256": "0374316551effa79662ce03e1e1efeba4d7e14705167ddbee13c5a74846a8fe9"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-27_第三册修订/运行日志.txt",
+    "sha256": "102bdf409b49638baaa7674bd3e0afab42e22ed56298503c4300ab2baa78f3e0"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_00至03文档审阅_版本与资源检查.json",
+    "sha256": "fe0bd4c469cdf1c9d60125af414c27a45e2cf9f086997b0b1f5ef8ad63837458"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_check_book2_overview.py",
+    "sha256": "f4426eaffc342114b6468ef171496dc289abd806db7ad1ba4a889b20d16e0ae0"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_check_book2_overview_ch12.py",
+    "sha256": "4f7b80235ee77b77298aaaccceeb28b19b830e8fcaaeed65159310173bcffc65"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_check_course_delivery.py",
+    "sha256": "e37694440f88a7ebb363d794c7d732b9ce0960e69def8658a408b9a7688a681a"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_check_course_organization_review.py",
+    "sha256": "6d7945d756ef86af9733c3cfd574fd62259b827e639267b001e06b6437c24c86"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_course_progression_baseline.json",
+    "sha256": "f34823ecf322e8d2ffeb57abaf39aa8fd9fa026888aaf66b0953ec8efcdf1237"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_overview_math_check.py",
+    "sha256": "298451b08e18d74a97cc8d5a531cbe0f8f884fd25c8cf3eeebf85e67edf798d2"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_reorganize_progression.py",
+    "sha256": "31168b1e151d4db088c1f862c4b0f48fd523507cdb97aecfcfc8472464b11288"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_repair_maps.py",
+    "sha256": "7c75779225dd1853c1ce8ebd65e1ed69dabe8eb80bd0b4f9edd1003bd421f244"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_revision_baseline.json",
+    "sha256": "3b870c8d22f71858bfdb0b116b97516e7e34fd2f73fd3629c22c99acf83c3a2e"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_verify_revision.py",
+    "sha256": "d8a44a26b2a9680888079d77ea94322ebc0099c113f112a6915486dbe24bd0f7"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/00_dependency.png",
+    "sha256": "6916cfb764bc5fb828bab743a8f60e24db0cbfaca64e82f871cffa2f17792de1"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_book_map.png",
+    "sha256": "0a8b267aa285447d3a8717d6b9b4775d7f11ddfd8ef6bc2d59663cbd0abd2db0"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_map_ch1.png",
+    "sha256": "34ec246a145f6680fb0951083b4ba3185447ee0ed2c95a556fb4ac30d170e73c"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_map_ch2.png",
+    "sha256": "c07bc43cb2f25dde488a119c9aa0717d96a0579cb90c0dee9243c8f79332ab10"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_map_ch3.png",
+    "sha256": "e7cf4b653d137103ba2bd9609eade2339a1482a6dff33c80c6bf65adc672b842"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_map_ch4.png",
+    "sha256": "b658cc85225bbb11c00a649f826a2a8c12d0012c5a1f0122b8329f15950574bd"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_map_ch5.png",
+    "sha256": "106934c2c9f44e4c900302d969f598145eee997300386b7d802cd77de886d2c3"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/01_map_ch6.png",
+    "sha256": "ad3bc63ff5007573fcfa80e86d497dae63be28068ef0342556c6de47fa44dcd4"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/20_solver.png",
+    "sha256": "a8c5a636484e4a5e557b4d8b8144fd58a9c84266481136e1e9f192b96e674312"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_修订复验/verification.json",
+    "sha256": "319447f95d05e515b4529772953f797c3f97ec97e6b6c0c522ce073257ec607d"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_前三册组织重审文件核对.json",
+    "sha256": "1cff0a399b8a5eb0afce1feb5811202488aeb20c0fc3e83ea95269dcc765ed84"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_教学链复验/01_math_foundations_foundation_2r.png",
+    "sha256": "5e18af880349c730d067f514a2bb6a4bb6285e68f59f52c4c7df9e7252c7a8ab"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_教学链复验/01_math_foundations_map_ch1.png",
+    "sha256": "657d2f95715740a7867039c5510007c03f429378f2f9cae77acc471e5ffb8147"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_教学链复验/01_math_foundations_map_ch2.png",
+    "sha256": "444f270aeab6735e28e3e41722d39c4dec38f2ca3c17dcace90f45c6e8158630"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_教学链复验/01_math_foundations_map_ch4.png",
+    "sha256": "cea16d16078c0233a4996928656a7fbd8ad0f810b95b8db60c42646c3139f023"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_教学链复验/03_closed_chain_planning_map_ch8.png",
+    "sha256": "21374d87ce83b3674ada07b698ff1d0e0419a850d75e5e55b8f2ab3611edceb7"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_教学链复验/delivery_checks.json",
+    "sha256": "0895154fb84e763312463207c9ea910e300da75b80037c4e2332043607f2f7e1"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_第二册总览核对.json",
+    "sha256": "3eb6c02570f08fa0bb791f4f7ec62b05ddb32f90b42d231502c3586b18ed2cc9"
+  },
+  {
+    "path": "审阅记录/验证资料/2026-11-29_第二册总览第1至2章核对.json",
+    "sha256": "8b94296ed140ac0445e642431026646f4a36b272ede5ff1ef6446d65cfbdc3cc"
+  },
+  {
+    "path": "技术教程文档写作规范.md",
+    "sha256": "5d7dcf54bb9fa622c0d0b9c8cd66582765e2574c972e4e2bdb72f5dd5bc875d3"
+  }
+]

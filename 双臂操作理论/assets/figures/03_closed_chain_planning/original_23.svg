@@ -1,0 +1,10 @@
+<svg width="350" height="225" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 225" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="225" fill="white"/>
+<rect x="35" y="15" width="92" height="170" fill="#ffedd5" fill-opacity=".6" 
+/><rect x="127" y="15" width="92" height="170" fill="#dbeafe" fill-opacity=".5" /><rect x="219" y="15" width="119" height="170" fill="#d1fae5" 
+fill-opacity=".4" /><path d="M35 15 V185 H338" stroke="#64748b" fill="none" />
+<path d="M35 25 Q127 185 219 185 H338" stroke="#2563eb" stroke-width="3" 
+fill="none" /><path d="M127 15 V185 M219 15 V185" stroke="#64748b" stroke-dasharray="4 3" /><text x="81" y="175" font-size="11" text-anchor="middle" 
+fill="#9a3412">穿透</text><text x="173" y="175" font-size="11" text-anchor="middle" fill="#1e40af">距离不足</text><text x="278" y="175" font-size="11" text-anchor="middle" fill="#065f46">安全距离</text><text x="127" 
+y="201" font-size="11" text-anchor="middle" fill="#334155">0</text><text 
+x="219" y="201" font-size="11" text-anchor="middle" 
+fill="#334155">dpref</text><text x="335" y="211" font-size="11" text-anchor="end" fill="#334155">碰撞距离 d</text><text x="41" y="12" font-size="11" fill="#334155">碰撞代价</text></svg>

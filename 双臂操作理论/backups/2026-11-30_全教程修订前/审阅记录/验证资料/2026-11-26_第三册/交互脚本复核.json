@@ -1,0 +1,107 @@
+{
+  "experiments": 25,
+  "callbackChecks": 181,
+  "scope": "VM render callbacks: defaults and one parameter min/max at a time; no browser DOM or interaction acceptance",
+  "reports": [
+    {
+      "id": "e01",
+      "checks": 7
+    },
+    {
+      "id": "e02",
+      "checks": 11
+    },
+    {
+      "id": "e03",
+      "checks": 9
+    },
+    {
+      "id": "e04",
+      "checks": 7
+    },
+    {
+      "id": "e05",
+      "checks": 5
+    },
+    {
+      "id": "e06",
+      "checks": 5
+    },
+    {
+      "id": "e07",
+      "checks": 5
+    },
+    {
+      "id": "e08",
+      "checks": 7
+    },
+    {
+      "id": "e09",
+      "checks": 9
+    },
+    {
+      "id": "e10",
+      "checks": 5
+    },
+    {
+      "id": "e11",
+      "checks": 9
+    },
+    {
+      "id": "e12",
+      "checks": 11
+    },
+    {
+      "id": "e13",
+      "checks": 3
+    },
+    {
+      "id": "e14",
+      "checks": 7
+    },
+    {
+      "id": "e15",
+      "checks": 9
+    },
+    {
+      "id": "e16",
+      "checks": 7
+    },
+    {
+      "id": "e17",
+      "checks": 9
+    },
+    {
+      "id": "e18",
+      "checks": 5
+    },
+    {
+      "id": "e19",
+      "checks": 5
+    },
+    {
+      "id": "e20",
+      "checks": 9
+    },
+    {
+      "id": "e21",
+      "checks": 9
+    },
+    {
+      "id": "e22",
+      "checks": 7
+    },
+    {
+      "id": "e23",
+      "checks": 7
+    },
+    {
+      "id": "e24",
+      "checks": 9
+    },
+    {
+      "id": "e25",
+      "checks": 5
+    }
+  ]
+}

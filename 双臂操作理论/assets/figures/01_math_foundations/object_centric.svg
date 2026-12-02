@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" font-family="Noto Sans CJK SC, sans-serif"><title>物体中心式：共同目标 → 联合曲线验收 → 定时</title>
+<defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#536981"/></marker></defs>
+<rect width="1200" height="840" fill="#f8fafc"/>
+<text x="30" y="43" font-size="26" fill="#18314b" font-weight="bold">物体中心式：共同目标 → 联合曲线验收 → 定时</text>
+<rect x="400" y="80" width="400" height="100" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="600.0" y="112" font-size="21" fill="#253b52" text-anchor="middle">连续物体路径 T_O(s)</text>
+<text x="600.0" y="142" font-size="18" fill="#253b52" text-anchor="middle">固定抓取 C_L、C_R</text>
+<rect x="60" y="250" width="460" height="100" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="290.0" y="282" font-size="21" fill="#253b52" text-anchor="middle">左目标 T_L(s)=T_O(s) C_L</text>
+<text x="290.0" y="312" font-size="18" fill="#253b52" text-anchor="middle">同一物体位姿和左抓取变换</text>
+<rect x="680" y="250" width="460" height="100" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="910.0" y="282" font-size="21" fill="#253b52" text-anchor="middle">右目标 T_R(s)=T_O(s) C_R</text>
+<text x="910.0" y="312" font-size="18" fill="#253b52" text-anchor="middle">同一物体位姿和右抓取变换</text>
+<path d="M500 180 L500 210 L290 210 L290 250" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M700 180 L700 210 L910 210 L910 250" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="320" y="420" width="560" height="100" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="600.0" y="452" font-size="21" fill="#253b52" text-anchor="middle">连续选解并保存实际关节曲线</text>
+<text x="600.0" y="482" font-size="18" fill="#253b52" text-anchor="middle">连续IK / 分支管理；保持规定物体曲线</text>
+<path d="M290 350 L290 390 L450 390 L450 420" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<path d="M910 350 L910 390 L750 390 L750 420" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="320" y="580" width="560" height="100" rx="12" fill="#e5f4eb" stroke="#94a8c0"/>
+<text x="600.0" y="612" font-size="21" fill="#253b52" text-anchor="middle">验收目标、状态和实际边</text>
+<text x="600.0" y="642" font-size="18" fill="#253b52" text-anchor="middle">闭链、限位、碰撞；证据等级按实际检查</text>
+<path d="M600 520 L600 580" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="40" y="730" width="360" height="70" rx="12" fill="#fff0de" stroke="#94a8c0"/>
+<text x="220.0" y="762" font-size="21" fill="#253b52" text-anchor="middle">失败：有限重试或更改路线</text>
+<rect x="650" y="730" width="490" height="70" rx="12" fill="#e5f4eb" stroke="#94a8c0"/>
+<text x="895.0" y="762" font-size="21" fill="#253b52" text-anchor="middle">通过后：统一定时与执行接口</text>
+<path d="M450 680 L450 705 L220 705 L220 730" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="275" y="700" font-size="17" fill="#253b52" text-anchor="start">拒绝/未知</text>
+<path d="M750 680 L750 705 L895 705 L895 730" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="800" y="700" font-size="17" fill="#253b52" text-anchor="start">通过</text>
+</svg>

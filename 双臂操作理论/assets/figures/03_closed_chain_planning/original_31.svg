@@ -1,0 +1,6 @@
+<svg width="115" height="105" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 115 105" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="115" height="105" fill="white"/>
+<rect x="21" y="31" width="73" height="43" rx="4" fill="#d1fae5" 
+stroke="#15966b" /><ellipse cx="57.5" cy="52.5" rx="39" ry="8" fill="#93c5fd" 
+fill-opacity=".6" stroke="#2563eb" /><path d="M57.5 52.5 V15" stroke="#d97706" 
+stroke-width="2" stroke-dasharray="4 3" /><path d="M57.5 52.5 H108" 
+stroke="#2563eb" stroke-width="2.5" /></svg>

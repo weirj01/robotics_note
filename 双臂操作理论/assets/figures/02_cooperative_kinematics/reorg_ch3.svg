@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" role="img">
+<title>合法速度与纠偏：选择等式后联合求解</title>
+<desc>当前模型分为保持或纠偏两种等式选择，与目标及共同边界汇合为QP。求解和线性验收后区分速度接受与失败；接受后还需检查实际运动。</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#526580"/></marker></defs>
+<rect width="1200" height="1120" fill="#f7f9fc"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#172c46">
+<text x="40" y="43" font-size="27">第3章：选择闭链等式，联合求一次速度</text>
+<path d="M600 175 L600 205 L297.5 205 L297.5 235" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 175 L600 205 L902.5 205 L902.5 235" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M297.5 355 L297.5 395 L430 395 L430 440" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M902.5 355 L902.5 395 L770 395 L770 440" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 560 L600 615" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 735 L600 765 L297.5 765 L297.5 820" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 735 L600 765 L902.5 765 L902.5 820" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M297.5 930 L297.5 975" fill="none" stroke="#526580" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="200" y="75" width="800" height="100" rx="13" fill="#e5efff" stroke="#9baac0"/>
+<text x="220" y="109" font-size="21">当前构型与模型：q、φ、Jφ、Jc、JO</text>
+<text x="220" y="139" font-size="21">上层运动意图、位置/速度界、局部碰撞行及周期 dt</text>
+<rect x="35" y="235" width="525" height="120" rx="13" fill="#e4f5ee" stroke="#9baac0"/>
+<text x="55" y="269" font-size="21">保持：当前构型合法，坐标条件适用</text>
+<text x="55" y="299" font-size="21">Jc q̇ = 0（或相应的 Jφ q̇ = 0）</text>
+<text x="55" y="329" font-size="21">只要求瞬时保持，不消除已有位姿误差</text>
+<rect x="640" y="235" width="525" height="120" rx="13" fill="#f9efd9" stroke="#9baac0"/>
+<text x="660" y="269" font-size="21">纠偏：位姿残差非零，局部模型适用</text>
+<text x="660" y="299" font-size="21">Jφ q̇ = −Kc φ</text>
+<text x="660" y="329" font-size="21">要求的纠偏方向还须与边界共同可行</text>
+<text x="600" y="420" text-anchor="middle" font-size="20">按任务选择一种等式</text>
+<rect x="200" y="440" width="800" height="120" rx="13" fill="#eee8fc" stroke="#9baac0"/>
+<text x="220" y="474" font-size="21">联合QP：J_eq q_dot = b_eq、同步边界、局部碰撞行</text>
+<text x="220" y="504" font-size="21">软目标：尽量保留候选速度，或尽量跟踪物体速度</text>
+<text x="220" y="534" font-size="21">整体/相对任务的堆叠是可组合表示，不是第三种目标</text>
+<rect x="200" y="615" width="800" height="120" rx="13" fill="#e2f3f6" stroke="#9baac0"/>
+<text x="220" y="649" font-size="21">后端求解，并用原始等式/不等式/边界重算违反量</text>
+<text x="220" y="679" font-size="21">检查有限性与已声明尺度下的容差</text>
+<text x="220" y="709" font-size="21">参数/状态错误、边界冲突或求解未接受均不得下发</text>
+<text x="35" y="800" font-size="19">求解与线性验收均接受</text>
+<text x="640" y="800" font-size="19">未获得可接受速度</text>
+<rect x="35" y="820" width="525" height="110" rx="13" fill="#e4f5ee" stroke="#9baac0"/>
+<text x="55" y="854" font-size="21">速度出口：qd 与原始残差指标</text>
+<text x="55" y="884" font-size="21">只接受当前冻结的线性速度问题</text>
+<text x="55" y="914" font-size="21">跟踪误差可以非零</text>
+<rect x="640" y="820" width="525" height="110" rx="13" fill="#fbe9e6" stroke="#9baac0"/>
+<text x="660" y="854" font-size="21">失败出口：原因 / 异常，无可执行速度</text>
+<text x="660" y="884" font-size="21">后端失败本身不证明物理任务无解</text>
+<text x="660" y="914" font-size="21">依据原因修正输入、任务或安全处置</text>
+<rect x="35" y="975" width="525" height="100" rx="13" fill="#e5efff" stroke="#9baac0"/>
+<text x="55" y="1009" font-size="21">实际积分/运动另查非线性残差与距离</text>
+<text x="55" y="1039" font-size="21">更新后重新计算模型；有限路径另行验证</text>
+<text x="640" y="1010" font-size="19">图示一次速度问题的依赖与出口，</text>
+<text x="640" y="1040" font-size="19">不代表完整闭环或硬件验收。</text>
+</g></svg>

@@ -1,0 +1,166 @@
+{
+  "environment": {
+    "python": "3.10.12 (main, Nov  6 2024, 20:22:13) [GCC 11.4.0]",
+    "numpy": "1.21.5",
+    "scipy": "1.8.0",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "seed": 20261126,
+  "snapshot_sha256": {
+    "03_双臂闭链运动规划.md": "a42d748fba969fdd2967ca30de543d4a6788523de3b9e44ea094cdeeb1cf1436",
+    "技术教程文档写作规范.md": "a32262d16c075c3807c96179c3c290ceebd55b40d6a4c19e72122e39e71584dd",
+    "practice/closed_chain_manifold.py": "193d7d44b1b79dca2abc7ebca3a180713596ebaa0098411405b901c0cc41332f",
+    "practice/closed_chain_object_centric.py": "1bed5f2a89748e954bab20332cac80dff099a5ca9c1315c273716493c14caefb",
+    "practice/closed_chain_optimization.py": "5554af083e85a54a144bccc90ce4ac6c7338ac3d8221cf4d5af07ed181f10aac",
+    "practice/closed_chain_planning.py": "9f0b1d3dc7d95f6089009fe43755ffb4b4a0f4c78f0c9a2ee919d58b4cb87a09",
+    "practice/closed_chain_spatial_advanced.py": "2ec31621860c9cbe8608e6920fff7f4374c87cc635d0bac90d36b3517ce8c24c",
+    "practice/closed_chain_spatial_core.py": "60aa1791544a83f670bd5840a39d63a4c7d69a79a88af279c5845e77e4bba444",
+    "practice/closed_chain_spatial_model.py": "a713fa25fa3e1fb10b69b599c26fa3b5c674b7aa1d6fc454015d4af9da3d8d94",
+    "practice/closed_chain_spatial_path.py": "45acc5420da4123f8b7de2a0be175def64c53b5cf7791b138a278cceec640d72",
+    "practice/closed_chain_spatial_pinocchio.py": "9bebc6771b3cbfb7b0d87254130ede91d50ea94cd2cc3db5081d63632218cdb0",
+    "practice/closed_chain_timing.py": "042ca0ab70e2707682e624211aba2ace5b0b20a825f98a1672f56aad2e40ebfc"
+  },
+  "checks": {
+    "static": {
+      "book_markdown_urls": 129,
+      "broken_local_links_or_explicit_anchors": [],
+      "svg_xml_count": 60,
+      "chapter_map_count": 8,
+      "coverage_source_heading_rows": 277,
+      "coverage_generic_handling_rows": 277,
+      "missing_claimed_proof": true
+    },
+    "map_ch7_text": [
+      "固定合法路径 → 共同时间轴",
+      "几何路径",
+      "q(s)；连续且闭链",
+      "链式法则",
+      "dq/dt=q′ ds/dt；d2q/dt2=q″ ds/dt²+q′ d2s/dt2",
+      "限制",
+      "速度；加速度；可选动力学",
+      "变量变换",
+      "x=ds/dt²，u=d2s/dt2；x_next=x+2delta s u",
+      "反向可控集合",
+      "从终点求 K_i",
+      "正向传播",
+      "最大可行速度；同一 s(t)",
+      "执行验证",
+      "实际插值；同步；几何/运动学/动力学"
+    ],
+    "baseline": [
+      {
+        "script": "closed_chain_manifold.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_object_centric.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_optimization.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_planning.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_spatial_advanced.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_spatial_core.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_spatial_model.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_spatial_path.py",
+        "returncode": 0
+      },
+      {
+        "script": "closed_chain_timing.py",
+        "returncode": 0
+      }
+    ],
+    "R01_edge_contract": {
+      "api_signature": "(poses, ik, check, seed, max_jump=0.2)",
+      "returned": {
+        "index": 2,
+        "reason": "success"
+      },
+      "path": [
+        [
+          -0.06
+        ],
+        [
+          0.06
+        ]
+      ],
+      "endpoints_valid": true,
+      "linear_midpoint_valid": false,
+      "contract_satisfied": false
+    },
+    "chart_inverse": {
+      "cases": 100,
+      "max_exact_solution_error": 5.017930515549551e-11,
+      "acceptance": "max error < 1e-8"
+    },
+    "tangent_predictor": {
+      "step_sizes": [
+        0.2,
+        0.1,
+        0.05
+      ],
+      "circle_residuals": [
+        0.040000000000000036,
+        0.010000000000000009,
+        0.0024999999999999467
+      ],
+      "acceptance": "step halving gives residual / 4"
+    },
+    "smoothness_gradient": {
+      "max_abs_error": 1.4044481133623776e-09,
+      "acceptance": "max error < 1e-7"
+    },
+    "scalar_topp_hand_example": {
+      "t": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "v": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "u": [
+        1.0,
+        -1.0
+      ],
+      "acceptance": "T=2, v=[0,1,0]"
+    },
+    "scalar_topp_failure": "untraversable segment",
+    "LP_independent_dense_validation": {
+      "segments": 80,
+      "samples_per_segment": 1001,
+      "max_velocity_utilization": 0.999990645338753,
+      "max_acceleration_utilization": 0.9997305884415831,
+      "endpoint_speed_squared": [
+        0.0,
+        0.0
+      ],
+      "acceptance": "utilization <= 1+1e-9 after documented scaling; endpoint speed 0",
+      "limit": "finite sampling; fixed synthetic path, not closed-chain avoidance trajectory",
+      "retime_signature": "(s, vmax, amax)"
+    }
+  },
+  "limits": [
+    "原文按5个页段抽查，不是204页逐项全量内容验收",
+    "SVG仅XML与文字检查，未做实际渲染验收",
+    "HTML脚本回调检查另列，不等于真实浏览器操作",
+    "没有真实URDF、OMPL/MoveIt2编译、机器人执行或新读者试学"
+  ]
+}

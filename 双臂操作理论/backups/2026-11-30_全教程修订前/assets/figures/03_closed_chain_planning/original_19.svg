@@ -1,0 +1,15 @@
+<svg width="350" height="235" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 235" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="235" fill="white"/>
+<rect x="141" y="84" width="71" height="92" rx="4" fill="#cbd5e1" 
+stroke="#64748b" /><path d="M25 185 L52 155 L43 109 L95 125 L91 56 L130 72 
+L157 32 L202 58 L228 35 L245 91 L297 102 L282 152 L325 185" stroke="#94a3b8" 
+stroke-width="2.3" fill="none" /><path d="M25 185 L91 56 L157 32 L228 35 L297 
+102 L325 185" stroke="#2563eb" stroke-width="2.5" fill="none" /><path d="M25 
+185 C65 115 72 51 157 43 S267 75 325 185" stroke="#15966b" stroke-width="3" 
+fill="none" /><circle cx="25" cy="185" r="5" fill="#2563eb" /><circle cx="325" 
+cy="185" r="5" fill="#15966b" /><text x="176" y="132" font-size="12" text-anchor="middle" fill="#475569">障碍物</text><path d="M12 221 H30" 
+stroke="#94a3b8" stroke-width="2.5" /><text x="36" y="225" font-size="10.5" 
+fill="#334155">原始路径</text><path d="M123 221 H141" stroke="#2563eb" 
+stroke-width="2.5" /><text x="147" y="225" font-size="10.5" 
+fill="#334155">Shortcut</text><path d="M244 221 H262" stroke="#15966b" 
+stroke-width="2.5" /><text x="268" y="225" font-size="10.5" 
+fill="#334155">优化路径</text></svg>

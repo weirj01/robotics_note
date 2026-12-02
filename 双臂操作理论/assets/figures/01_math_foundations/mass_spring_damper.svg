@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="600" viewBox="0 0 1150 600" font-family="Noto Sans CJK SC, sans-serif"><title>虚拟单轴模型：同一质量上的弹簧、阻尼与外力</title>
+<defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#536981"/></marker></defs>
+<rect width="1150" height="600" fill="#f8fafc"/>
+<text x="30" y="43" font-size="26" fill="#18314b" font-weight="bold">虚拟单轴模型：同一质量上的弹簧、阻尼与外力</text>
+<text x="35" y="100" font-size="19" fill="#253b52" text-anchor="start">x 相对固定平衡参考，向右为正；F = F_ext − F_ref，按同一方向计量</text>
+<path d="M110 150V420" stroke="#536981" stroke-width="7"/>
+<path d="M110 160L85 178" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 185L85 203" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 210L85 228" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 235L85 253" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 260L85 278" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 285L85 303" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 310L85 328" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 335L85 353" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 360L85 378" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 385L85 403" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 410L85 428" stroke="#94a3b8" stroke-width="2"/>
+<path d="M110 220H200L220 200L250 240L280 200L310 240L340 200L370 240L390 220H680" stroke="#8959c4" stroke-width="4" fill="none"/>
+<text x="270" y="178" font-size="22" fill="#7044a6" text-anchor="start">K_d</text>
+<path d="M110 360H300 M300 335V385H430V335H300 M360 335V385 M360 360H680" stroke="#b27c26" stroke-width="4" fill="none"/>
+<text x="320" y="416" font-size="22" fill="#94631d" text-anchor="start">D_d</text>
+<path d="M680 220V360" stroke="#536981" stroke-width="3"/>
+<rect x="680" y="240" width="160" height="110" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="760.0" y="272" font-size="21" fill="#253b52" text-anchor="middle">M_d</text>
+<path d="M840 295 L1040 295" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="920" y="268" font-size="24" fill="#2462a0" text-anchor="start">F</text>
+<path d="M680 445 L950 445" fill="none" stroke="#536981" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="970" y="452" font-size="23" fill="#253b52" text-anchor="start">+x</text>
+<text x="575" y="515" font-size="26" fill="#253b52" text-anchor="middle">M_d ẍ + D_d ẋ + K_d x = F</text>
+<text x="575" y="562" font-size="19" fill="#253b52" text-anchor="middle">虚拟参数规定期望响应；它们不必等于机器人的真实惯性、阻尼和刚度。</text>
+</svg>

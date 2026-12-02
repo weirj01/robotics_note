@@ -1,0 +1,114 @@
+{
+  "python": "3.12.5",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "foundations": {
+    "fk_error": 2.220446049250313e-16,
+    "planar_jacobian_error": 2.220446049250313e-16,
+    "spatial_jacobian_error": 1.316377007398728e-10,
+    "mass_from_energy_error": 1.3877787807814457e-16,
+    "gravity_from_energy_error": 1.2687610961847895e-09,
+    "coriolis_from_energy_error": 7.7725284541863e-11,
+    "mechanical_power_error": 1.5855783352947128e-09,
+    "closed_chain_newton_error": 4.440892098500626e-16,
+    "seed": 20261129
+  },
+  "solver": {
+    "success": "converged",
+    "stationary": "no_descent_step",
+    "invalid_seed": "invalid_seed",
+    "invalid_final": "invalid_configuration",
+    "budget": "max_iterations"
+  },
+  "spatial": {
+    "pipeline": {
+      "status": "sampled_pass",
+      "model": "synthetic_6R_fixed_grasp",
+      "duration_s": 1.207981600068507,
+      "joint_count": 12,
+      "closure_dimension": 6,
+      "sample_count": 201,
+      "anchor_count": 21,
+      "envelope_samples": 81,
+      "max_translation_m": 7.206159992693006e-13,
+      "max_rotation_rad": 3.1522927472521624e-13,
+      "min_modeled_clearance_m": 0.12897993199445199,
+      "max_velocity_utilization": 0.3669884028631173,
+      "max_acceleration_utilization": 0.5480705837017188,
+      "continuous_collision_certified": false,
+      "torque_utilization": null,
+      "actual_sync_error_ms": null,
+      "scope": "local prescribed SE3 path; scene spheres only; no self/inter-arm collision",
+      "python": "3.12.5",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "tolerances": {
+        "translation_m": 1e-08,
+        "rotation_rad": 1e-08,
+        "clearance_m": 0.015,
+        "utilization": 1.0
+      },
+      "inputs": {
+        "q0": [
+          0.2,
+          -0.45,
+          0.8,
+          0.3,
+          -0.6,
+          0.25,
+          0.2,
+          -0.45,
+          0.8,
+          0.3,
+          -0.6,
+          0.25
+        ],
+        "displacement": [
+          0.005,
+          0.004,
+          0.006
+        ],
+        "rotvec": [
+          0.01,
+          0.01,
+          0.015
+        ],
+        "arm_radius": 0.008,
+        "object_radius": 0.035,
+        "safety_distance": 0.015,
+        "singular_value_threshold": 1e-05,
+        "obstacles": [
+          {
+            "center": [
+              0.6692861393937112,
+              0.08168195315272397,
+              0.515826871095574
+            ],
+            "radius": 0.03
+          }
+        ]
+      }
+    },
+    "joint_linear_midpoint_metrics": [
+      0.00035456552120918485,
+      0.00078902316043955,
+      0.13191610069535645
+    ],
+    "actual_curve_midpoint_metrics": [
+      9.085253069397076e-14,
+      1.2127822517836337e-13,
+      0.131994991057056
+    ],
+    "first_derivative_error": 4.0194700651197124e-08,
+    "second_derivative_error": 6.175656830365028e-08,
+    "failures": {
+      "unreachable": "IK_FAILED",
+      "singular": "ILL_CONDITIONED_IK_BRANCH",
+      "collision": "INVALID_START_COLLISION",
+      "bad_seed": "INVALID_START",
+      "interior_collision": "SAMPLED_EDGE_INVALID"
+    }
+  },
+  "learner_trial": false,
+  "hardware_test": false
+}

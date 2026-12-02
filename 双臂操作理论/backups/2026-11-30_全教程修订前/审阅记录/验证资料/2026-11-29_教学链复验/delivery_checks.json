@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "local_links_checked": 1148,
+  "svg_xml_checked": 108,
+  "screenshots_present": [
+    "01_math_foundations_foundation_2r.png",
+    "01_math_foundations_map_ch1.png",
+    "01_math_foundations_map_ch2.png",
+    "01_math_foundations_map_ch4.png",
+    "03_closed_chain_planning_map_ch8.png"
+  ],
+  "preserved_inline_code_blocks": 37,
+  "baseline_changed_files": [
+    "00_知识地图与公式速查.md",
+    "01_公共数学基础.md",
+    "02_双臂协同运动学.md",
+    "03_双臂闭链运动规划.md",
+    "practice\\closed_chain_spatial_model.py",
+    "practice\\cooperative_kinematics_spatial.py"
+  ],
+  "baseline_retained_files": [
+    "practice\\closed_chain_benchmark.py",
+    "practice\\closed_chain_checks.py",
+    "practice\\closed_chain_manifold.py",
+    "practice\\closed_chain_object_centric.py",
+    "practice\\closed_chain_optimization.py",
+    "practice\\closed_chain_pipeline.py",
+    "practice\\closed_chain_planning.py",
+    "practice\\closed_chain_singularity.py",
+    "practice\\closed_chain_spatial_advanced.py",
+    "practice\\closed_chain_spatial_core.py",
+    "practice\\closed_chain_spatial_path.py",
+    "practice\\closed_chain_spatial_pinocchio.py",
+    "practice\\closed_chain_timing.py",
+    "practice\\cooperative_kinematics.py",
+    "practice\\cooperative_kinematics_advanced.py",
+    "practice\\cooperative_kinematics_pinocchio.py"
+  ],
+  "python_ast_checked": [
+    "math_foundations_models.py",
+    "course_progression_checks.py",
+    "coursework_reference.py",
+    "coursework_template.py",
+    "closed_chain_spatial_pipeline.py",
+    "closed_chain_spatial_model.py",
+    "cooperative_kinematics_spatial.py"
+  ],
+  "affected_regressions": {
+    "cooperative_kinematics.test": {
+      "status": "passed",
+      "stdout": "平面闭链投影: [ 1.18045217 -1.30364425  1.98586266  1.05611419] 残差: [-2.02907427e-07] 迭代: 2\n单位圆投影: [0.81696786 0.5766832 ]\n全部测试通过：SE(3)、相对 Jacobian、CTS 功率、内力、投影与加权修正\n"
+    },
+    "cooperative_kinematics_spatial.main": {
+      "status": "passed",
+      "stdout": "relative J max error 1.5093201861937633e-10 projection residual 1.9908274185927975e-11 iterations 3\nnormalized cooperative singular values [1.00423056 0.80087051 0.44838901 0.30406827 0.12580416 0.05891971]\n"
+    },
+    "closed_chain_spatial_model.main": {
+      "status": "passed",
+      "stdout": "relative J max error 1.5093201861937633e-10 projection residual 1.9908274185927975e-11 iterations 3\nnormalized cooperative singular values [1.00423056 0.80087051 0.44838901 0.30406827 0.12580416 0.05891971]\n"
+    },
+    "closed_chain_spatial_path.main": {
+      "status": "passed",
+      "stdout": "spatial lift 31 nodes; max target residual 4.1099922281364807e-13 max closure residual 3.4302130331584333e-13\n"
+    }
+  },
+  "reference_grade_cases": {
+    "fk": 20,
+    "dynamics": 20,
+    "projection": 4,
+    "targets": 20,
+    "timing": 20
+  },
+  "human_learning_verified": false,
+  "hardware_verified": false
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810">
+<title>第6章：正则约束、切向预测与非线性校正</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1100" height="810" rx="16" fill="white"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+<text x="550" y="38" font-size="25" font-weight="bold" fill="#20344e">第6章：正则约束、切向预测与非线性校正</text>
+<text x="550" y="70" font-size="17" fill="#64748b">本章建立局部几何；完整投影器和实际边生成在后两册</text>
+<g id="a"><rect x="340" y="110" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="550.0" y="139" font-size="21" font-weight="bold" fill="#245ba1">构型空间与等式集合</text>
+<text x="550.0" y="168" font-size="18" fill="#34465b">q ∈ Q；C = {q | φ(q) = 0}</text>
+<text x="550.0" y="194" font-size="18" fill="#34465b">前置：Jacobian、零空间</text>
+</g>
+<g id="b"><rect x="340" y="275" width="420" height="105" rx="12" fill="#e0edff" stroke="#245ba1"/>
+<text x="550.0" y="304" font-size="21" font-weight="bold" fill="#245ba1">光滑正则点的局部几何</text>
+<text x="550.0" y="333" font-size="18" fill="#34465b">rank(J_φ) = m → 维数 n − m</text>
+<text x="550.0" y="359" font-size="18" fill="#34465b">切空间为核；法空间为行空间</text>
+</g>
+<g id="c"><rect x="80" y="440" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="290.0" y="469" font-size="21" font-weight="bold" fill="#23734e">一阶合法方向</text>
+<text x="290.0" y="498" font-size="18" fill="#34465b">J_φ Δq = 0；P_T = I − J_φ†J_φ</text>
+<text x="290.0" y="524" font-size="18" fill="#34465b">有限步仍有曲率误差</text>
+</g>
+<g id="d"><rect x="600" y="440" width="420" height="105" rx="12" fill="#e1f4e9" stroke="#23734e"/>
+<text x="810.0" y="469" font-size="21" font-weight="bold" fill="#23734e">邻近构型的局部校正</text>
+<text x="810.0" y="498" font-size="18" fill="#34465b">J_φ Δq = −φ</text>
+<text x="810.0" y="524" font-size="18" fill="#34465b">重算残差；不保证全局最近</text>
+</g>
+<g id="f"><rect x="340" y="605" width="420" height="105" rx="12" fill="#eee8fa" stroke="#6145a0"/>
+<text x="550.0" y="634" font-size="21" font-weight="bold" fill="#6145a0">后续算法输入</text>
+<text x="550.0" y="663" font-size="18" fill="#34465b">第二册IK / 投影；第三册局部边</text>
+<text x="550.0" y="689" font-size="18" fill="#34465b">合法点和方向不等于合法路径</text>
+</g>
+<path data-from="a" data-to="b" d="M550 215 V275" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="b" data-to="c" d="M450 380 V410 H290 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="b" data-to="d" d="M650 380 V410 H810 V440" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="c" data-to="f" d="M290 545 V575 H450 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path data-from="d" data-to="f" d="M810 545 V575 H650 V605" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="550" y="786" font-size="17" fill="#475569">降秩时不能从额外线性零空间推断真实自由度；需先检查约束正则性。</text></g></svg>

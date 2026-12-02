@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="320" viewBox="0 0 350 320" font-family="Noto Sans CJK SC, Arial, sans-serif">
+  <defs>
+    <marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#2563eb"/></marker>
+    <marker id="orange" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#d97706"/></marker>
+  </defs>
+  <rect width="350" height="320" fill="white"/>
+  <text x="175" y="23" font-size="16" text-anchor="middle" fill="#26384d" font-weight="bold">切向预测与非线性校正</text>
+  <circle cx="130" cy="145" r="90" fill="#d1fae5" fill-opacity=".3" stroke="#15966b" stroke-width="2.5"/>
+  <path d="M220 43V242" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <path d="M130 145L220 77.5" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M220 145V77.5" stroke="#2563eb" stroke-width="2.5" marker-end="url(#blue)"/>
+  <path d="M220 77.5L202 91" stroke="#d97706" stroke-width="2.5" marker-end="url(#orange)"/>
+  <circle cx="220" cy="145" r="5" fill="#15966b"/>
+  <circle cx="220" cy="77.5" r="5" fill="#d97706"/>
+  <circle cx="202" cy="91" r="5" fill="#15966b"/>
+  <text x="235" y="60" font-size="12" fill="#d97706">q_trial</text>
+  <text x="235" y="76" font-size="12" fill="#d97706">(1, 0.75)</text>
+  <path d="M205 94L246 110" stroke="#15966b" stroke-width="1"/>
+  <text x="248" y="114" font-size="12" fill="#087755">q_new</text>
+  <text x="248" y="130" font-size="12" fill="#087755">(0.8, 0.6)</text>
+  <text x="235" y="158" font-size="12" fill="#087755">q_0 = (1, 0)</text>
+  <text x="195" y="123" font-size="12" fill="#2563eb">Zu</text>
+  <text x="120" y="181" font-size="13" text-anchor="middle" fill="#087755">约束流形：单位圆</text>
+  <text x="237" y="229" font-size="12" fill="#2563eb">局部切线</text>
+  <rect x="15" y="260" width="320" height="52" rx="5" fill="#e0e7ff"/>
+  <text x="175" y="281" font-size="12" text-anchor="middle" fill="#3730a3">切向预测得到流形外候选，校正后回到流形</text>
+  <text x="175" y="300" font-size="12" text-anchor="middle" fill="#3730a3">合法节点之间的实际连接仍需验证</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="480" viewBox="0 0 1150 480" font-family="Noto Sans CJK SC, sans-serif"><title>双臂任务：耦合关系与环境状态分别说明</title>
+<defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#536981"/></marker></defs>
+<rect width="1150" height="480" fill="#f8fafc"/>
+<text x="30" y="43" font-size="26" fill="#18314b" font-weight="bold">双臂任务：耦合关系与环境状态分别说明</text>
+<rect x="30" y="100" width="340" height="140" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="200.0" y="132" font-size="21" fill="#253b52" text-anchor="middle">独立</text>
+<text x="200.0" y="162" font-size="18" fill="#253b52" text-anchor="middle">无持续共同操作关系</text>
+<text x="200.0" y="188" font-size="18" fill="#253b52" text-anchor="middle">仍需处理互碰与共享空间</text>
+<rect x="405" y="100" width="340" height="140" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="575.0" y="132" font-size="21" fill="#253b52" text-anchor="middle">松耦合</text>
+<text x="575.0" y="162" font-size="18" fill="#253b52" text-anchor="middle">任务步骤、时序或阶段性配合</text>
+<text x="575.0" y="188" font-size="18" fill="#253b52" text-anchor="middle">不要求全程固定相对位姿</text>
+<rect x="780" y="100" width="340" height="140" rx="12" fill="#e3eefc" stroke="#94a8c0"/>
+<text x="950.0" y="132" font-size="21" fill="#253b52" text-anchor="middle">紧耦合</text>
+<text x="950.0" y="162" font-size="18" fill="#253b52" text-anchor="middle">持续相对关系</text>
+<text x="950.0" y="188" font-size="18" fill="#253b52" text-anchor="middle">本册：刚性固定抓取 φ=0</text>
+<rect x="70" y="310" width="1010" height="110" rx="12" fill="#fff0de" stroke="#94a8c0"/>
+<text x="575.0" y="342" font-size="21" fill="#253b52" text-anchor="middle">另一个维度：自由空间 / 接触建立 / 持续接触 / 释放</text>
+<text x="575.0" y="372" font-size="18" fill="#253b52" text-anchor="middle">同一紧耦合持箱任务可经历全部这些环境状态；接触不是第四个耦合等级</text>
+</svg>

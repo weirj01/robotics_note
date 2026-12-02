@@ -1,0 +1,16 @@
+<svg width="350" height="255" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 255" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="255" fill="white"/>
+<defs><clipPath id="ctsReachClip31"><circle cx="130" cy="115" r="100" />
+</clipPath></defs><circle cx="130" cy="115" r="100" fill="#93c5fd" fill-opacity=".45" stroke="#2563eb" stroke-width="1.5" /><circle cx="220" cy="115" 
+r="100" fill="#fdba74" fill-opacity=".45" stroke="#d97706" stroke-width="1.5" 
+/><circle cx="220" cy="115" r="100" fill="#86d4b0" clip-path="url(#ctsReachClip31)" stroke="none" /><circle cx="40" cy="115" r="5" 
+fill="#2563eb" /><circle cx="310" cy="115" r="5" fill="#d97706" /><text x="82" 
+y="75" font-size="12" text-anchor="middle" fill="#1e40af">左臂支持的</text>
+<text x="82" y="92" font-size="12" text-anchor="middle" fill="#1e40af">物体空间
+</text><text x="268" y="75" font-size="12" text-anchor="middle" 
+fill="#9a3412">右臂支持的</text><text x="268" y="92" font-size="12" text-anchor="middle" fill="#9a3412">物体空间</text><text x="175" y="111" font-size="12" font-weight="bold" text-anchor="middle" fill="#065f46">共同可达
+</text><text x="175" y="129" font-size="12" text-anchor="middle" 
+fill="#065f46">空间</text><path d="M160 151 Q180 130 192 55" stroke="#15966b" 
+stroke-width="2" stroke-dasharray="4 3" fill="none" /><circle cx="160" 
+cy="151" r="4.5" fill="#15966b" /><circle cx="192" cy="55" r="4.5" 
+fill="#15966b" /><text x="175" y="239" font-size="11" text-anchor="middle" 
+fill="#334155">示意：真正的物体可达空间位于 SE(3) 中</text></svg>

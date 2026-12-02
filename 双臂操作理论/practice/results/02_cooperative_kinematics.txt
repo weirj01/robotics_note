@@ -1,0 +1,22 @@
+cooperative_kinematics
+平面闭链投影: [ 1.18045217 -1.30364425  1.98586266  1.05611419] 残差: [-2.02907427e-07] 迭代: 2
+单位圆投影: [0.81696786 0.5766832 ]
+全部测试通过：SE(3)、相对 Jacobian、CTS 功率、内力、投影与加权修正
+
+
+cooperative_kinematics_spatial
+relative J max error 1.5093201861937633e-10 projection residual 1.9908305950440753e-11 iterations 3
+normalized cooperative singular values [1.00423056 0.80087051 0.44838901 0.30406827 0.12580416 0.05891971]
+
+
+cooperative_kinematics_advanced
+nonzero Log residual: 0.41161394098167714 analytic vs FD max abs: 1.600084509334465e-10
+analytic SE3 projection: 4.597822231748309e-13 iterations: 4
+relative velocity injection: [0.02 0.   0.   0.   0.   0.  ]
+40 random nonidentity rotations and mixed arm sizes: Jacobian equivalence passed
+bounded QP correction: [ 2. -8.]
+infeasible QP rejected: Iteration limit reached
+cooperative sigma: [0.70710678 0.09950372] constraint rank: 2
+cooperative sigma: [0.70710678 0.        ] constraint rank: 2
+object + closure linearized QP: [ 0.03500003  0.02500003 -0.01999999]
+advanced tests passed

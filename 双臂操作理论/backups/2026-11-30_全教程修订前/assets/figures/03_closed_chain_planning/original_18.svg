@@ -1,0 +1,14 @@
+<svg width="350" height="215" font-family="Noto Sans CJK SC, Arial, sans-serif" viewBox="0 0 350 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="350" height="215" fill="white"/>
+<rect x="10" y="8" width="330" height="195" rx="5" fill="#dbeafe" fill-opacity=".15" stroke="#94a3b8" /><path d="M20 165 Q80 20 175 97 T330 65" 
+stroke="#15966b" stroke-width="2.5" fill="none" /><circle cx="32" cy="141" 
+r="5" fill="#2563eb" /><path d="M32 141 L52 108 L74 84" stroke="#2563eb" 
+stroke-width="2.5" fill="none" /><ellipse cx="174" cy="96" rx="28" ry="31" 
+fill="#cbd5e1" stroke="#64748b" /><circle cx="174" cy="96" r="5" 
+fill="#d97706" /><circle cx="246" cy="110" r="5" fill="#d97706" /><circle 
+cx="315" cy="76" r="5" fill="#d97706" /><path d="M315 76 Q291 114 246 110" 
+stroke="#d97706" stroke-width="2.5" stroke-dasharray="4 3" fill="none" /><text 
+x="31" y="186" font-size="11" fill="#2563eb">起始构型</text><text x="174" 
+y="102" font-size="10" fill="#475569" text-anchor="middle" 
+transform="translate(0 16)">碰撞</text><text x="218" y="42" font-size="11" 
+fill="#d97706">多个目标 IK 候选</text><text x="175" y="214" text-anchor="middle" 
+font-size="11" fill="#334155">相同物体目标可能对应不同的关节构型</text></svg>

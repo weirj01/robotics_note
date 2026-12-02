@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" font-family="Noto Sans CJK SC, sans-serif">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="34" text-anchor="middle" font-size="25" font-weight="bold" fill="#26384d">三种规划入口与各自的计算链</text>
+<text x="600.0" y="64" text-anchor="middle" font-size="17" fill="#475569">固定抓取下三条均保持闭链；左列是本章主线，详细流程见§1.2</text>
+<path d="M600.0,190 L600.0,220.0 L210.0,220.0 L210.0,250" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="218.0" y="213.0" text-anchor="start" font-size="16" fill="#7c4510">备选</text>
+<path d="M600.0,190 L600.0,220.0 L600.0,220.0 L600.0,250" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="608.0" y="213.0" text-anchor="start" font-size="16" fill="#7c4510">备选</text>
+<path d="M600.0,190 L600.0,220.0 L990.0,220.0 L990.0,250" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="998.0" y="213.0" text-anchor="start" font-size="16" fill="#7c4510">备选</text>
+<path d="M210.0,350 L210.0,375.0 L210.0,375.0 L210.0,400" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M210.0,500 L210.0,520.0 L210.0,520.0 L210.0,540" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600.0,350 L600.0,375.0 L600.0,375.0 L600.0,400" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600.0,500 L600.0,520.0 L600.0,520.0 L600.0,540" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M990.0,350 L990.0,375.0 L990.0,375.0 L990.0,400" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M210.0,640 L210.0,660.0 L600.0,660.0 L600.0,680" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600.0,640 L600.0,660.0 L600.0,660.0 L600.0,680" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M990,500 L990,660 L600,660 L600,680" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="430" y="90" width="340" height="100" rx="9" fill="#e4effe" stroke="#2053a0"/>
+<text x="600.0" y="118" text-anchor="middle" font-size="20" font-weight="bold" fill="#2053a0">固定抓取与任务输入</text>
+<text x="600.0" y="144" text-anchor="middle" font-size="16" fill="#26384d">起终要求、C_L / C_R、障碍环境</text>
+<rect x="40" y="250" width="340" height="100" rx="9" fill="#e4effe" stroke="#2053a0"/>
+<text x="210.0" y="278" text-anchor="middle" font-size="20" font-weight="bold" fill="#2053a0">物体位姿入口</text>
+<text x="210.0" y="304" text-anchor="middle" font-size="16" fill="#26384d">§1.3 构造物体路径与选择取样步长</text>
+<rect x="430" y="250" width="340" height="100" rx="9" fill="#e4effe" stroke="#2053a0"/>
+<text x="600.0" y="278" text-anchor="middle" font-size="20" font-weight="bold" fill="#2053a0">主臂构型入口</text>
+<text x="600.0" y="304" text-anchor="middle" font-size="16" fill="#26384d">先给 q_L(s)：主臂路径</text>
+<rect x="820" y="250" width="340" height="100" rx="9" fill="#e4effe" stroke="#2053a0"/>
+<text x="990.0" y="278" text-anchor="middle" font-size="20" font-weight="bold" fill="#2053a0">联合关节空间入口</text>
+<text x="990.0" y="304" text-anchor="middle" font-size="16" fill="#26384d">搜索 q=(q_L,q_R)，显式闭链</text>
+<rect x="40" y="400" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="210.0" y="428" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">§1.2 物体生成双臂目标</text>
+<text x="210.0" y="454" text-anchor="middle" font-size="16" fill="#26384d">T_L=T_O C_L；T_R=T_O C_R</text>
+<rect x="430" y="400" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="600.0" y="428" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">主臂 FK 生成从臂目标</text>
+<text x="600.0" y="454" text-anchor="middle" font-size="16" fill="#26384d">T_L=FK_L(q_L)；T_R=T_L T_rel*</text>
+<rect x="820" y="400" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="990.0" y="428" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">约束扩展与局部连接</text>
+<text x="990.0" y="454" text-anchor="middle" font-size="16" fill="#26384d">采样引导 → 校正/参数化 → 合法边</text>
+<text x="990.0" y="477" text-anchor="middle" font-size="16" fill="#26384d">第3–4章展开</text>
+<rect x="40" y="540" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="210.0" y="568" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">§1.4 连续双臂IK与局部连接</text>
+<text x="210.0" y="594" text-anchor="middle" font-size="16" fill="#26384d">保留分支；实际连接须通过验证</text>
+<rect x="430" y="540" width="340" height="100" rx="9" fill="#def3e8" stroke="#087755"/>
+<text x="600.0" y="568" text-anchor="middle" font-size="20" font-weight="bold" fill="#087755">只求从臂连续 IK</text>
+<text x="600.0" y="594" text-anchor="middle" font-size="16" fill="#26384d">保留已给定的主臂路径</text>
+<rect x="430" y="680" width="340" height="85" rx="9" fill="#eee8fa" stroke="#6940a0"/>
+<text x="600.0" y="708" text-anchor="middle" font-size="20" font-weight="bold" fill="#6940a0">§1.5 验证：联合状态与实际边</text>
+<text x="600.0" y="734" text-anchor="middle" font-size="16" fill="#26384d">目标、闭链、限位、碰撞；失败诊断</text>
+</svg>
