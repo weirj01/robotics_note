@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="790" viewBox="0 0 1180 790" role="img" aria-labelledby="title desc">
+  <title id="title">新版双臂规划与控制课程的能力依赖</title>
+  <desc id="desc">以已经掌握单臂FK、Jacobian和IK为入口，左侧学习双臂模型、局部求解及路径规划；右侧学习受力与接触控制，再结合左侧的模型和求解进入双臂协调控制，最终汇合为规划与接触操作系统。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#475569"/></marker>
+    <style>
+      text { font-family: "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif; fill: #172b45; }
+      .name { font-size: 23px; font-weight: 700; }
+      .body { font-size: 19px; }
+      .label { font-size: 16px; fill: #475569; }
+      .edge { fill: none; stroke: #475569; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1180" height="790" fill="#f8fafc"/>
+  <rect x="345" y="25" width="490" height="85" rx="12" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="590" y="61" text-anchor="middle" class="name">已掌握单臂 FK、Jacobian、IK</text>
+  <text x="590" y="91" text-anchor="middle" class="body">其他数学与控制知识在需要处建立</text>
+
+  <path class="edge" d="M430 110L275 160"/>
+  <path class="edge" d="M750 110L905 160"/>
+
+  <rect x="50" y="165" width="450" height="125" rx="12" fill="#e0effe" stroke="#3981bd" stroke-width="2"/>
+  <text x="75" y="201" class="name">新 I　双臂建模与约束几何</text>
+  <text x="75" y="237" class="body">固定抓取 → 局部运动 → 基本校正</text>
+  <text x="75" y="269" class="body">产出：闭链模型、校正与导数核验</text>
+
+  <rect x="680" y="165" width="450" height="125" rx="12" fill="#fff0dc" stroke="#ca8a35" stroke-width="2"/>
+  <text x="705" y="201" class="name">新 IV　机器人受力与接触控制</text>
+  <text x="705" y="237" class="body">物理模型 → 反馈 → 接触行为</text>
+  <text x="705" y="269" class="body">产出：力控、阻抗／导纳与分析</text>
+
+  <path class="edge" stroke-dasharray="6 5" d="M505 235H675"/>
+  <text x="590" y="209" text-anchor="middle" class="label">空间误差与</text>
+  <text x="590" y="229" text-anchor="middle" class="label">约束子空间</text>
+  <path class="edge" d="M275 295V350"/>
+  <path class="edge" d="M905 295V350"/>
+
+  <rect x="50" y="355" width="450" height="125" rx="12" fill="#e0effe" stroke="#3981bd" stroke-width="2"/>
+  <text x="75" y="391" class="name">新 II　双臂构型求解与协同运动</text>
+  <text x="75" y="427" class="body">物体目标 → 运动限制 → 任务组合</text>
+  <text x="75" y="459" class="body">产出：合法构型与受限协同速度</text>
+
+  <rect x="680" y="355" width="450" height="125" rx="12" fill="#fff0dc" stroke="#ca8a35" stroke-width="2"/>
+  <text x="705" y="391" class="name">新 V　双臂载荷分配与协同控制</text>
+  <text x="705" y="427" class="body">抓取载荷 → 内部载荷 → 协调反馈</text>
+  <text x="705" y="459" class="body">产出：物体运动与内部载荷控制</text>
+
+  <path class="edge" d="M505 430H675"/>
+  <text x="590" y="400" text-anchor="middle" class="label">闭链模型及</text>
+  <text x="590" y="420" text-anchor="middle" class="label">构型／速度求解</text>
+  <path class="edge" d="M275 485V540"/>
+  <path class="edge" d="M905 485V540"/>
+
+  <rect x="50" y="545" width="450" height="125" rx="12" fill="#e0effe" stroke="#3981bd" stroke-width="2"/>
+  <text x="75" y="581" class="name">新 III　闭链路径规划与定时</text>
+  <text x="75" y="617" class="body">基础轨迹 → 绕障搜索 → 质量改善</text>
+  <text x="75" y="649" class="body">产出：经过验证的路径与共同轨迹</text>
+
+  <rect x="680" y="545" width="450" height="125" rx="12" fill="#e0f3eb" stroke="#32856c" stroke-width="2"/>
+  <text x="705" y="581" class="name">新 VI　规划与接触操作系统</text>
+  <text x="705" y="617" class="body">搬运 → 接触 → 操作 → 异常调整</text>
+  <text x="705" y="649" class="body">产出：可复现、可诊断的任务系统</text>
+
+  <path class="edge" d="M505 620H675"/>
+  <text x="590" y="607" text-anchor="middle" class="label">路径与共同轨迹</text>
+
+  <text x="50" y="713" class="label">实线：主要能力依赖　　虚线：指定知识按需引用，不要求先完成左侧全部内容</text>
+  <text x="50" y="743" class="label">定时先采用运动学限制；建立动力学与载荷模型后，再深化新 III 的相应约束。</text>
+  <text x="50" y="773" class="label">本图表示设计中的学习关系，分册名称与顺序仍可依据试写结果调整。</text>
+</svg>
